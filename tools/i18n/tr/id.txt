@@ -1,0 +1,644 @@
+0|Manusia
+1|Manusia berdarah campuran dengan ciri halus makhluk kuno. Seimbang dalam segala hal, cocok dengan senjata dan gaya apa pun.
+2|Elf
+3|Hibrida manusia dan roh hutan. Cepat dan selaras dengan sihir, unggul dengan busur dan mantra.
+4|Orc
+5|Hibrida manusia dan orc pegunungan. Tubuh tangguh dan kekuatan kasar untuk senjata berat.
+6|Manusia buas
+7|Hibrida manusia dan binatang liar. Indra tajam, cepat, dan serangan tanpa henti.
+8|Vampir
+9|Hibrida manusia dan makhluk malam. Serangan cepat dan tepat, dengan sihir gelap dalam darah.
+10|Malaikat
+11|Hibrida manusia dan makhluk surgawi. Kecepatan, cahaya, dan mana berlimpah.
+12|Iblis
+13|Hibrida manusia dan iblis. Serangan berat yang menghancurkan, dengan tubuh yang sulit dijatuhkan.
+14|Naga
+15|Hibrida manusia dan naga. Sisik keras, nyawa besar, dan kekuatan leluhur.
+16|Biasa
+17|Langka
+18|Epik
+19|Legendaris
+21|Tidak biasa
+25|Mitis
+26|Kekuatan
+27|Kerusakan fisik
+28|Vitalitas
+29|Nyawa maksimum
+30|Ketahanan
+31|Pertahanan dan pengurangan kerusakan
+32|Kelincahan
+33|Kecepatan dan stamina untuk menghindar
+34|Kecerdasan
+35|Kekuatan sihir
+36|Jiwa
+37|Mana dan ketahanan sihir
+38|Presisi
+39|Akurasi serangan jarak jauh
+40|Nyawa
+41|Serangan
+42|Pertahanan
+44|Mana
+45|Stamina
+46|Kecepatan
+47|Akurasi jarak jauh
+48|Pedang
+49|Pedang besar
+50|Katana
+51|Kapak
+52|Palu
+53|Belati
+54|Busur
+55|Tongkat
+56|Grimoire
+57|Sabit
+58|Senjata
+59|Zirah
+60|Jubah
+61|Ramuan
+62|Permata ras
+63|Material
+66|Ketahanan
+67|Pedang Besi
+68|Pedang Besar Besi
+69|Katana Besi
+70|Kapak Besi
+71|Palu Besi
+72|Belati Besi
+73|Busur Berburu
+74|Tongkat Ek
+75|Grimoire Murid
+76|Pedang Baja
+77|Katana Bulan
+78|Tongkat Rune
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Zirah Kulit
+84|Zirah Rantai
+85|Zirah Ksatria
+86|Jubah Pengelana
+87|Jubah Penyihir
+88|Jubah Mistis
+89|Bijih Besi
+90|Kulit Binatang
+91|Kristal Sihir
+92|Ramuan Kekuatan Kecil
+93|Ramuan Kekuatan Sedang
+94|Ramuan Kekuatan Besar
+95|Ramuan Kekuatan Ekstra Besar
+96|Ramuan Kecepatan Kecil
+97|Ramuan Kecepatan Sedang
+98|Ramuan Kecepatan Besar
+99|Ramuan Kecepatan Ekstra Besar
+100|Ramuan Ketahanan Kecil
+101|Ramuan Ketahanan Sedang
+102|Ramuan Ketahanan Besar
+103|Ramuan Ketahanan Ekstra Besar
+104|Permata Manusia
+105|Permata Elf
+106|Permata Orc
+107|Permata Buas
+108|Permata Vampir
+109|Permata Malaikat
+110|Permata Iblis
+111|Permata Naga
+112|Terikat ke akun
+113|Memakai {0} mana per serangan
+114|Memakai {0} stamina per serangan
+115|Jangkauan {0} m
+116|Bonus ras: +{0} pada atribut senjata
+117|{0} +{1} selama {2} mnt
+118|Mengevolusikan ras {0}
+119|Peningkatan maksimum (+10)
+120|Berikutnya +{0}: {1} emas dan {2} {3} (kamu punya {4})
+121|Jual ke NPC: {0} emas
+122|Bandit
+123|Bandit
+124|Perampok
+125|Perampok
+126|Brute
+127|Brute
+128|Penjaga Batu
+129|Perampok di Jalan
+130|Perampok menyerang para pengelana. Usir mereka dari jalan.
+131|Brute di Tambang Batu
+132|Kawanan Ladang
+133|Serigala menyerang ternak di Ladang Valtena.
+134|Penyergapan di Ladang
+135|Bandit bersembunyi di ladang. Temukan dan kalahkan mereka semua.
+136|Jaring di Hutan Kecil
+137|Laba-laba raksasa menguasai Hutan Abu. Bersihkan jalurnya.
+138|Bayangan di Antara Pohon
+139|Hantu berkeliaran di Hutan Abu siang dan malam.
+140|Tulang di Tambang Batu
+141|Kerangka keluar dari lorong-lorong tua tambang batu.
+142|Duri di Perbatasan
+143|Binatang Duri menghalangi jalan ke Lunaris.
+144|Bayangan Senja
+145|Bayangan dari jurang berkeliaran di perbatasan elf.
+146|Penjaga yang Tercemar
+147|Penjaga elf kuno kehilangan akal di hutan Lunaris.
+148|Ghoul Hutan
+149|Ghoul menyebar di akar-akar hutan Lunaris.
+150|Brute menguasai Tambang Batu Tua. Kalahkan mereka agar para penambang bisa kembali bekerja.
+151|Misi solo yang bisa diulang. Ambil dari NPC misi di desa; musuh muncul tersebar di wilayah yang ditunjuk, ditandai titik kuning.
+152|{0}/{1}
+153|Kalahkan {0} {1}  ·  {2} sekaligus  ·  level {3}
+154|Hadiah: {0} emas dan {1} XP
+155|Selesai {0}x
+156|Terima
+157|Batalkan
+158|{0} ({1})  ·  Level {2}  ·  Evolusi {3}
+159|Emas {0}  ·  Rubi {1}
+160|{0} poin atribut bebas (tombol C)
+161|{0} +{1}%  ·  {2}d
+162|Misi: {0} ({1}/{2})
+163|[MURKA]
+164|WASD bergerak · R lari · Mouse melihat · Klik menyerang · Spasi menghindar · Shift menahan (parry di awal) · F berinteraksi · Tab menu · I inventaris · C karakter · V evolusi · J misi · M peta
+165|Kamu tumbang
+166|SERANG
+167|HINDAR
+168|TAHAN
+169|LARI
+170|MENU
+171|Mana tidak cukup
+172|Meleset
+173|PARRY!
+174|Kamu tumbang... bangkit lagi
+175|Level {0}! {1} poin untuk dibagikan (C)
+176|Misi selesai: {0} (+{1} emas, +{2} XP)
+177|+{1} {0}
+178|Inventaris penuh: beberapa item hilang
+179|{0} dikalahkan! Peti diterima
+180|{0} masuk mode MURKA!
+181|Ketuk lagi untuk konfirmasi
+182|Lv {0}
+183|Karakter
+184|Inventaris
+185|Evolusi
+186|Misi
+187|Tutup
+189|Kamu lahir sebagai
+190|Ras {0}  ·  peluang {1}
+191|Ras diundi saat lahir, tanpa pilihan manual. Tampilan hibrida berasal dari skin yang dipilih.
+192|Mulai
+193|Level {0}/{1}
+194|XP {0}/{1}
+195|XP maksimum (level 500)
+196|Evolusi ras {0}/{1}
+197|Poin bebas: {0}
+198|Reset atribut ({0} rubi)
+199|Atribut direset. Bagikan poin lagi.
+200|Belum ada poin yang dibagikan
+201|Ganti ras ({0} rubi, level {1}+)
+202|Ganti ras terbuka di level {0}
+203|Undian mempertahankan {0}. Evolusi ras tetap.
+204|Ras baru: {0} ({1}). Evolusi ras dimulai lagi.
+205|Inventaris {0}/{1}
+206|Rapikan
+207|Terpasang
+208|kosong
+209|Pilih item
+210|Pakai
+211|Pasang
+212|Lepas
+213|Tingkatkan
+214|Buang 1
+215|Buang semua
+216|Evolusi ras: {0}
+217|Tahap {0} dari {1}
+218|{0}: {1}  ·  tahap berikutnya butuh {2}
+219|{0}: {1}  ·  semua tahap selesai
+220|Evolusi
+221|Tahap {0} tercapai!
+222|Evolusi maksimum tercapai
+223|Permata tidak cukup
+224|Pasif saat ini
+225|Di tahap berikutnya
+226|Tahap {0}: membuka supreme ras ({1}).
+227|Tahap {0}: membuka super evolusi ({1}).
+228|selesai
+229|tertunda
+230|Ditingkatkan!
+231|Emas tidak cukup
+232|Material tidak cukup
+233|Hanya perlengkapan yang bisa ditingkatkan
+234|Rubi tidak cukup
+235|Inventaris penuh
+236|Dilepas
+237|Terpasang
+238|Ramuan aktif
+239|Sudah ada ramuan yang lebih kuat aktif
+240|Item ini tidak dipakai langsung
+241|Dibuang
+242|Kerajaan Manusia
+243|Elficardia
+244|Desa Valtena
+245|Ladang Valtena
+246|Hutan Abu
+247|Tambang Batu Tua
+248|Gua Tersembunyi
+249|Perbatasan Lunaris
+250|Desa Lunaris
+251|Hutan Lunaris
+252|Katakombe Valtena
+253|Tambang Terbengkalai
+254|Ruang Makam Abu
+255|Akar Lunaris
+256|Tempat Suci Bertudung
+257|Jurang Perak
+258|Raja Tulang
+259|Mandor Ghoul
+260|Hantu Ruang Makam
+261|Penjaga Duri
+262|Penjaga Bertudung
+263|Bayangan Perak
+264|Rank E
+265|Rank D
+266|Rank C
+267|Rank B
+268|Serigala
+269|Serigala
+270|Laba-laba Hutan
+271|Laba-laba Hutan
+272|Kerangka
+273|Kerangka
+274|Ghoul
+275|Ghoul
+276|Hantu
+277|Hantu
+278|Binatang Duri
+279|Binatang Duri
+280|Penjaga Elf
+281|Penjaga Elf
+282|Bayangan
+283|Bayangan
+284|Iblis
+285|Sumpah Lunaris
+286|Tudung Perak
+287|Jantung Elficardia
+288|Dungeon ditemukan: {0} ({1})
+289|Zona aman: PvP mati
+290|PvP aktif
+291|Level yang disarankan {0}–{1}
+292|Area rahasia ditemukan!
+293|Masuk: {0} · {1} · musuh level {2}
+294|Keluar dari dungeon
+295|{0} ({1})
+296|Sendirian (offline). Online: masuk bersama party-mu (hingga {0} pemain).
+297|Area bersih! Ruangan berikutnya terbuka.
+298|Semua area bersih! Ruang Boss terbuka.
+299|Boss kembali: semua kembali ke awal dungeon.
+300|Boss kembali dalam {0}
+301|Area {0} dari {1} · sisa {2} musuh
+302|Ruang Boss
+303|+{0} rubi
+304|Peta
+305|PETA
+306|Kamu berada di: {0}
+307|Dungeon yang ditemukan
+308|Belum ada. Dekati pintu masuk batu.
+309|Oranye: dungeon dan rank. Merah: Boss lapangan. Emas: area misi. Putih: kamu. Area rahasia baru muncul setelah ditemukan.
+310|Misi progres Elficardia
+311|Masuk ke Elficardia bebas sejak level 1. Misi ini butuh level; ceritanya belum ditulis.
+312|Level {0} tercapai · konten di pembaruan berikutnya
+313|Butuh level {0}
+314|Ganti ras secara offline tidak berlaku; ganti secara online.
+315|Gulungan Gaya Iblis
+316|Pakai untuk mempelajari Gaya Iblis: pukulan berat, lambat, dan sangat kuat.
+317|Gulungan Gaya Malaikat
+318|Pakai untuk mempelajari Gaya Malaikat: kombo cepat, kerusakan per pukulan lebih kecil.
+319|Tinju
+320|Pukulan pendek dan cepat. Gaya awal setiap petarung.
+321|Karate
+322|Pukulan tegas dan tepat, sedikit lebih kuat dari Tinju.
+323|Taekwondo
+324|Tendangan jarak jauh: mengenai dari lebih jauh.
+325|Muay Thai
+326|Sikut dan lutut: pukulan lebih kuat, stamina lebih banyak per pukulan.
+327|Kung Fu
+328|Rangkaian sangat cepat dengan pukulan ringan.
+329|Tinju Rune
+330|Seni elf asli Nexoria: setiap pukulan memakai sedikit mana dan meninggalkan rune.
+331|Gaya Iblis
+332|Serangan berat dan lambat, dengan kerusakan tinggi.
+333|Gaya Malaikat
+334|Kombo cepat, kerusakan per pukulan lebih kecil, kecepatan tinggi.
+335|Rentetan Jab
+336|Hujan pukulan ke depan (kerucut pendek).
+337|Guntur Terbelah
+338|Pukulan garis lurus yang memingsankan 1 d.
+339|Tendangan Siklon
+340|Tendangan berputar yang mengenai semua di sekitar.
+341|Lutut Kekaisaran
+342|Pukulan sangat kuat ke depan; memingsankan 0,6 d.
+343|Tarian Seratus Cakar
+344|Rangkaian berputar yang mengenai sekeliling.
+345|Segel Rune
+346|Lingkaran rune besar: kerusakan area dan pingsan 1,5 d.
+347|Tinju Jurang
+348|Hantaman iblis dengan kerusakan tertinggi di antara semua gaya.
+349|Seratus Sayap Cahaya
+350|Semburan cahaya berbentuk kipas, jeda singkat.
+351|Tebasan Sabit
+352|Tebasan lebar berbentuk kipas ke depan.
+353|Pedang Kataklisma
+354|Hantaman ke tanah yang mengenai sekeliling dan memingsankan.
+355|Iaijutsu Kilat
+356|Tebasan garis yang menembus 7 m.
+357|Pusaran Kapak
+358|Putaran kapak yang mengenai semua di sekitar.
+359|Palu Seismik
+360|Getaran di area luas yang memingsankan 1,2 d.
+361|Seribu Sayatan
+362|Sayatan supercepat ke depan, jeda singkat.
+363|Panen Bayangan
+364|Putaran sabit diselimuti bayangan.
+365|Panah Penembus
+366|Panah yang menembus semua dalam satu garis (22 m).
+367|Ledakan Arkana
+368|Ledakan sihir 6 m di depan (memakai Kekuatan sihir).
+369|Halaman Terlarang
+370|Petir sihir dalam garis yang memingsankan (memakai Kekuatan sihir).
+374|PC atau emulator: WASD berjalan, tahan R untuk lari, klik menyerang, Spasi menghindar, Shift menahan, klik kanan + seret memutar kamera (atau Q/E), F masuk dungeon. Ponsel: joystick di kiri, seret di kanan untuk memutar kamera, LARI menyalakan/mematikan lari.
+376|Tes
+377|Bidik: otomatis (ketuk untuk manual)
+378|Bidik: manual (ketuk untuk otomatis)
+386|Oranye: dungeon dan rank. Merah: Boss lapangan. Lingkaran emas: area misi. Panah putih: kamu. Area rahasia baru muncul setelah ditemukan.
+387|Pintasan hanya untuk tes. Di proyek Unity hanya ada di Editor dan Development Build.
+388|+1 level
+389|+10 level
+390|Ke level 50
+391|+25 permata rasmu
+392|+100 rubi
+393|+5.000 emas dan material
+394|Senjata legendaris
+395|Sembuhkan
+396|Ke perbatasan Elficardia
+397|WASD jalan · R lari · klik serang · Spasi hindar · Shift tahan · G supreme ras · T supreme senjata/gaya · H wujud · Y terbang (Naga) · Q/E kamera · F interaksi · Tab menu · I C V J M
+398|PvP mati (ketua party bisa menyalakannya)
+399|PvP party aktif di dungeon ini
+400|tidak menyerang Iblis
+401|kabur dari Malaikat
+402|Masuk
+403|Buat akun
+404|Nama: 3 sampai 16 huruf, angka, atau _. Kata sandi: 8 sampai 64 karakter.
+405|Menghubungkan…
+406|Masuk dengan sesi tersimpan…
+407|{0} di dekat · {1} ms
+408|Akunmu masuk di perangkat lain. Perangkat ini diputus agar tidak ada yang terduplikasi.
+409|Koneksi ke server terputus (kode {0}).
+410|Server tidak ditemukan. Apakah menyala dan di jaringan yang sama?
+411|Nama tidak valid: pakai 3 sampai 16 huruf, angka, atau _.
+412|Kata sandi harus 8 sampai 64 karakter.
+413|Nama itu sudah ada.
+414|Nama atau kata sandi salah.
+415|Terlalu banyak percobaan. Tunggu 5 menit.
+416|Akun ini diblokir.
+417|Sesi kedaluwarsa. Masuk dengan kata sandimu.
+418|Server sibuk. Coba lagi.
+419|Versi usang. Muat ulang halaman.
+420|Koneksi ditutup. Coba lagi.
+421|Masuk ke akunmu dulu.
+422|Data simpan akun ini bermasalah. Beri tahu administrator.
+423|-{0} ditahan
+424|Pertahanan jebol: tidak ada stamina untuk menahan
+425|Kapten Mirela · Misi
+426|Penjaga Lys · Misi
+427|Toko tes
+428|Bicara dengan {0}
+429|Untuk menerima misi, bicaralah dengan NPC misi (tanda kuning) di desa kerajaannya.
+430|Musuh tersebar di: {0} ({1})
+432|Semua gratis untuk sementara, agar kamu bisa mencoba ras, senjata, dan zirah. Hanya ada di mode offline; online itu curang, jadi mati.
+433|Ganti ras (gratis)
+434|Senjata
+435|Zirah
+436|Jubah
+437|Ambil
+438|{0} masuk ke inventaris.
+439|Sekarang kamu {0}. Evolusi ras dimulai dari nol.
+440|Party
+441|Pasar
+442|Kamu tidak dalam party.
+443|ketua
+444|Keluarkan
+445|Keluar dari party
+446|Undang pemain
+447|Party berisi 1 sampai 8. Sekutu tidak saling serang dalam PvP. Masuklah ke dungeon bersama untuk berbagi instance yang sama.
+448|Nama pemain (online)
+449|Kirim undangan
+450|{0} mengundangmu ke party
+451|Terima
+452|Tolak
+453|Jarahan: bagi
+454|Jarahan: berebut
+455|PvP di dungeon: aktif
+456|PvP di dungeon: mati
+457|Selesai.
+458|Pemain itu sudah dalam party.
+460|Hanya ketua yang bisa melakukannya.
+461|Party sudah berisi 8 pemain.
+462|Tidak ada undangan tertunda.
+463|Kamu tidak bisa mengundang dirimu sendiri.
+464|Pemain tidak ditemukan (harus online).
+465|Kamu mengalahkan {0} dan mendapat {1} emas.
+466|{0} mengalahkanmu. Kamu punya {1} mnt perlindungan (menyerang orang lain membatalkannya).
+467|Memasang iklan biayanya 2% dari harga dalam emas (minimal 1), meski tidak terjual. Item disimpan sampai terjual atau dibatalkan. Item yang terikat akun tidak bisa dijual.
+468|Dijual
+469|Muat ulang
+470|Tidak ada yang dijual saat ini.
+471|Jual
+472|Tidak ada item yang bisa diperdagangkan di inventaris.
+473|Jumlah
+474|Harga
+475|Pasang
+476|Beli
+477|Batal
+478|Terpasang. Biaya dibayar: {0} emas.
+479|Terjual: {0} seharga {1} emas.
+480|Kamu menerima {0} emas dari penjualan saat kamu pergi.
+482|Item tidak ditemukan.
+483|Item terikat akun: tidak bisa dijual.
+484|Harga tidak valid.
+485|Jumlah tidak valid.
+486|Emas tidak cukup untuk biaya iklan.
+487|Batas 20 iklan.
+488|Iklan itu sudah tidak ada.
+489|Kamu tidak bisa membeli iklanmu sendiri.
+490|Emas tidak cukup.
+491|Inventaris penuh.
+492|Iklan itu bukan milikmu.
+493|Event: Orc Raksasa ada di Ladang Valtena!
+494|Event: Orc Raksasa muncul di Ladang Valtena!
+495|Orc Raksasa masuk mode Murka ({0}/2)!
+496|Orc Raksasa tumbang! Semua yang memberi kerusakan mendapat hadiah.
+497|Orc Raksasa
+499|Tubuh: pria (ganti)
+500|Tubuh: wanita (ganti)
+501|Unduh karakter untuk main offline
+502|Karakter diunduh. "Main offline" muncul di layar masuk; saat online lagi, progres dikirim dan divalidasi.
+503|Browser ini tidak mengizinkan menyimpan karakter.
+504|Hapus data simpan perangkat ini dan mulai lagi
+505|Data simpan perangkat ini dimuat: lanjut dari terakhir kali.
+506|Mode offline: progres disimpan di perangkat ini sampai kamu sinkron online.
+507|Progres offline disinkronkan: +{0} XP, +{1} emas, {2} jenis item.
+508|Sebagian progres offline melewati batas aman dan tidak dimasukkan: {0} XP, {1} emas, {2} jenis item.
+510|Sinkronisasi ditolak: data offline tidak cocok dengan server.
+511|Progres offline ini sudah disinkronkan sebelumnya.
+512|Sinkronisasi ditolak: waktu tidak valid.
+513|Sinkronisasi ditolak: data simpan offline rusak.
+514|Server tidak menerima sinkronisasi offline.
+515|Buat
+516|Guild
+517|Peringkat
+518|Panel
+519|Resep: pakai material dan emas untuk membuat senjata, zirah, ramuan, dan material. Tidak pernah gagal.
+520|emas
+522|Dibuat! Masuk ke inventaris.
+523|Resep tidak dikenal.
+524|Level tidak cukup untuk resep ini.
+526|Material kurang.
+528|Pencapaian
+529|musuh {0} · Boss {1} · PvP {2} · item dibuat {3}
+530|Perburuan pertama
+531|Pemburu (500 musuh)
+532|Pembasmi Boss (10)
+533|Duelis (10 kemenangan PvP)
+534|Pengrajin (10 item)
+535|Bangkit (evolusi 5)
+536|Super berevolusi (evolusi 10)
+537|Kaya (100.000 emas)
+538|Veteran (level 50)
+539|Supreme (G): {0} — {1}
+540|Super evolusi (H): {0}
+541|terbuka
+542|terbuka di evolusi {0}
+543|Masih mengisi: {0} d
+544|Supreme rasmu terbuka di evolusi ras 5.
+545|Super evolusi terbuka di evolusi ras 10.
+546|Masih terkunci oleh evolusi ras.
+547|Kamu tumbang.
+548|Sudah aktif.
+549|Super evolusi berakhir.
+550|Tekad Tak Tergoyahkan
+551|Hujan Bintang
+552|Gempa Perang
+553|Amukan Liar
+554|Bulan Merah Darah
+555|Napas Naga
+556|Penghakiman Surgawi
+557|Api Neraka
+558|Manusia Super Berevolusi! +70% untuk semua selama 30 d.
+559|Wujud Astral! Selama 30 d.
+560|Murka Leluhur! Selama 30 d.
+561|Binatang Purba! Selama 30 d.
+562|Penguasa Malam! Selama 30 d.
+563|Malaikat Agung! Selama 30 d.
+564|Iblis Agung! Selama 30 d.
+565|Naga Terbangun! Terbang selama 30 d.
+566|Buat guild
+567|Guild punya nama, simbol, warna lambang, dan hingga 30 anggota. Guild tidak menguasai wilayah.
+568|Nama (3 sampai 20 huruf)
+569|Simbol
+570|Warna lambang
+571|Keluar dari guild
+572|Undangan dari guild {0}
+574|Perisai
+576|Bulan
+577|Matahari
+579|Mahkota
+580|Api
+582|Nama tidak valid (3 sampai 20 huruf, angka, spasi, atau _).
+583|Nama guild itu sudah ada.
+584|Sudah dalam guild.
+585|Kamu tidak dalam guild.
+587|Guild penuh (30).
+588|Tidak ada undangan tertunda.
+590|Level
+591|PvP
+592|Boss
+593|Kekayaan
+595|Belum ada.
+596|Tanpa izin.
+597|Pemain
+598|Nama pemain
+599|Item (id)
+601|Berikan item
+602|Berikan emas
+603|Pergi ke
+605|Ban (2 klik)
+606|Cabut ban
+607|Dunia dan event
+608|Pesan untuk semua
+609|Kirim pengumuman
+610|Respawn Orc Raksasa (mnt)
+611|Simpan respawn
+612|Mulai event sekarang
+613|Semua dijalankan dan diperiksa di server serta dicatat di dados/admin.log.
+614|Kamu keluar dari dungeon.
+615|Boss dikalahkan! Ia kembali dalam {0} mnt (lalu semua kembali ke awal).
+616|Party: {0} di instance · {1} {2}
+617|· PvP party aktif
+618|Mendekatlah ke pintu masuk (atau lingkaran keluar).
+619|Temukan dungeon ini sebelum masuk.
+620|Kamu sudah berada di dungeon.
+621|Terlalu banyak dungeon terbuka. Coba sebentar lagi.
+622|Instance party-mu penuh (8 pemain).
+623|Terima misi dari NPC di desa kerajaannya.
+624|Selesaikan atau batalkan misi saat ini dulu.
+625|Misi tidak dikenal.
+626|Gaya
+627|Master Kaito · Gaya bertarung
+628|Master Aerin · Gaya bertarung
+629|Gaya awal (setiap karakter sudah menguasainya).
+630|Hanya dengan item {0} (jarahan langka Boss, 2%).
+631|Master {0} · level {1} · {2} emas.
+632|dipakai
+633|dipelajari
+634|Kerusakan per pukulan ×{0} · pukulan/d ×{1} · jangkauan {2} m · stamina {3} · mana {4}
+635|({0} mana, jeda {1} d)
+637|Pelajari ({0} emas)
+638|Saat memakai senjata, pukulan dan supreme (T) berasal dari senjata. Lepas senjata untuk bertarung dengan {0}.
+639|Tanpa senjata: kamu bertarung dengan {0}.
+640|Supreme senjata/gaya (T): {0} — {1}
+641|Untuk belajar, bicaralah dengan master gaya di desa (Valtena atau Lunaris).
+642|Kamu mempelajari {0}!
+643|Sekarang kamu bertarung dengan {0}.
+644|Gaya tidak dikenal.
+645|Kamu sudah menguasai gaya itu.
+646|Level tidak cukup untuk {0}.
+647|Emas tidak cukup untuk mempelajari {0}.
+648|{0} hanya bisa dipelajari dengan gulungan.
+649|Pelajari {0} sebelum memakainya.
+650|Bicaralah dengan master dari kerajaan gaya itu, di dalam desa.
+651|Gulungan dipakai: gaya baru dipelajari! Ganti di tab Gaya.
+652|Supreme senjata/gaya terbuka di evolusi ras 5.
+653|Hanya Naga yang bisa terbang, dan hanya saat Super evolusi aktif (H).
+654|Terbang! Memakai stamina. Y untuk mendarat.
+655|Kamu mendarat.
+656|Di udara, pukulan jarak dekat tidak mencapai tanah: pakai supreme atau busur/sihir.
+657|Stamina tidak cukup.
+658|Pratinjau web untuk melihat dan mencoba. Game sebenarnya adalah proyek Unity.
+664|SUPREME
+665|WUJUD
+666|SENJATA
+667|TERBANG
+670|Obrolan
+671|Keluar
+672|Mode offline · kembali online
+673|Pesan (Enter kirim, Esc batal)
+674|Pesan obrolan
+677|Nama pengguna
+678|Kata sandi
+679|Main offline (karakter diunduh)
+680|Masuk lagi
+681|Bahasa
+682|Memuat data game…
+683|Membangun kerajaan…
+684|Memilih rasmu…
+685|Tidak bisa membuka pratinjau: {0}
+687|Terjemahan otomatis, masih ditinjau. Teks aslinya berbahasa Portugis.
+371|Grafis: Rendah
+372|Grafis: Sedang
+373|Grafis: Tinggi

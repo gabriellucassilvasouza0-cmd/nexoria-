@@ -1,0 +1,644 @@
+0|Mutum
+1|Mutane masu gauraye jini da ɗan alamar tsoffin halittu. Suna da daidaito a komai kuma suna dacewa da kowane makami da salo.
+2|Elf
+3|Gauraye na mutum da ruhin daji. Masu sauri kuma masu jituwa da sihiri, ƙwararru a baka da tsafi.
+4|Orc
+5|Gauraye na mutum da orc na tsauni. Jiki mai ƙarfi da ƙarfi danye don manyan makamai.
+6|Mutum-dabba
+7|Gauraye na mutum da dabbar daji. Ji mai kaifi, gudu da bugu marasa tsayawa.
+8|Vampire
+9|Gauraye na mutum da halittar dare. Bugu masu sauri kuma daidai, duhun sihiri a jini.
+10|Mala'ika
+11|Gauraye na mutum da halittar sama. Gudu, haske da mana mai yawa.
+12|Aljani
+13|Gauraye na mutum da aljani. Hare-hare masu nauyi na rushewa da jikin da ke da wuyar faɗuwa.
+14|Dragon
+15|Gauraye na mutum da dragon. Ɓawo mai tauri, rai mai yawa da tsohon ƙarfi.
+16|Na yau da kullum
+17|Ba kasafai ba
+18|Na jaruntaka
+19|Na almara
+21|Ba na kowa ba
+25|Na tatsuniya
+26|Ƙarfi
+27|Lahani na jiki
+28|Kuzari
+29|Iyakar rai
+30|Juriya
+31|Kariya da rage lahani
+32|Saurin jiki
+33|Gudu da stamina don kauce wa
+34|Hankali
+35|Ƙarfin sihiri
+36|Ruhi
+37|Mana da juriyar sihiri
+38|Daidaito
+39|Daidaiton hare-hare daga nesa
+40|Rai
+41|Hari
+42|Kariya
+44|Mana
+45|Stamina
+46|Gudu
+47|Daidaito daga nesa
+48|Takobi
+49|Babban takobi
+50|Katana
+51|Gatari
+52|Guduma
+53|Wuƙa
+54|Baka
+55|Sanda
+56|Littafin sihiri
+57|Lauje
+58|Makami
+59|Sulke
+60|Alkyabba
+61|Magani
+62|Asalin jinsi
+63|Kaya
+66|Juriya
+67|Takobin ƙarfe
+68|Babban takobin ƙarfe
+69|Katana na ƙarfe
+70|Gatarin ƙarfe
+71|Gudumar ƙarfe
+72|Wuƙar ƙarfe
+73|Bakan farauta
+74|Sandar itace
+75|Littafin almajiri
+76|Takobin karfen ƙarfe
+77|Katana na wata
+78|Sandar rune
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Sulken fata
+84|Sulken sarƙa
+85|Sulken jarumi
+86|Alkyabbar matafiyi
+87|Alkyabbar mai sihiri
+88|Alkyabbar asiri
+89|Dutsen ƙarfe
+90|Fatar dabba
+91|Lu'ulu'un sihiri
+92|Ƙaramin maganin ƙarfi
+93|Matsakaicin maganin ƙarfi
+94|Babban maganin ƙarfi
+95|Babba sosai maganin ƙarfi
+96|Ƙaramin maganin gudu
+97|Matsakaicin maganin gudu
+98|Babban maganin gudu
+99|Babba sosai maganin gudu
+100|Ƙaramin maganin juriya
+101|Matsakaicin maganin juriya
+102|Babban maganin juriya
+103|Babba sosai maganin juriya
+104|Asalin mutum
+105|Asalin elf
+106|Asalin orc
+107|Asalin dabba
+108|Asalin vampire
+109|Asalin mala'ika
+110|Asalin aljani
+111|Asalin dragon
+112|An ɗaure da asusu
+113|Yana amfani da mana {0} a kowane hari
+114|Yana amfani da stamina {0} a kowane hari
+115|Isa {0} m
+116|Ƙarin jinsi: +{0} ga sifofin makami
+117|{0} +{1} na minti {2}
+118|Yana haɓaka jinsin {0}
+119|Iyakar ingantawa (+10)
+120|+{0} na gaba: zinare {1} da {2} {3} (kana da {4})
+121|Sayar wa NPC: zinare {0}
+122|Ɗan fashi
+123|'Yan fashi
+124|Mai wawure
+125|Masu wawure
+126|Ɗan daba
+127|'Yan daba
+128|Mai gadin dutse
+129|Masu wawure a hanya
+130|Masu wawure suna kai wa matafiya hari. Kore su daga hanya.
+131|'Yan daban ma'adanin dutse
+132|Garken kerkeci na gona
+133|Kerkeci suna kai wa garkunan Gonakin Valtena hari.
+134|Kwanton ɓauna a gona
+135|'Yan fashi sun ɓuya a gonaki. Nemo su ka ci su duka.
+136|Saƙa a kurmi
+137|Manyan gizo-gizo sun mamaye Kurmin Toka. Share hanya.
+138|Inuwoyi a cikin bishiyoyi
+139|Fatalwowi suna yawo a Kurmin Toka dare da rana.
+140|Ƙasusuwa a ma'adani
+141|Kwarangwal sun fito daga tsoffin ramukan ma'adani.
+142|Ƙaya a iyaka
+143|Dabbobin ƙaya sun toshe hanyar zuwa Lunaris.
+144|Inuwoyin magariba
+145|Inuwoyi daga zurfi suna yawo a iyakar elf.
+146|Masu gadi da suka lalace
+147|Tsoffin masu gadin elf sun rasa hankalinsu a dajin Lunaris.
+148|Ghoul na daji
+149|Ghoul sun bazu a tushen Dajin Lunaris.
+150|'Yan daba sun mamaye tsohon ma'adanin dutse. Ka ci su don masu haƙar ma'adinai su koma aiki.
+151|Ayyuka na mutum ɗaya masu maimaituwa. Karɓe su daga NPC na ayyuka a ƙauye; abokan gaba suna bayyana a warwatse a yankin da aka ambata kuma ana yi musu alama da ɗigon rawaya.
+152|{0}/{1}
+153|Ci {0} {1}  ·  {2} a lokaci ɗaya  ·  mataki {3}
+154|Lada: zinare {0} da {1} XP
+155|An kammala sau {0}
+156|Karɓa
+157|Bari
+158|{0} ({1})  ·  mataki {2}  ·  ci gaba {3}
+159|Zinare {0}  ·  Yaƙutu {1}
+160|Maki {0} na sifa marasa amfani (maɓallin C)
+161|{0} +{1}%  ·  {2}s
+162|Aiki: {0} ({1}/{2})
+163|[FUSHI]
+164|WASD tafiya · R gudu · linzamin kwamfuta duba · danna hari · Space kauce · Shift tare (a farko parry) · F magana · Tab menu · I jaka · C hali · V ci gaba · J ayyuka · M taswira
+165|KA FAƊI
+166|Hari
+167|Kauce
+168|Tare
+169|Gudu
+170|Menu
+171|Mana bai isa ba
+172|Kuskure
+173|Parry!
+174|Ka faɗi... kana tashi
+175|Mataki {0}! Maki {1} don rarrabawa (C)
+176|An kammala aiki: {0} (+{1} zinare, +{2} XP)
+177|+{1} {0}
+178|Jaka ta cika: wasu kayayyaki sun ɓace
+179|An ci {0}! An samu akwati
+180|{0} ya yi FUSHI!
+181|Taɓa sake don tabbatarwa
+182|Mataki {0}
+183|Hali
+184|Jaka
+185|Ci gaba
+186|Ayyuka
+187|Rufe
+189|An haife ka a matsayin
+190|Jinsin {0}  ·  dama {1}
+191|Ana zaɓen jinsi da sa'a lokacin haihuwa, ba a zaɓa da hannu. Kamannin gauraye ya fito daga fatar da ka zaɓa.
+192|Fara
+193|Mataki {0}/{1}
+194|XP {0}/{1}
+195|XP ya kai iyaka (mataki 500)
+196|Ci gaban jinsi {0}/{1}
+197|Maki marasa amfani: {0}
+198|Sake saita sifofi (yaƙutu {0})
+199|An sake saita sifofi. Sake rarraba maki.
+200|Babu makin da aka rarraba
+201|Canza jinsi (yaƙutu {0}, mataki {1}+)
+202|Canza jinsi yana buɗewa a mataki {0}
+203|Sa'a ta ci gaba da {0}. An adana ci gaban jinsi.
+204|Sabon jinsi: {0} ({1}). Ci gaban jinsi zai sake farawa.
+205|Jaka {0}/{1}
+206|Tsara
+207|Abin da aka sa
+208|Babu komai
+209|Zaɓi abu
+210|Yi amfani
+211|Sa
+212|Cire
+213|Inganta
+214|Jefar 1
+215|Jefar duka
+216|Ci gaban jinsi: {0}
+217|Mataki {0} cikin {1}
+218|{0}: {1}  ·  matakin gaba yana kashe {2}
+219|{0}: {1}  ·  an kammala duk matakai
+220|Ci gaba
+221|Ka kai mataki {0}!
+222|An kai iyakar ci gaba
+223|Asali bai isa ba
+224|Ƙwarewa marasa aiki na yanzu
+225|A mataki na gaba
+226|Mataki {0}: yana buɗe babban ƙwarewar jinsi ({1}).
+227|Mataki {0}: yana buɗe Babban Ci Gaba ({1}).
+228|An gama
+229|Ana jira
+230|An inganta!
+231|Zinare bai isa ba
+232|Kaya ba su isa ba
+233|Kayan yaƙi kaɗai ake ingantawa
+234|Yaƙutu bai isa ba
+235|Jaka ta cika
+236|An cire
+237|An sa
+238|Magani yana aiki
+239|Akwai magani mafi ƙarfi da ke aiki
+240|Ba a amfani da wannan abu kai tsaye
+241|An jefar
+242|Masarautar Mutane
+243|Elficardia
+244|Ƙauyen Valtena
+245|Gonakin Valtena
+246|Kurmin Toka
+247|Tsohon Ma'adanin Dutse
+248|Kogon Ɓoye
+249|Iyakar Lunaris
+250|Ƙauyen Lunaris
+251|Dajin Lunaris
+252|Kabarin Ƙarƙashin Ƙasa na Valtena
+253|Ma'adanin da aka Watsar
+254|Kabarin Toka
+255|Tushen Lunaris
+256|Wurin Ibada mai Lulluɓi
+257|Zurfin Azurfa
+258|Sarkin Ƙasusuwa
+259|Ghoul Mai Kula
+260|Fatalwar Kabari
+261|Mai Kula da Ƙaya
+262|Mai Gadi mai Lulluɓi
+263|Inuwar Azurfa
+264|Daraja E
+265|Daraja D
+266|Daraja C
+267|Daraja B
+268|Kerkeci
+269|Kerkeci
+270|Gizo-gizon daji
+271|Gizo-gizon daji
+272|Kwarangwal
+273|Kwarangwal
+274|Ghoul
+275|Ghoul
+276|Fatalwa
+277|Fatalwowi
+278|Dabbar ƙaya
+279|Dabbobin ƙaya
+280|Mai gadin elf
+281|Masu gadin elf
+282|Inuwa
+283|Inuwoyi
+284|Mai aljani
+285|Rantsuwar Lunaris
+286|Lulluɓin Azurfa
+287|Zuciyar Elficardia
+288|An gano kurkuku: {0} ({1})
+289|Yanki mai aminci: PvP a kashe
+290|PvP a kunne
+291|Matakin da aka ba da shawara {0}–{1}
+292|An gano yanki na asiri!
+293|Shiga: {0} · {1} · abokan gaba mataki {2}
+294|Fita daga kurkuku
+295|{0} ({1})
+296|Kai kaɗai (ba a layi). A layi: shiga tare da ƙungiyarka (har zuwa 'yan wasa {0}).
+297|An share yanki! Ɗaki na gaba ya buɗe.
+298|An share duk yankuna! Ɗakin Boss ya buɗe.
+299|Boss ya dawo: kowa yana komawa farkon kurkuku.
+300|Boss zai dawo cikin {0}
+301|Yanki {0} cikin {1} · abokan gaba {2} sun rage
+302|Ɗakin Boss
+303|+{0} yaƙutu
+304|Taswira
+305|Taswira
+306|Kana nan: {0}
+307|Kurkukun da aka gano
+308|Babu tukuna. Ka kusanci ƙofofin dutse.
+309|Lemu: kurkuku da daraja. Ja: boss a sararin duniya. Zinare: yankin aiki. Fari: kai. Yankunan asiri suna bayyana ne kawai bayan an gano su.
+310|Ayyukan ci gaba na Elficardia
+311|Shiga Elficardia a buɗe yake tun mataki 1. Waɗannan ayyuka suna buƙatar mataki; ba a rubuta labarinsu ba tukuna.
+312|An kai mataki {0} · abun ciki a sabuntawa ta gaba
+313|Ana buƙatar mataki {0}
+314|Canza jinsi ba a layi ba ba ya ƙirguwa; canza shi a layi.
+315|Takardar Salon Aljani
+316|Yi amfani don koyon Salon Aljani: bugu masu nauyi, a hankali kuma masu yawan lahani.
+317|Takardar Salon Mala'ika
+318|Yi amfani don koyon Salon Mala'ika: jerin bugu masu sauri, ƙaramin lahani a kowane bugu.
+319|Dambe
+320|Naushi gajeru kuma masu sauri. Salon farko na kowane mayaƙi.
+321|Karate
+322|Bugu masu tsafta kuma daidai, ɗan ƙarfi fiye da dambe.
+323|Taekwondo
+324|Shura mai nisa: yana kaiwa daga nesa.
+325|Muay Thai
+326|Gwiwar hannu da gwiwa: bugu mafi ƙarfi, ƙarin stamina a kowane bugu.
+327|Kung Fu
+328|Jerin bugu masu sauƙi da sauri sosai.
+329|Naushin Rune
+330|Fasahar elf ta asali ta Nexoria: kowane naushi yana amfani da ɗan mana kuma yana barin rune.
+331|Salon Aljani
+332|Hare-hare masu nauyi a hankali da lahani mai yawa.
+333|Salon Mala'ika
+334|Jerin bugu masu sauri, ƙaramin lahani a kowane bugu da gudu mai yawa.
+335|Ruwan Jab
+336|Ruwan naushi a gaba (gajeren mazugi).
+337|Tsawa Mai Tsagewa
+338|Bugu a layi madaidaici da ke dimautarwa na daƙiƙa 1.
+339|Shurar Guguwa
+340|Shura mai juyawa da ke bugun kowa a kusa.
+341|Gwiwar Sarauta
+342|Bugu mai ƙarfi sosai a gaba; yana dimautarwa na daƙiƙa 0.6.
+343|Rawar Farce Ɗari
+344|Jerin juyawa da ke bugawa ko'ina.
+345|Hatimin Rune
+346|Babban da'irar rune: lahani a yanki da dimauta na daƙiƙa 1.5.
+347|Naushin Zurfi
+348|Bugun aljani mai lahani mafi yawa cikin duk salo.
+349|Fuka-fuki Ɗari na Haske
+350|Fashewar haske mai siffar fanka, ɗan jira.
+351|Bugun Jinjirin Wata
+352|Bugu mai faɗi mai siffar fanka a gaba.
+353|Kaifin Bala'i
+354|Bugu a ƙasa da ke bugawa a kusa kuma yana dimautarwa.
+355|Iaijutsu na Walƙiya
+356|Bugu a layi da ke yanke mita 7.
+357|Guguwar Gatari
+358|Juyawa da gatari, ana bugun kowa a kusa.
+359|Gudumar Girgizar Ƙasa
+360|Girgiza a babban yanki da ke dimautarwa na daƙiƙa 1.2.
+361|Yanka Dubu
+362|Yanka masu sauri sosai a gaba, ɗan jira.
+363|Girbin Inuwa
+364|Juyin lauje da inuwa ta lulluɓe.
+365|Kibiya Mai Huda
+366|Kibiya da ke huda kowa a layi ɗaya (m 22).
+367|Fashewar Asiri
+368|Fashewar sihiri m 6 a gaba (yana amfani da ƙarfin sihiri).
+369|Shafin da aka Hana
+370|Walƙiyar sihiri a layi da ke dimautarwa (yana amfani da ƙarfin sihiri).
+374|PC ko emulator: WASD tafiya, riƙe R don gudu, danna don hari, Space kauce, Shift tare, maɓallin dama + ja don juya kyamara (ko Q/E), F shiga kurkuku. Waya: joystick a hagu, ja a dama don juya kyamara, maɓallin Gudu yana kunna da kashe gudu.
+376|Gwaje-gwaje
+377|Nufi: atomatik (taɓa don hannu)
+378|Nufi: da hannu (taɓa don atomatik)
+386|Lemu: kurkuku da daraja. Ja: boss a sararin duniya. Da'irar zinare: yankin aiki. Kibiya fara: kai. Yankunan asiri suna bayyana ne kawai bayan an gano su.
+387|Gajerun hanyoyi don gwaji kaɗai. A aikin Unity suna nan kawai a Editor da ginin Development.
+388|+1 mataki
+389|+10 matakai
+390|Je mataki 50
+391|+25 asalin jinsinka
+392|+100 yaƙutu
+393|+5,000 zinare da kaya
+394|Makamin almara
+395|Warkar
+396|Je iyakar Elficardia
+397|WASD tafiya · R gudu · danna hari · Space kauce · Shift tare · G babban ƙwarewar jinsi · T babban ƙwarewar makami/salo · H siffa · Y tashi (dragon) · Q/E kyamara · F magana · Tab menu · I C V J M
+398|PvP a kashe (shugaban ƙungiya zai iya kunna shi)
+399|PvP na ƙungiya a kunne a wannan kurkuku
+400|Ba ya kai wa aljanu hari
+401|Yana gudu daga mala'iku
+402|Shiga
+403|Ƙirƙiri asusu
+404|Suna: haruffa 3 zuwa 16, lambobi ko _. Kalmar sirri: haruffa 8 zuwa 64.
+405|Ana haɗawa…
+406|Ana shiga da zaman da aka adana…
+407|{0} kusa · {1} ms
+408|An shiga asusunka a wata na'ura. An katse wannan na'ura don kada wani abu ya ninka.
+409|Haɗi da sabar ya yanke (lamba {0}).
+410|Ba a sami sabar ba. Tana kunne kuma a cikin hanyar sadarwa ɗaya?
+411|Suna mara inganci: yi amfani da haruffa 3 zuwa 16, lambobi ko _.
+412|Kalmar sirri dole ta kasance haruffa 8 zuwa 64.
+413|Wannan suna ya riga ya wanzu.
+414|Suna ko kalmar sirri ba daidai ba ne.
+415|Ƙoƙari da yawa. Jira minti 5.
+416|An toshe wannan asusu.
+417|Zama ya ƙare. Shiga da kalmar sirrinka.
+418|Sabar tana da aiki. Sake gwadawa.
+419|Tsohon sigar. Sake loda shafin.
+420|Haɗi ya rufe. Sake gwadawa.
+421|Fara shiga asusunka.
+422|Ajiyar wannan asusu tana da matsala. Sanar da mai gudanarwa.
+423|-{0} an tare
+424|Kariya ta karye: babu stamina don tarewa
+425|Kyaftin Mirela · Ayyuka
+426|Mai Gadi Lis · Ayyuka
+427|Shagon gwaji
+428|Yi magana da {0}
+429|Don karɓar aiki, yi magana da NPC na ayyuka (alamar rawaya) a ƙauyen masarautarsa.
+430|Abokan gaba sun warwatsu a: {0} ({1})
+432|Komai kyauta ne a yanzu don ka gwada jinsi, makamai da sulke. Yana nan ne kawai a yanayin ba a layi ba; a layi zai zama zamba, don haka a kashe yake.
+433|Canza jinsi (kyauta)
+434|Makamai
+435|Sulke
+436|Alkyabbobi
+437|Ɗauka
+438|{0} ya shiga jaka.
+439|Yanzu kai {0} ne. Ci gaban jinsi ya fara daga sifili.
+440|Ƙungiya
+441|Kasuwa
+442|Ba ka cikin ƙungiya.
+443|shugaba
+444|Kori
+445|Bar ƙungiya
+446|Gayyaci ɗan wasa
+447|Ƙungiyoyi na 1 zuwa 8. Abokai ba sa kai wa juna hari a PvP. Ku shiga kurkuku tare don raba instance ɗaya.
+448|Sunan ɗan wasa (a layi)
+449|Aika gayyata
+450|{0} ya gayyace ka cikin ƙungiya
+451|Karɓa
+452|Ƙi
+453|Ganima: rabawa
+454|Ganima: gasa
+455|PvP a kurkuku: a kunne
+456|PvP a kurkuku: a kashe
+457|An gama.
+458|Wannan ɗan wasa ya riga ya kasance a ƙungiya.
+460|Shugaba kaɗai zai iya.
+461|Ƙungiya ta riga ta sami 'yan wasa 8.
+462|Babu gayyata da ke jira.
+463|Ba za ka iya gayyatar kanka ba.
+464|Ba a sami ɗan wasa ba (dole ya kasance a layi).
+465|Ka ci {0} kuma ka sami zinare {1}.
+466|{0} ya ci ka. Kana da kariyar minti {1} (kai wa wani hari yana soke ta).
+467|Saka kaya kasuwa yana kashe 2% na farashi a zinare (aƙalla 1), ko da ba a sayar ba. Ana riƙe abu har sai an sayar ko an soke. Kayan da aka ɗaure da asusu ba sa sayarwa.
+468|Ana sayarwa
+469|Sabunta
+470|Babu abin sayarwa a yanzu.
+471|Sayar
+472|Babu abin da za a iya sayarwa a jaka.
+473|Adadi
+474|Farashi
+475|Saka kasuwa
+476|Saya
+477|Soke
+478|An saka. Kuɗin da aka biya: zinare {0}.
+479|An sayar: {0} kan zinare {1}.
+480|Ka karɓi zinare {0} daga sayarwar da aka yi lokacin da ba ka nan.
+482|Ba a sami abu ba.
+483|Abu da aka ɗaure da asusu: ba a sayarwa.
+484|Farashi mara inganci.
+485|Adadi mara inganci.
+486|Zinare bai isa ba don kuɗin saka kasuwa.
+487|Iyaka kaya 20 a kasuwa.
+488|Wannan kayan kasuwa ba ya nan.
+489|Ba za ka iya sayen kayanka ba.
+490|Zinare bai isa ba.
+491|Jaka ta cika.
+492|Wannan kayan kasuwa ba naka ba ne.
+493|Lamari: Babban Orc yana Gonakin Valtena!
+494|Lamari: Babban Orc ya bayyana a Gonakin Valtena!
+495|Babban Orc ya yi fushi ({0}/2)!
+496|Babban Orc ya faɗi! Duk wanda ya yi masa lahani ya karɓi lada.
+497|Babban Orc
+499|Jiki: namiji (canza)
+500|Jiki: mace (canza)
+501|Sauke hali don yin wasa ba a layi ba
+502|An sauke hali. "Yi wasa ba a layi ba" zai bayyana a allon shiga; idan ka dawo layi, za a aika kuma a duba ci gaba.
+503|Wannan burauza bai bari a adana hali ba.
+504|Goge ajiyar wannan na'ura ka sake farawa
+505|An loda ajiyar wannan na'ura: ana ci gaba daga inda ka tsaya.
+506|Yanayin ba a layi ba: ci gaba yana zama a wannan na'ura har zuwa daidaitawa a layi.
+507|An daidaita ci gaba na ba a layi ba: +{0} XP, +{1} zinare, nau'ikan kaya {2}.
+508|Wani ɓangare na ci gaban ba a layi ba ya wuce iyakar aminci kuma ba a ƙara shi ba: {0} XP, zinare {1}, nau'ikan kaya {2}.
+510|An ƙi daidaitawa: bayanan ba a layi ba ba su dace da sabar ba.
+511|An riga an daidaita wannan ci gaba na ba a layi ba.
+512|An ƙi daidaitawa: lokaci mara inganci.
+513|An ƙi daidaitawa: ajiyar ba a layi ba ta lalace.
+514|Sabar ba ta karɓar daidaitawa na ba a layi ba.
+515|Ƙera
+516|Ƙungiyar 'yan uwa
+517|Matsayi
+518|Fanel
+519|Girke-girke: kashe kaya da zinare don ƙera makamai, sulke, magunguna da kaya. Ba ya taɓa kasawa.
+520|Zinare
+522|An ƙera! Ya shiga jaka.
+523|Girke-girke da ba a sani ba.
+524|Mataki bai isa ba don wannan girke-girke.
+526|Kaya ba su isa ba.
+528|Nasarori
+529|Abokan gaba {0} · Boss {1} · PvP {2} · kayan da aka ƙera {3}
+530|Farauta ta farko
+531|Mafarauci (abokan gaba 500)
+532|Mai kashe boss (10)
+533|Mai fafatawa (nasarar PvP 10)
+534|Mai sana'a (kaya 10)
+535|Wanda ya farka (ci gaba 5)
+536|Babban ci gaba (ci gaba 10)
+537|Mai arziki (zinare 100,000)
+538|Gogaggen ɗan wasa (mataki 50)
+539|Babban ƙwarewa (G): {0} — {1}
+540|Babban Ci Gaba (H): {0}
+541|an buɗe
+542|yana buɗewa a ci gaba {0}
+543|Har yanzu yana caji: {0}s
+544|Babban ƙwarewar jinsinka yana buɗewa a ci gaban jinsi 5.
+545|Babban Ci Gaba yana buɗewa a ci gaban jinsi 10.
+546|Har yanzu a kulle saboda ci gaban jinsi.
+547|Ka faɗi.
+548|Ya riga yana aiki.
+549|Babban Ci Gaba ya ƙare.
+550|Ƙuduri Mara Girgiza
+551|Ruwan Taurari
+552|Girgizar Yaƙi
+553|Haukan Daji
+554|Jan Wata
+555|Numfashin Dragon
+556|Hukuncin Sama
+557|Wutar Jahannama
+558|Babban Mutum da ya Ci Gaba! +70% a komai na daƙiƙa 30.
+559|Siffar Taurari! Na daƙiƙa 30.
+560|Fushin Kakanni! Na daƙiƙa 30.
+561|Dabbar Farko! Na daƙiƙa 30.
+562|Ubangijin Dare! Na daƙiƙa 30.
+563|Babban Mala'ika! Na daƙiƙa 30.
+564|Babban Aljani! Na daƙiƙa 30.
+565|Dragon da ya Farka! Tashi na daƙiƙa 30.
+566|Ƙirƙiri ƙungiyar 'yan uwa
+567|Ƙungiyoyin 'yan uwa suna da suna, alama, launin tambari da membobi har 30. Ba sa mallakar ƙasa.
+568|Suna (haruffa 3 zuwa 20)
+569|Alama
+570|Launin tambari
+571|Bar ƙungiyar 'yan uwa
+572|Gayyata daga ƙungiyar {0}
+574|Garkuwa
+576|Wata
+577|Rana
+579|Kambi
+580|Harshen wuta
+582|Suna mara inganci (haruffa 3 zuwa 20, lambobi, sarari ko _).
+583|Wannan sunan ƙungiya ya riga ya wanzu.
+584|Ka riga ka kasance a ƙungiya.
+585|Ba ka cikin ƙungiyar 'yan uwa.
+587|Ƙungiya ta cika (30).
+588|Babu gayyata da ke jira.
+590|Mataki
+591|PvP
+592|Boss
+593|Arziki
+595|Babu kowa tukuna.
+596|Ba ka da izini.
+597|'Yan wasa
+598|Sunan ɗan wasa
+599|Abu (id)
+601|Ba da abu
+602|Ba da zinare
+603|Je wurin
+605|Toshe (danna 2)
+606|Cire toshewa
+607|Duniya da lamura
+608|Saƙo ga kowa
+609|Aika sanarwa
+610|Dawowar Babban Orc (minti)
+611|Adana dawowa
+612|Fara lamari yanzu
+613|Komai yana gudana kuma ana duba shi a sabar, kuma ana rubuta shi a dados/admin.log.
+614|Ka fita daga kurkuku.
+615|An ci Boss! Zai dawo cikin minti {0} (sannan kowa zai koma farko).
+616|Ƙungiya: {0} a instance · {1} {2}
+617|· PvP na ƙungiya a kunne
+618|Ƙara kusantar ƙofar shiga (ko da'irar fita).
+619|Gano wannan kurkuku kafin shiga.
+620|Ka riga ka kasance a kurkuku.
+621|Kurkuku da yawa suna buɗe yanzu. Gwada nan gaba kaɗan.
+622|Instance na ƙungiyarka ya cika ('yan wasa 8).
+623|Karɓi aiki daga NPC na ƙauyen masarautarsa.
+624|Da farko kammala ko bar aikin da kake yi.
+625|Aiki da ba a sani ba.
+626|Salo
+627|Malam Kaito · Salon faɗa
+628|Malama Aerin · Salon faɗa
+629|Salon farko (kowane hali ya riga ya san shi).
+630|Sai da abu {0} kaɗai (ganimar boss da ba kasafai ba, 2%).
+631|Malamin {0} · mataki {1} · zinare {2}.
+632|Ana amfani
+633|An koya
+634|Lahani a kowane bugu ×{0} · bugu/daƙiƙa ×{1} · isa {2} m · stamina {3} · mana {4}
+635|(mana {0}, jira {1}s)
+637|Koya (zinare {0})
+638|Idan ka sa makami, bugu da babban ƙwarewa (T) na makamin ne. Cire makamin don yin faɗa da {0}.
+639|Ba makami: kana faɗa da {0}.
+640|Babban ƙwarewar makami/salo (T): {0} — {1}
+641|Don koyo, yi magana da malamin salo a ƙauye (Valtena ko Lunaris).
+642|Ka koyi {0}!
+643|Yanzu kana faɗa da {0}.
+644|Salo da ba a sani ba.
+645|Ka riga ka san wannan salo.
+646|Mataki bai isa ba don {0}.
+647|Zinare bai isa ba don koyon {0}.
+648|Ana koyon {0} da takarda kaɗai.
+649|Koyi {0} kafin amfani da shi.
+650|Yi magana da malamin masarautar wannan salo a cikin ƙauye.
+651|An yi amfani da takarda: ka koyi sabon salo! Canza shi a shafin Salo.
+652|Babban ƙwarewar makami/salo yana buɗewa a ci gaban jinsi 5.
+653|Dragon kaɗai ke tashi, kuma sai Babban Ci Gaba yana aiki (H).
+654|Kana tashi! Yana amfani da stamina. Y don sauka.
+655|Ka sauka.
+656|A sama, bugu na kusa ba sa kaiwa ƙasa: yi amfani da babban ƙwarewa ko baka/sihiri.
+657|Stamina bai isa ba.
+658|Samfoti na yanar gizo don gani da gwaji. Wasan gaske shi ne aikin Unity.
+664|Babba
+665|Siffa
+666|Makami
+667|Tashi
+670|Hira
+671|Fita
+672|Yanayin ba a layi ba · koma layi
+673|Saƙo (Enter yana aikawa, Esc yana sokewa)
+674|Saƙon hira
+677|Sunan mai amfani
+678|Kalmar sirri
+679|Yi wasa ba a layi ba (halin da aka sauke)
+680|Sake shiga
+681|Harshe
+682|Ana loda bayanan wasa…
+683|Ana gina masarautu…
+684|Ana zaɓen jinsinka…
+685|Ba a iya buɗe samfoti ba: {0}
+687|Fassarar inji, ana sake dubawa. Rubutun asali na Fotugal ne.
+371|Hotuna: Ƙasa
+372|Hotuna: Matsakaici
+373|Hotuna: Sama

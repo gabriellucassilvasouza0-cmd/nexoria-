@@ -1,0 +1,644 @@
+0|İnsan
+1|Eski yaratıkların ince izlerini taşıyan karışık kanlı insanlar. Her konuda dengelidir, her silaha ve stile uyum sağlarlar.
+2|Elf
+3|İnsan ve orman ruhu melezleri. Hızlıdır ve büyüyle uyumludur; yay ve büyülerde öne çıkarlar.
+4|Ork
+5|İnsan ve dağ orku melezleri. Dayanıklı beden ve ağır silahlar için kaba güç.
+6|İnsansı canavar
+7|İnsan ve vahşi hayvan melezleri. Keskin duyular, hız ve aman vermeyen darbeler.
+8|Vampir
+9|İnsan ve gece yaratığı melezleri. Hızlı ve isabetli darbeler, kanlarında karanlık büyü.
+10|Melek
+11|İnsan ve göksel varlık melezleri. Hız, ışık ve bol mana.
+12|İblis
+13|İnsan ve iblis melezleri. Ağır, yıkıcı saldırılar ve devrilmesi zor bir beden.
+14|Ejderha
+15|İnsan ve ejderha melezleri. Sert pullar, devasa can ve kadim güç.
+16|Yaygın
+17|Nadir
+18|Destansı
+19|Efsanevi
+21|Sıra dışı
+25|Mitik
+26|Güç
+27|Fiziksel hasar
+28|Canlılık
+29|Azami can
+30|Dayanıklılık
+31|Savunma ve hasar azaltma
+32|Çeviklik
+33|Kaçınma için hız ve dayanıklılık
+34|Zekâ
+35|Büyü gücü
+36|Ruh
+37|Mana ve büyü direnci
+38|İsabet
+39|Uzak saldırıların isabeti
+40|Can
+41|Saldırı
+42|Savunma
+44|Mana
+45|Dayanıklılık
+46|Hız
+47|Uzak isabet
+48|Kılıç
+49|Büyük kılıç
+50|Katana
+51|Balta
+52|Çekiç
+53|Hançer
+54|Yay
+55|Asa
+56|Büyü kitabı
+57|Tırpan
+58|Silah
+59|Zırh
+60|Pelerin
+61|İksir
+62|Irk mücevheri
+63|Malzeme
+66|Direnç
+67|Demir Kılıç
+68|Demir Büyük Kılıç
+69|Demir Katana
+70|Demir Balta
+71|Demir Çekiç
+72|Demir Hançer
+73|Av Yayı
+74|Meşe Asa
+75|Çırak Büyü Kitabı
+76|Çelik Kılıç
+77|Ay Katanası
+78|Rün Asası
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Deri Zırh
+84|Zincir Zırh
+85|Şövalye Zırhı
+86|Gezgin Pelerini
+87|Büyücü Pelerini
+88|Mistik Pelerin
+89|Demir Cevheri
+90|Hayvan Postu
+91|Büyü Kristali
+92|Küçük Güç İksiri
+93|Orta Güç İksiri
+94|Büyük Güç İksiri
+95|Çok Büyük Güç İksiri
+96|Küçük Hız İksiri
+97|Orta Hız İksiri
+98|Büyük Hız İksiri
+99|Çok Büyük Hız İksiri
+100|Küçük Direnç İksiri
+101|Orta Direnç İksiri
+102|Büyük Direnç İksiri
+103|Çok Büyük Direnç İksiri
+104|İnsan Mücevheri
+105|Elf Mücevheri
+106|Ork Mücevheri
+107|Canavar Mücevheri
+108|Vampir Mücevheri
+109|Melek Mücevheri
+110|İblis Mücevheri
+111|Ejderha Mücevheri
+112|Hesaba bağlı
+113|Saldırı başına {0} mana harcar
+114|Saldırı başına {0} dayanıklılık harcar
+115|Menzil {0} m
+116|Irk bonusu: silah özelliklerine +{0}
+117|{0} +{1}, {2} dk boyunca
+118|{0} ırkını evrimleştirir
+119|Azami geliştirme (+10)
+120|Sonraki +{0}: {1} altın ve {2} {3} (sende {4} var)
+121|NPC'ye satış: {0} altın
+122|Haydut
+123|Haydutlar
+124|Yağmacı
+125|Yağmacılar
+126|Kaba
+127|Kabalar
+128|Taş Muhafız
+129|Yoldaki Yağmacılar
+130|Yağmacılar yolculara saldırıyor. Onları yoldan kovala.
+131|Taş Ocağının Kabaları
+132|Tarlaların Sürüsü
+133|Kurtlar Valtena Tarlaları'ndaki sürülere saldırıyor.
+134|Tarlada Pusu
+135|Haydutlar tarlalarda saklanıyor. Hepsini bul ve yen.
+136|Korudaki Ağlar
+137|Dev örümcekler Kül Korusu'nu ele geçirdi. Patikayı temizle.
+138|Ağaçların Arasındaki Gölgeler
+139|Hayaletler gece gündüz Kül Korusu'nda dolaşıyor.
+140|Taş Ocağındaki Kemikler
+141|İskeletler taş ocağının eski dehlizlerinden çıktı.
+142|Sınırdaki Dikenler
+143|Diken Canavarları Lunaris yolunu kesiyor.
+144|Alacakaranlık Gölgeleri
+145|Uçurumdan gelen gölgeler elf sınırında dolaşıyor.
+146|Bozulmuş Nöbetçiler
+147|Eski elf nöbetçileri Lunaris ormanında akıllarını yitirdi.
+148|Orman Gulyabanileri
+149|Gulyabaniler Lunaris ormanının köklerine yayıldı.
+150|Kabalar Eski Taş Ocağı'nı ele geçirdi. Madenciler işe dönebilsin diye onları yen.
+151|Tek kişilik, tekrarlanabilir görevler. Köydeki görev NPC'sinden al; düşmanlar belirtilen bölgeye dağılmış olarak çıkar ve sarı noktayla işaretlenir.
+152|{0}/{1}
+153|{0} {1} yen  ·  aynı anda {2}  ·  seviye {3}
+154|Ödül: {0} altın ve {1} XP
+155|{0} kez tamamlandı
+156|Kabul et
+157|Bırak
+158|{0} ({1})  ·  Seviye {2}  ·  Evrim {3}
+159|Altın {0}  ·  Yakut {1}
+160|{0} boş özellik puanı (C tuşu)
+161|{0} +{1}%  ·  {2}sn
+162|Görev: {0} ({1}/{2})
+163|[ÖFKE]
+164|WASD hareket · R koş · Fare bak · Tık saldır · Boşluk kaç · Shift blokla (başta savuştur) · F etkileşim · Tab menü · I envanter · C karakter · V evrim · J görevler · M harita
+165|Düştün
+166|SALDIR
+167|KAÇIN
+168|BLOK
+169|KOŞ
+170|MENÜ
+171|Yetersiz mana
+172|Iskaladı
+173|SAVUŞTURMA!
+174|Düştün... yeniden doğuyorsun
+175|Seviye {0}! Dağıtılacak {1} puan (C)
+176|Görev tamamlandı: {0} (+{1} altın, +{2} XP)
+177|+{1} {0}
+178|Envanter dolu: bazı eşyalar kayboldu
+179|{0} yenildi! Sandık alındı
+180|{0} ÖFKEYE girdi!
+181|Onaylamak için tekrar dokun
+182|Sv {0}
+183|Karakter
+184|Envanter
+185|Evrim
+186|Görevler
+187|Kapat
+189|Şu olarak doğdun
+190|{0} ırkı  ·  {1} şans
+191|Irk doğumda kurayla belirlenir, elle seçilmez. Melez görünüm seçtiğin kostümden gelir.
+192|Başla
+193|Seviye {0}/{1}
+194|XP {0}/{1}
+195|XP azami (seviye 500)
+196|Irk evrimi {0}/{1}
+197|Boş puan: {0}
+198|Özellikleri sıfırla ({0} yakut)
+199|Özellikler sıfırlandı. Puanları yeniden dağıt.
+200|Dağıtılmış puan yok
+201|Irk değiştir ({0} yakut, seviye {1}+)
+202|Irk değişimi seviye {0}'da açılır
+203|Kura {0} ırkını korudu. Irk evrimi korundu.
+204|Yeni ırk: {0} ({1}). Irk evrimi baştan başlıyor.
+205|Envanter {0}/{1}
+206|Düzenle
+207|Kuşanılanlar
+208|boş
+209|Bir eşya seç
+210|Kullan
+211|Kuşan
+212|Çıkar
+213|Geliştir
+214|1 tane at
+215|Hepsini at
+216|Irk evrimi: {0}
+217|Aşama {0} / {1}
+218|{0}: {1}  ·  sonraki aşama {2} tutar
+219|{0}: {1}  ·  tüm aşamalar tamam
+220|Evrimleş
+221|Aşama {0}'a ulaşıldı!
+222|Azami evrime ulaşıldı
+223|Yetersiz mücevher
+224|Mevcut pasifler
+225|Sonraki aşamada
+226|Aşama {0}: ırkın supremelerini açar ({1}).
+227|Aşama {0}: süper evrimi açar ({1}).
+228|tamamlandı
+229|bekliyor
+230|Geliştirildi!
+231|Yetersiz altın
+232|Yetersiz malzeme
+233|Yalnızca teçhizat geliştirilebilir
+234|Yetersiz yakut
+235|Envanter dolu
+236|Çıkarıldı
+237|Kuşanıldı
+238|İksir etkin
+239|Zaten daha güçlü bir iksir etkin
+240|Bu eşya doğrudan kullanılmaz
+241|Atıldı
+242|İnsan Krallığı
+243|Elficardia
+244|Valtena Köyü
+245|Valtena Tarlaları
+246|Kül Korusu
+247|Eski Taş Ocağı
+248|Gizli Mağara
+249|Lunaris Sınırı
+250|Lunaris Köyü
+251|Lunaris Ormanı
+252|Valtena Katakompları
+253|Terk Edilmiş Maden
+254|Kül Mahzeni
+255|Lunaris Kökleri
+256|Örtülü Tapınak
+257|Gümüş Uçurum
+258|Kemik Kral
+259|Gulyabani Ustabaşı
+260|Mahzen Hayaleti
+261|Diken Muhafızı
+262|Örtülü Nöbetçi
+263|Gümüş Gölge
+264|Rütbe E
+265|Rütbe D
+266|Rütbe C
+267|Rütbe B
+268|Kurt
+269|Kurtlar
+270|Orman Örümceği
+271|Orman Örümcekleri
+272|İskelet
+273|İskeletler
+274|Gulyabani
+275|Gulyabaniler
+276|Hayalet
+277|Hayaletler
+278|Diken Canavarı
+279|Diken Canavarları
+280|Elf Nöbetçisi
+281|Elf Nöbetçileri
+282|Gölge
+283|Gölgeler
+284|İblissi
+285|Lunaris Yemini
+286|Gümüş Peçe
+287|Elficardia'nın Kalbi
+288|Zindan keşfedildi: {0} ({1})
+289|Güvenli bölge: PvP kapalı
+290|PvP açık
+291|Önerilen seviye {0}–{1}
+292|Gizli alan keşfedildi!
+293|Gir: {0} · {1} · düşman seviyesi {2}
+294|Zindandan çık
+295|{0} ({1})
+296|Tek başına (çevrimdışı). Çevrimiçi: grubunla gir (en fazla {0} oyuncu).
+297|Alan temizlendi! Sonraki oda açıldı.
+298|Tüm alanlar temizlendi! Boss odası açıldı.
+299|Boss geri döndü: herkes zindanın başına döner.
+300|Boss {0} içinde dönüyor
+301|Alan {0} / {1} · {2} düşman kaldı
+302|Boss odası
+303|+{0} yakut
+304|Harita
+305|HARİTA
+306|Bulunduğun yer: {0}
+307|Keşfedilen zindanlar
+308|Henüz yok. Taş girişlere yaklaş.
+309|Turuncu: zindan ve rütbe. Kırmızı: saha Boss'u. Altın: görev alanı. Beyaz: sen. Gizli alanlar yalnızca keşfedilince görünür.
+310|Elficardia ilerleme görevleri
+311|Elficardia'ya giriş seviye 1'den itibaren serbesttir. Bu görevler seviye ister; hikâyeleri henüz yazılmadı.
+312|Seviye {0}'a ulaşıldı · içerik sonraki güncellemede
+313|Seviye {0} gerekir
+314|Çevrimdışı yapılan ırk değişimi geçersiz; çevrimiçi değiştir.
+315|İblis Stili Parşömeni
+316|İblis Stili'ni öğrenmek için kullan: ağır, yavaş ve çok hasarlı darbeler.
+317|Melek Stili Parşömeni
+318|Melek Stili'ni öğrenmek için kullan: hızlı kombolar, darbe başına daha az hasar.
+319|Boks
+320|Kısa ve hızlı yumruklar. Her dövüşçünün başlangıç stili.
+321|Karate
+322|Sert ve isabetli darbeler, Boks'tan biraz daha güçlü.
+323|Tekvando
+324|Uzun menzilli tekmeler: daha uzaktan vurur.
+325|Muay Thai
+326|Dirsek ve diz: daha güçlü darbe, darbe başına daha fazla dayanıklılık.
+327|Kung Fu
+328|Hafif darbelerden oluşan çok hızlı seriler.
+329|Rün Yumruğu
+330|Nexoria'ya özgü elf sanatı: her yumruk biraz mana harcar ve rün bırakır.
+331|İblis Stili
+332|Ağır ve yavaş saldırılar, yüksek hasar.
+333|Melek Stili
+334|Hızlı kombolar, darbe başına daha az hasar, yüksek hız.
+335|Jab Yağmuru
+336|Önüne yumruk yağmuru (kısa koni).
+337|Bölünmüş Gök Gürültüsü
+338|1 sn sersemleten düz bir darbe.
+339|Kasırga Tekmesi
+340|Etrafındaki her şeye vuran dönen tekme.
+341|İmparatorluk Dizi
+342|Önüne çok güçlü bir darbe; 0,6 sn sersemletir.
+343|Yüz Pençe Dansı
+344|Etrafa vuran dönen bir seri.
+345|Rün Mührü
+346|Büyük bir rün çemberi: alan hasarı ve 1,5 sn sersemletme.
+347|Uçurum Yumruğu
+348|Tüm stiller arasında en yüksek hasarlı iblis darbesi.
+349|Yüz Işık Kanadı
+350|Yelpaze şeklinde ışık patlaması, kısa bekleme süresi.
+351|Hilal Kesiği
+352|Önüne geniş, yelpaze şeklinde kesik.
+353|Kıyamet Kılıcı
+354|Yere vurup etrafa çarpan ve sersemleten darbe.
+355|Şimşek İaijutsu
+356|7 m boyunca kesen düz kesik.
+357|Balta Kasırgası
+358|Baltayla dönüp etraftaki her şeye vurur.
+359|Sismik Çekiç
+360|Geniş alanda 1,2 sn sersemleten sarsıntı.
+361|Bin Kesik
+362|Önüne çok hızlı kesikler, kısa bekleme süresi.
+363|Gölge Hasadı
+364|Gölgeyle sarılı tırpan dönüşü.
+365|Delici Ok
+366|Bir hattaki herkesi delip geçen ok (22 m).
+367|Gizemli Patlama
+368|6 m ileride büyülü patlama (Büyü gücü kullanır).
+369|Yasak Sayfa
+370|Hat boyunca sersemleten büyülü şimşek (Büyü gücü kullanır).
+374|PC veya emülatör: WASD yürü, R basılı koş, tık saldır, Boşluk kaç, Shift blokla, sağ tık + sürükle kamerayı döndür (ya da Q/E), F zindanlara gir. Telefon: solda joystick, kamerayı döndürmek için sağda sürükle, KOŞ koşmayı açıp kapatır.
+376|Test
+377|Nişan: otomatik (manuel için dokun)
+378|Nişan: manuel (otomatik için dokun)
+386|Turuncu: zindan ve rütbe. Kırmızı: saha Boss'u. Altın çember: görev alanı. Beyaz ok: sen. Gizli alanlar yalnızca keşfedilince görünür.
+387|Yalnızca test kısayolları. Unity projesinde sadece Editör'de ve Development Build'de bulunur.
+388|+1 seviye
+389|+10 seviye
+390|Seviye 50'ye git
+391|Irkının +25 mücevheri
+392|+100 yakut
+393|+5.000 altın ve malzeme
+394|Efsanevi silah
+395|İyileş
+396|Elficardia sınırına git
+397|WASD yürü · R koş · tık saldır · Boşluk kaç · Shift blokla · G ırk supremesi · T silah/stil supremesi · H form · Y uç (Ejderha) · Q/E kamera · F etkileşim · Tab menü · I C V J M
+398|PvP kapalı (grup lideri açabilir)
+399|Bu zindanda grup PvP'si açık
+400|İblislere saldırmaz
+401|Meleklerden kaçar
+402|Giriş yap
+403|Hesap oluştur
+404|Ad: 3–16 harf, rakam veya _. Şifre: 8–64 karakter.
+405|Bağlanıyor…
+406|Kayıtlı oturumla giriliyor…
+407|Yakında {0} · {1} ms
+408|Hesabın başka bir cihazda oturum açtı. Hiçbir şey çoğalmasın diye bu cihazın bağlantısı kesildi.
+409|Sunucu bağlantısı koptu (kod {0}).
+410|Sunucu bulunamadı. Açık mı ve aynı ağda mı?
+411|Geçersiz ad: 3–16 harf, rakam veya _ kullan.
+412|Şifre 8 ile 64 karakter arasında olmalı.
+413|Bu ad zaten var.
+414|Ad veya şifre yanlış.
+415|Çok fazla deneme. 5 dakika bekle.
+416|Bu hesap engellendi.
+417|Oturum süresi doldu. Şifrenle giriş yap.
+418|Sunucu meşgul. Tekrar dene.
+419|Eski sürüm. Sayfayı yenile.
+420|Bağlantı kapandı. Tekrar dene.
+421|Önce hesabına giriş yap.
+422|Bu hesabın kaydında sorun var. Yöneticiye haber ver.
+423|-{0} bloklandı
+424|Savunma kırıldı: bloklamak için dayanıklılık yok
+425|Yüzbaşı Mirela · Görevler
+426|Muhafız Lys · Görevler
+427|Test dükkânı
+428|{0} ile konuş
+429|Görev almak için, görevin krallığındaki köyde görev NPC'siyle (sarı işaret) konuş.
+430|Düşmanların dağıldığı yer: {0} ({1})
+432|Şimdilik her şey bedava; ırkları, silahları ve zırhları deneyebilirsin. Yalnızca çevrimdışı modda var; çevrimiçi hile olurdu, kapalıdır.
+433|Irk değiştir (bedava)
+434|Silahlar
+435|Zırhlar
+436|Pelerinler
+437|Al
+438|{0} envantere gitti.
+439|Artık {0} ırkındasın. Irk evrimi sıfırdan başladı.
+440|Grup
+441|Pazar
+442|Bir grupta değilsin.
+443|lider
+444|At
+445|Gruptan ayrıl
+446|Oyuncu davet et
+447|1–8 kişilik gruplar. Müttefikler PvP'de birbirine saldıramaz. Aynı örneği paylaşmak için zindana birlikte girin.
+448|Oyuncu adı (çevrimiçi)
+449|Davet gönder
+450|{0} seni bir gruba davet etti
+451|Kabul et
+452|Reddet
+453|Ganimet: paylaş
+454|Ganimet: yarış
+455|Zindanda PvP: açık
+456|Zindanda PvP: kapalı
+457|Tamam.
+458|Bu oyuncu zaten bir grupta.
+460|Bunu yalnızca lider yapabilir.
+461|Grupta zaten 8 oyuncu var.
+462|Bekleyen davet yok.
+463|Kendini davet edemezsin.
+464|Oyuncu bulunamadı (çevrimiçi olmalı).
+465|{0} oyuncusunu yendin ve {1} altın kazandın.
+466|{0} seni yendi. {1} dk korumandır (birine saldırmak iptal eder).
+467|İlan vermek, satılmasa bile fiyatın %2'si kadar altın tutar (en az 1). Eşya satılana ya da iptal edilene kadar saklanır. Hesaba bağlı eşyalar satılamaz.
+468|Satılık
+469|Yenile
+470|Şu anda satılık bir şey yok.
+471|Sat
+472|Envanterde takas edilebilir eşya yok.
+473|Miktar
+474|Fiyat
+475|İlan ver
+476|Satın al
+477|İptal
+478|İlan verildi. Ödenen ücret: {0} altın.
+479|Satıldı: {0}, {1} altına.
+480|Yokken yapılan satışlardan {0} altın aldın.
+482|Eşya bulunamadı.
+483|Hesaba bağlı eşya: satılamaz.
+484|Geçersiz fiyat.
+485|Geçersiz miktar.
+486|İlan ücreti için yetersiz altın.
+487|20 ilan sınırı.
+488|Bu ilan artık yok.
+489|Kendi ilanını satın alamazsın.
+490|Yetersiz altın.
+491|Envanter dolu.
+492|Bu ilan senin değil.
+493|Etkinlik: Dev Ork Valtena Tarlaları'nda!
+494|Etkinlik: Dev Ork Valtena Tarlaları'nda belirdi!
+495|Dev Ork Öfkeye girdi ({0}/2)!
+496|Dev Ork düştü! Hasar veren herkes ödülü aldı.
+497|Dev Ork
+499|Beden: erkek (değiştir)
+500|Beden: kadın (değiştir)
+501|Çevrimdışı oynamak için karakteri indir
+502|Karakter indirildi. Giriş ekranında "Çevrimdışı oyna" görünür; tekrar çevrimiçi olunca ilerleme gönderilir ve doğrulanır.
+503|Bu tarayıcı karakterin kaydedilmesine izin vermedi.
+504|Bu cihazın kaydını sil ve baştan başla
+505|Bu cihazın kaydı yüklendi: kaldığın yerden devam.
+506|Çevrimdışı mod: ilerleme, çevrimiçi eşitleyene kadar bu cihazda saklanır.
+507|Çevrimdışı ilerleme eşitlendi: +{0} XP, +{1} altın, {2} eşya türü.
+508|Çevrimdışı ilerlemenin bir kısmı güvenli sınırı aştı ve eklenmedi: {0} XP, {1} altın, {2} eşya türü.
+510|Eşitleme reddedildi: çevrimdışı veriler sunucununkiyle uyuşmuyor.
+511|Bu çevrimdışı ilerleme daha önce eşitlendi.
+512|Eşitleme reddedildi: geçersiz zaman.
+513|Eşitleme reddedildi: çevrimdışı kayıt bozuk.
+514|Sunucu çevrimdışı eşitlemeyi kabul etmiyor.
+515|Üret
+516|Lonca
+517|Sıralamalar
+518|Panel
+519|Tarifler: silah, zırh, iksir ve malzeme üretmek için malzeme ve altın harca. Asla başarısız olmaz.
+520|altın
+522|Üretildi! Envantere gitti.
+523|Bilinmeyen tarif.
+524|Bu tarif için seviye yetersiz.
+526|Malzeme eksik.
+528|Başarımlar
+529|düşman {0} · Boss {1} · PvP {2} · üretilen eşya {3}
+530|İlk av
+531|Avcı (500 düşman)
+532|Boss Avcısı (10)
+533|Düellocu (10 PvP zaferi)
+534|Zanaatkâr (10 eşya)
+535|Uyanmış (evrim 5)
+536|Süper evrimleşmiş (evrim 10)
+537|Zengin (100.000 altın)
+538|Kıdemli (seviye 50)
+539|Supreme (G): {0} — {1}
+540|Süper evrim (H): {0}
+541|açıldı
+542|evrim {0}'da açılır
+543|Hâlâ doluyor: {0} sn
+544|Irkının Supremesi ırk evrimi 5'te açılır.
+545|Süper evrim ırk evrimi 10'da açılır.
+546|Hâlâ ırk evrimiyle kilitli.
+547|Düştün.
+548|Zaten etkin.
+549|Süper evrim sona erdi.
+550|Sarsılmaz İrade
+551|Yıldız Yağmuru
+552|Savaş Depremi
+553|Vahşi Çılgınlık
+554|Kızıl Ay
+555|Ejderha Nefesi
+556|Göksel Yargı
+557|Cehennem Ateşi
+558|Evrimleşmiş Süper İnsan! 30 sn boyunca her şeye +%70.
+559|Astral Form! 30 sn boyunca.
+560|Kadim Öfke! 30 sn boyunca.
+561|İlkel Canavar! 30 sn boyunca.
+562|Gecenin Efendisi! 30 sn boyunca.
+563|Başmelek! 30 sn boyunca.
+564|Başiblis! 30 sn boyunca.
+565|Uyanmış Ejderha! 30 sn uçuş.
+566|Lonca kur
+567|Loncaların adı, sembolü, arma rengi ve en fazla 30 üyesi olur. Toprak kontrol etmezler.
+568|Ad (3–20 harf)
+569|Sembol
+570|Arma rengi
+571|Loncadan ayrıl
+572|{0} loncasından davet
+574|Kalkan
+576|Ay
+577|Güneş
+579|Taç
+580|Alev
+582|Geçersiz ad (3–20 harf, rakam, boşluk veya _).
+583|Bu lonca adı zaten var.
+584|Zaten bir loncadasın.
+585|Bir loncada değilsin.
+587|Lonca dolu (30).
+588|Bekleyen davet yok.
+590|Seviye
+591|PvP
+592|Boss'lar
+593|Servet
+595|Henüz kimse yok.
+596|İzin yok.
+597|Oyuncular
+598|Oyuncu adı
+599|Eşya (id)
+601|Eşya ver
+602|Altın ver
+603|Yanına git
+605|Yasakla (2 tık)
+606|Yasağı kaldır
+607|Dünya ve etkinlikler
+608|Herkese mesaj
+609|Duyuru gönder
+610|Dev Ork yeniden doğması (dk)
+611|Yeniden doğmayı kaydet
+612|Etkinliği şimdi başlat
+613|Her şey sunucuda yürütülür ve denetlenir, dados/admin.log dosyasına kaydedilir.
+614|Zindandan çıktın.
+615|Boss yenildi! {0} dk içinde döner (o zaman herkes başa döner).
+616|Grup: örnekte {0} kişi · {1} {2}
+617|· grup PvP'si açık
+618|Girişe (veya çıkış çemberine) daha çok yaklaş.
+619|Girmeden önce bu zindanı keşfet.
+620|Zaten bir zindandasın.
+621|Şu an çok fazla zindan açık. Birazdan tekrar dene.
+622|Grubunun örneği dolu (8 oyuncu).
+623|Görevi, krallığının köyündeki NPC'den al.
+624|Önce mevcut görevi bitir ya da bırak.
+625|Bilinmeyen görev.
+626|Stiller
+627|Usta Kaito · Dövüş stilleri
+628|Usta Aerin · Dövüş stilleri
+629|Başlangıç stili (her karakter zaten bilir).
+630|Yalnızca {0} eşyasıyla (Boss'lardan nadir ganimet, %2).
+631|{0} ustası · seviye {1} · {2} altın.
+632|kullanımda
+633|öğrenildi
+634|Darbe başına hasar ×{0} · darbe/sn ×{1} · menzil {2} m · dayanıklılık {3} · mana {4}
+635|({0} mana, {1} sn bekleme)
+637|Öğren ({0} altın)
+638|Silah kuşanılıyken darbe ve supreme (T) silahınkidir. {0} ile dövüşmek için silahı çıkar.
+639|Silahsız: {0} ile dövüşüyorsun.
+640|Silah/stil supremesi (T): {0} — {1}
+641|Öğrenmek için köydeki stil ustasıyla konuş (Valtena veya Lunaris).
+642|{0} öğrendin!
+643|Artık {0} ile dövüşüyorsun.
+644|Bilinmeyen stil.
+645|Bu stili zaten biliyorsun.
+646|{0} için seviye yetersiz.
+647|{0} öğrenmek için yetersiz altın.
+648|{0} yalnızca parşömenle öğrenilir.
+649|Kullanmadan önce {0} öğren.
+650|O stilin krallığındaki ustayla köyün içinde konuş.
+651|Parşömen kullanıldı: yeni stil öğrenildi! Stiller sekmesinden değiştir.
+652|Silah/stil supremesi ırk evrimi 5'te açılır.
+653|Yalnızca Ejderha uçar, o da sadece Süper evrim etkinken (H).
+654|Uçuyorsun! Dayanıklılık harcar. İnmek için Y.
+655|İndin.
+656|Havadayken yakın dövüş darbeleri yere ulaşmaz: supreme ya da yay/büyü kullan.
+657|Yetersiz dayanıklılık.
+658|Görmek ve denemek için web önizlemesi. Asıl oyun Unity projesidir.
+664|SUPREME
+665|FORM
+666|SİLAH
+667|UÇ
+670|Sohbet
+671|Çıkış
+672|Çevrimdışı mod · çevrimiçine dön
+673|Mesaj (Enter gönderir, Esc iptal)
+674|Sohbet mesajı
+677|Kullanıcı adı
+678|Şifre
+679|Çevrimdışı oyna (indirilmiş karakter)
+680|Tekrar giriş yap
+681|Dil
+682|Oyun verileri yükleniyor…
+683|Krallıklar kuruluyor…
+684|Irkın seçiliyor…
+685|Önizleme açılamadı: {0}
+687|Makine çevirileri, hâlâ gözden geçiriliyor. Asıl metin Portekizce.
+371|Grafik: Düşük
+372|Grafik: Orta
+373|Grafik: Yüksek

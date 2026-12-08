@@ -1,0 +1,419 @@
+# Nexoria — textos em português do Brasil (idioma base).
+# Formato: chave = texto. Linhas com # são comentários. \n quebra a linha. {0}, {1}... recebem valores.
+# Os outros 31 idiomas usam as mesmas chaves (Fase 8). Não traduza as chaves, só o texto depois do =.
+
+# ---------- Raças ----------
+race.Human.name = Humano
+race.Human.desc = Humanos de sangue misto, com traços sutis de criaturas antigas. Equilibrados em tudo, se adaptam a qualquer arma e estilo.
+race.Elf.name = Elfo
+race.Elf.desc = Híbridos de humano e espírito da floresta. Rápidos e afinados com a magia, se destacam com arcos e feitiços.
+race.Orc.name = Orc
+race.Orc.desc = Híbridos de humano e orc das montanhas. Corpo resistente e força bruta para armas pesadas.
+race.BeastHumanoid.name = Fera humanoide
+race.BeastHumanoid.desc = Híbridos de humano e fera selvagem. Sentidos aguçados, velocidade e golpes que não dão trégua.
+race.Vampire.name = Vampiro
+race.Vampire.desc = Híbridos de humano e criatura da noite. Golpes rápidos e precisos, com magia sombria no sangue.
+race.Angel.name = Anjo
+race.Angel.desc = Híbridos de humano e ser celestial. Velocidade, luz e mana em abundância.
+race.Demon.name = Demônio
+race.Demon.desc = Híbridos de humano e demônio. Ataques pesados e devastadores, com corpo difícil de derrubar.
+race.Dragon.name = Dragão
+race.Dragon.desc = Híbridos de humano e dragão. Escamas duras, vida enorme e força ancestral.
+
+racerarity.Common = Comum
+racerarity.Rare = Rara
+racerarity.Epic = Épica
+racerarity.Legendary = Lendária
+
+# ---------- Raridades de item ----------
+rarity.Common = Comum
+rarity.Uncommon = Incomum
+rarity.Rare = Rara
+rarity.Epic = Épica
+rarity.Legendary = Lendária
+rarity.Mythic = Mítica
+
+# ---------- Atributos ----------
+attr.Strength.name = Força
+attr.Strength.desc = Dano físico
+attr.Vitality.name = Vitalidade
+attr.Vitality.desc = Vida máxima
+attr.Resistance.name = Resistência
+attr.Resistance.desc = Defesa e mitigação de dano
+attr.Agility.name = Agilidade
+attr.Agility.desc = Velocidade e stamina para esquivas
+attr.Intelligence.name = Inteligência
+attr.Intelligence.desc = Poder mágico
+attr.Spirit.name = Espírito
+attr.Spirit.desc = Mana e resistência mágica
+attr.Precision.name = Precisão
+attr.Precision.desc = Acerto de ataques à distância
+
+stat.health = Vida
+stat.attack = Ataque
+stat.defense = Defesa
+stat.magic = Poder mágico
+stat.mana = Mana
+stat.stamina = Stamina
+stat.speed = Velocidade
+stat.ranged_hit = Acerto à distância
+
+# ---------- Tipos ----------
+weapon.Sword = Espada
+weapon.Greatsword = Espadão
+weapon.Katana = Katana
+weapon.Axe = Machado
+weapon.Hammer = Martelo
+weapon.Dagger = Adaga
+weapon.Bow = Arco
+weapon.Staff = Cajado
+weapon.Grimoire = Grimório
+weapon.Scythe = Foice
+
+slot.Weapon = Arma
+slot.Armor = Armadura
+slot.Cloak = Manto
+
+kind.Potion = Poção
+kind.RaceGem = Joia racial
+kind.Material = Material
+
+effect.Strength = Força
+effect.Speed = Velocidade
+effect.Resistance = Resistência
+
+# ---------- Itens ----------
+item.wpn_iron_sword.name = Espada de Ferro
+item.wpn_iron_greatsword.name = Espadão de Ferro
+item.wpn_iron_katana.name = Katana de Ferro
+item.wpn_iron_axe.name = Machado de Ferro
+item.wpn_iron_hammer.name = Martelo de Ferro
+item.wpn_iron_dagger.name = Adaga de Ferro
+item.wpn_hunting_bow.name = Arco de Caça
+item.wpn_oak_staff.name = Cajado de Carvalho
+item.wpn_apprentice_grimoire.name = Grimório do Aprendiz
+item.wpn_steel_sword.name = Espada de Aço
+item.wpn_moon_katana.name = Katana Lunar
+item.wpn_rune_staff.name = Cajado Rúnico
+item.lgd_super_fire_sword.name = Super Fire Sword
+item.lgd_shadow_scythe.name = Shadow Scythe
+item.lgd_celestial_bow.name = Celestial Bow
+item.lgd_giant_axe.name = Giant Axe
+item.arm_leather.name = Armadura de Couro
+item.arm_chain.name = Cota de Malha
+item.arm_knight.name = Armadura de Cavaleiro
+item.clk_traveler.name = Manto de Viajante
+item.clk_mage.name = Manto de Mago
+item.clk_mystic.name = Manto Místico
+item.mat_iron_ore.name = Minério de Ferro
+item.mat_beast_hide.name = Couro de Fera
+item.mat_magic_crystal.name = Cristal Mágico
+item.potion_strength_small.name = Poção de Força Pequena
+item.potion_strength_medium.name = Poção de Força Média
+item.potion_strength_large.name = Poção de Força Grande
+item.potion_strength_extralarge.name = Poção de Força Extragrande
+item.potion_speed_small.name = Poção de Velocidade Pequena
+item.potion_speed_medium.name = Poção de Velocidade Média
+item.potion_speed_large.name = Poção de Velocidade Grande
+item.potion_speed_extralarge.name = Poção de Velocidade Extragrande
+item.potion_resistance_small.name = Poção de Resistência Pequena
+item.potion_resistance_medium.name = Poção de Resistência Média
+item.potion_resistance_large.name = Poção de Resistência Grande
+item.potion_resistance_extralarge.name = Poção de Resistência Extragrande
+item.gem_human.name = Joia Humana
+item.gem_elf.name = Joia Élfica
+item.gem_orc.name = Joia Orc
+item.gem_beast.name = Joia de Fera
+item.gem_vampire.name = Joia Vampírica
+item.gem_angel.name = Joia Angelical
+item.gem_demon.name = Joia Demoníaca
+item.gem_dragon.name = Joia Dracônica
+
+item.bound = Vinculado à conta
+item.uses_mana = Usa {0} de mana por ataque
+item.uses_stamina = Usa {0} de stamina por ataque
+item.range = Alcance de {0} m
+item.racial_bonus = Bônus racial: +{0} nos atributos da arma
+item.potion_effect = {0} +{1} por {2} min
+item.gem_for = Evolui a raça {0}
+item.upgrade_max = Aprimoramento máximo (+10)
+item.upgrade_cost = Próximo +{0}: {1} ouro e {2} {3} (você tem {4})
+item.sell_price = Venda ao NPC: {0} ouro
+
+# ---------- Inimigos e Bosses ----------
+enemy.bandit = Bandido
+enemy.bandit.plural = Bandidos
+enemy.raider = Saqueador
+enemy.raider.plural = Saqueadores
+enemy.brute = Bruto
+enemy.brute.plural = Brutos
+boss.stone_guardian = Guardião de Pedra
+
+# ---------- Missões ----------
+mission.mis_raiders.title = Saqueadores na Estrada
+mission.mis_raiders.desc = Saqueadores estão atacando viajantes. Afaste-os da estrada.
+mission.mis_brutes.title = Brutos da Pedreira
+mission.mis_wolves.title = Matilha dos Campos
+mission.mis_wolves.desc = Lobos estão atacando os rebanhos dos Campos de Valtena.
+mission.mis_bandits.title = Emboscada nos Campos
+mission.mis_bandits.desc = Bandidos se esconderam pelos campos. Encontre e derrote todos.
+mission.mis_spiders.title = Teias do Bosque
+mission.mis_spiders.desc = Aranhas gigantes tomaram o Bosque Cinzento. Limpe a trilha.
+mission.mis_wraiths.title = Vultos entre as Árvores
+mission.mis_wraiths.desc = Espectros vagam pelo Bosque Cinzento à noite e de dia.
+mission.mis_skeletons.title = Ossos na Pedreira
+mission.mis_skeletons.desc = Esqueletos saíram das galerias antigas da pedreira.
+mission.mis_thorns.title = Espinhos na Fronteira
+mission.mis_thorns.desc = Feras de Espinhos bloqueiam a passagem para Lunaris.
+mission.mis_shades.title = Sombras do Crepúsculo
+mission.mis_shades.desc = Sombras vindas do abismo rondam a fronteira élfica.
+mission.mis_sentinels.title = Sentinelas Corrompidas
+mission.mis_sentinels.desc = Antigas sentinelas élficas perderam a razão na floresta de Lunaris.
+mission.mis_ghouls.title = Carniçais da Floresta
+mission.mis_ghouls.desc = Carniçais se espalharam pelas raízes da floresta de Lunaris.
+mission.mis_brutes.desc = Brutos tomaram a Pedreira Antiga. Derrote-os para os mineiros voltarem ao trabalho.
+missions.hint = Missões individuais e repetíveis. Aceite com o NPC de missões da vila; os inimigos aparecem espalhados pela região indicada e ficam marcados com um ponto amarelo.
+missions.progress = {0}/{1}
+missions.goal = Derrote {0} {1}  ·  {2} por vez  ·  nível {3}
+missions.reward = Recompensa: {0} ouro e {1} XP
+missions.completed = Concluída {0}x
+missions.accept = Aceitar
+missions.abandon = Abandonar
+
+# ---------- HUD ----------
+hud.identity = {0} ({1})  ·  Nível {2}  ·  Evolução {3}
+hud.wallet = Ouro {0}  ·  Rubis {1}
+hud.points = {0} pontos de atributo livres (tecla C)
+hud.buff = {0} +{1}%  ·  {2}s
+hud.mission = Missão: {0} ({1}/{2})
+hud.fury = [FÚRIA]
+hud.help_pc = WASD mover · R correr · Mouse olhar · Clique atacar · Espaço esquivar · Shift bloquear (parry no início) · F interagir · Tab menu · I inventário · C personagem · V evolução · J missões · M mapa
+hud.dead = Você caiu
+touch.attack = ATAQUE
+touch.dodge = ESQUIVA
+touch.block = BLOQ.
+touch.run = CORRER
+touch.menu = MENU
+
+toast.no_mana = Mana insuficiente
+toast.miss = Errou
+toast.parry = PARRY!
+toast.player_down = Você caiu... reaparecendo
+toast.level_up = Nível {0}! {1} pontos para distribuir (C)
+toast.mission_done = Missão concluída: {0} (+{1} ouro, +{2} XP)
+toast.got_item = +{1} {0}
+toast.inventory_full = Inventário cheio: alguns itens foram perdidos
+toast.boss_down = {0} derrotado! Baú recebido
+toast.fury = {0} entrou em FÚRIA!
+
+# ---------- Menus ----------
+ui.confirm = Toque de novo para confirmar
+ui.level_short = Nv {0}
+menu.tab.character = Personagem
+menu.tab.inventory = Inventário
+menu.tab.evolution = Evolução
+menu.tab.missions = Missões
+menu.close = Fechar
+menu.wallet = Ouro {0}  ·  Rubis {1}
+
+intro.born_as = Você nasceu como
+intro.rarity = Raça {0}  ·  chance de {1}
+intro.skin_note = A raça é sorteada ao nascer, sem escolha manual. A aparência híbrida vem da skin escolhida.
+intro.start = Começar
+
+char.level = Nível {0}/{1}
+char.xp = XP {0}/{1}
+char.xp_locked = XP no máximo (nível 500)
+char.evolution = Evolução racial {0}/{1}
+char.points = Pontos livres: {0}
+char.reset = Resetar atributos ({0} rubis)
+char.reset_ok = Atributos resetados. Distribua os pontos de novo.
+char.reset_nothing = Nenhum ponto distribuído
+char.change_race = Trocar raça ({0} rubis, nível {1}+)
+char.change_level = A troca de raça libera no nível {0}
+char.change_same = O sorteio manteve {0}. A evolução racial foi preservada.
+char.change_ok = Nova raça: {0} ({1}). A evolução racial recomeça.
+
+inv.title = Inventário {0}/{1}
+inv.sort = Organizar
+inv.equipped = Equipados
+inv.empty = vazio
+inv.select_hint = Selecione um item
+inv.use = Usar
+inv.equip = Equipar
+inv.unequip = Desequipar
+inv.upgrade = Aprimorar
+inv.discard_one = Descartar 1
+inv.discard_all = Descartar tudo
+
+evo.title = Evolução racial: {0}
+evo.stage = Etapa {0} de {1}
+evo.gems = {0}: {1}  ·  a próxima etapa custa {2}
+evo.gems_max = {0}: {1}  ·  todas as etapas concluídas
+evo.evolve = Evoluir
+evo.ok = Etapa {0} alcançada!
+evo.max = Evolução máxima alcançada
+evo.not_enough = Joias insuficientes
+evo.now = Passivas atuais
+evo.next = Na próxima etapa
+evo.unlock_supreme = Etapa {0}: libera as supremes da raça ({1}).
+evo.unlock_super = Etapa {0}: libera a super evolução ({1}).
+evo.unlocked = concluído
+evo.locked = pendente
+
+msg.upgrade_ok = Aprimorado!
+msg.not_enough_gold = Ouro insuficiente
+msg.not_enough_materials = Materiais insuficientes
+msg.not_equipment = Só equipamentos podem ser aprimorados
+msg.not_enough_rubies = Rubis insuficientes
+msg.inventory_full = Inventário cheio
+msg.unequipped = Desequipado
+msg.equipped = Equipado
+msg.potion_used = Poção ativa
+msg.potion_weaker = Já há uma poção mais forte ativa
+msg.not_usable = Este item não é usado diretamente
+msg.discarded = Descartado
+
+# ---------- Mundo (Fase 4) ----------
+kingdom.Human.name = Reino Humano
+kingdom.Elficardia.name = Elficardia
+region.village_valtena.name = Vila de Valtena
+region.fields_valtena.name = Campos de Valtena
+region.ashen_woods.name = Bosque Cinzento
+region.old_quarry.name = Pedreira Velha
+region.hidden_grotto.name = Gruta Escondida
+region.lunaris_border.name = Fronteira de Lunaris
+region.village_lunaris.name = Vila de Lunaris
+region.lunaris_woods.name = Bosque de Lunaris
+
+dungeon.dng_valtena_catacombs.name = Catacumbas de Valtena
+dungeon.dng_valtena_mine.name = Mina Abandonada
+dungeon.dng_valtena_crypt.name = Cripta Cinzenta
+dungeon.dng_lunaris_roots.name = Raízes de Lunaris
+dungeon.dng_lunaris_sanctum.name = Santuário Velado
+dungeon.dng_lunaris_abyss.name = Abismo Prateado
+boss.dng_valtena_catacombs = Rei Ossudo
+boss.dng_valtena_mine = Capataz Carniçal
+boss.dng_valtena_crypt = Espectro da Cripta
+boss.dng_lunaris_roots = Guardião dos Espinhos
+boss.dng_lunaris_sanctum = Sentinela Velada
+boss.dng_lunaris_abyss = Sombra Prateada
+rank.E = Rank E
+rank.D = Rank D
+rank.C = Rank C
+rank.B = Rank B
+
+enemy.wolf = Lobo
+enemy.wolf.plural = Lobos
+enemy.forest_spider = Aranha da Floresta
+enemy.forest_spider.plural = Aranhas da Floresta
+enemy.skeleton = Esqueleto
+enemy.skeleton.plural = Esqueletos
+enemy.ghoul = Carniçal
+enemy.ghoul.plural = Carniçais
+enemy.wraith = Espectro
+enemy.wraith.plural = Espectros
+enemy.thorn_beast = Fera de Espinhos
+enemy.thorn_beast.plural = Feras de Espinhos
+enemy.sentinel = Sentinela Élfica
+enemy.sentinel.plural = Sentinelas Élficas
+enemy.shade = Sombra
+enemy.shade.plural = Sombras
+enemy.demonic = Demoníaco
+
+quest_elficardia_1.name = Juramento de Lunaris
+quest_elficardia_2.name = O Véu Prateado
+quest_elficardia_3.name = Coração de Elficardia
+
+world.dungeon_found = Masmorra descoberta: {0} ({1})
+world.safe_zone = Zona segura: PvP desligado
+world.pvp_zone = PvP ativo
+world.recommended = Nível recomendado {0}–{1}
+world.secret_found = Área secreta descoberta!
+dungeon.enter_prompt = Entrar: {0} · {1} · inimigos nível {2}
+dungeon.exit_prompt = Sair da masmorra
+dungeon.entered = {0} ({1})
+dungeon.group = Sozinho (offline). Online: entre com seu grupo (até {0} jogadores).
+dungeon.area_clear = Área limpa! A próxima sala abriu.
+dungeon.boss_room = Todas as áreas limpas! A sala do Boss abriu.
+dungeon.reset = O Boss voltou: todos de volta ao início da masmorra.
+dungeon.boss_timer = Boss volta em {0}
+dungeon.progress = Área {0} de {1} · faltam {2} inimigos
+dungeon.boss_progress = Sala do Boss
+toast.got_rubies = +{0} rubi(s)
+
+menu.tab.map = Mapa
+touch.map = MAPA
+map.in_dungeon = Você está dentro de: {0}
+map.dungeons_found = Masmorras descobertas
+map.none_found = Nenhuma ainda. Chegue perto das entradas de pedra.
+map.legend = Laranja: masmorra e rank. Vermelho: Boss de campo. Dourado: área das missões. Branco: você. Áreas secretas só aparecem depois de descobertas.
+missions.elf_title = Missões de progressão de Elficardia
+missions.elf_note = A entrada em Elficardia é livre desde o nível 1. Estas missões exigem nível; a história delas ainda não foi escrita.
+missions.quest_ready = Nível {0} atingido · conteúdo na próxima etapa
+missions.quest_locked = Requer nível {0}
+
+sync.race_ignored = Troca de raça feita offline não vale; troque online.
+
+# ---- Fase 6B: estilos de luta, supremes de arma/estilo e voo ----
+item.scroll_style_demonic.name = Pergaminho do Estilo Demoníaco
+item.scroll_style_demonic.desc = Use para aprender o Estilo Demoníaco: golpes pesados, lentos e de dano alto.
+item.scroll_style_angelic.name = Pergaminho do Estilo Angelical
+item.scroll_style_angelic.desc = Use para aprender o Estilo Angelical: combos rápidos, menos dano por golpe.
+style.boxe.name = Boxe
+style.boxe.desc = Socos curtos e rápidos. Estilo inicial de todo lutador.
+style.karate.name = Karatê
+style.karate.desc = Golpes secos e precisos, um pouco mais fortes que o Boxe.
+style.taekwondo.name = Taekwondo
+style.taekwondo.desc = Chutes de longo alcance: acerta de mais longe.
+style.muay_thai.name = Muay Thai
+style.muay_thai.desc = Cotoveladas e joelhadas: golpe mais forte, mais stamina por golpe.
+style.kung_fu.name = Kung Fu
+style.kung_fu.desc = Sequências muito rápidas com golpes leves.
+style.runic_fist.name = Punho Rúnico
+style.runic_fist.desc = Arte élfica original de Nexoria: cada soco gasta um pouco de mana e marca runas.
+style.demonic.name = Estilo Demoníaco
+style.demonic.desc = Ataques pesados e lentos, com dano elevado.
+style.angelic.name = Estilo Angelical
+style.angelic.desc = Combos rápidos, dano menor por golpe e alta velocidade.
+sup.sty_boxe_jabs.name = Rajada de Jabs
+sup.sty_boxe_jabs.desc = Uma chuva de socos à frente (cone curto).
+sup.sty_karate_thunder.name = Trovão Partido
+sup.sty_karate_thunder.desc = Golpe em linha reta que atordoa por 1 s.
+sup.sty_tkd_cyclone.name = Chute Ciclone
+sup.sty_tkd_cyclone.desc = Giro com chute que acerta tudo em volta.
+sup.sty_muay_knee.name = Joelhada Imperial
+sup.sty_muay_knee.desc = Golpe muito forte à frente, atordoa por 0,6 s.
+sup.sty_kungfu_claws.name = Dança das Cem Garras
+sup.sty_kungfu_claws.desc = Sequência giratória que acerta em volta.
+sup.sty_runic_seal.name = Selo Rúnico
+sup.sty_runic_seal.desc = Grande círculo de runas: dano em área e atordoa por 1,5 s.
+sup.sty_demonic_abyss.name = Punho do Abismo
+sup.sty_demonic_abyss.desc = Impacto demoníaco com o maior dano entre os estilos.
+sup.sty_angelic_wings.name = Cem Asas de Luz
+sup.sty_angelic_wings.desc = Rajada de luz em leque, com recarga curta.
+sup.wsup_sword_crescent.name = Corte Crescente
+sup.wsup_sword_crescent.desc = Corte largo em leque à frente.
+sup.wsup_greatsword_cataclysm.name = Lâmina Cataclisma
+sup.wsup_greatsword_cataclysm.desc = Golpe no chão que acerta em volta e atordoa.
+sup.wsup_katana_iai.name = Iaijutsu Relâmpago
+sup.wsup_katana_iai.desc = Corte em linha que atravessa 7 m.
+sup.wsup_axe_whirl.name = Redemoinho de Machado
+sup.wsup_axe_whirl.desc = Giro com o machado acertando tudo em volta.
+sup.wsup_hammer_quake.name = Martelo Sísmico
+sup.wsup_hammer_quake.desc = Tremor em área grande que atordoa por 1,2 s.
+sup.wsup_dagger_thousand.name = Mil Cortes
+sup.wsup_dagger_thousand.desc = Cortes rapidíssimos à frente, recarga curta.
+sup.wsup_scythe_harvest.name = Colheita Sombria
+sup.wsup_scythe_harvest.desc = Giro da foice com sombra em volta.
+sup.wsup_bow_piercer.name = Flecha Perfurante
+sup.wsup_bow_piercer.desc = Flecha que atravessa todos em linha (22 m).
+sup.wsup_staff_arcane.name = Explosão Arcana
+sup.wsup_staff_arcane.desc = Explosão mágica a 6 m à frente (usa Poder Mágico).
+sup.wsup_grimoire_forbidden.name = Página Proibida
+sup.wsup_grimoire_forbidden.desc = Raio mágico em linha que atordoa (usa Poder Mágico).
+
+# ---------- Fase 8: qualidade gráfica ----------
+gfx.low = Gráfico: Baixo
+gfx.medium = Gráfico: Médio
+gfx.high = Gráfico: Alto

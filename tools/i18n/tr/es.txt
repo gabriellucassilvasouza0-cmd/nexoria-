@@ -1,0 +1,688 @@
+0|Humano
+1|Humanos de sangre mixta, con rasgos sutiles de criaturas antiguas. Equilibrados en todo, se adaptan a cualquier arma y estilo.
+2|Elfo
+3|Híbridos de humano y espíritu del bosque. Rápidos y afines a la magia, destacan con arcos y hechizos.
+4|Orco
+5|Híbridos de humano y orco de las montañas. Cuerpo resistente y fuerza bruta para armas pesadas.
+6|Bestia humanoide
+7|Híbridos de humano y bestia salvaje. Sentidos agudos, velocidad y golpes sin tregua.
+8|Vampiro
+9|Híbridos de humano y criatura de la noche. Golpes rápidos y precisos, con magia oscura en la sangre.
+10|Ángel
+11|Híbridos de humano y ser celestial. Velocidad, luz y maná en abundancia.
+12|Demonio
+13|Híbridos de humano y demonio. Ataques pesados y devastadores, con un cuerpo difícil de derribar.
+14|Dragón
+15|Híbridos de humano y dragón. Escamas duras, vida enorme y fuerza ancestral.
+16|Común
+17|Rara
+18|Épica
+19|Legendaria
+20|Común
+21|Poco común
+22|Rara
+23|Épica
+24|Legendaria
+25|Mítica
+26|Fuerza
+27|Daño físico
+28|Vitalidad
+29|Vida máxima
+30|Aguante
+31|Defensa y mitigación de daño
+32|Agilidad
+33|Velocidad y resistencia para esquivar
+34|Inteligencia
+35|Poder mágico
+36|Espíritu
+37|Maná y resistencia mágica
+38|Precisión
+39|Acierto de ataques a distancia
+40|Vida
+41|Ataque
+42|Defensa
+43|Poder mágico
+44|Maná
+45|Resistencia
+46|Velocidad
+47|Acierto a distancia
+48|Espada
+49|Mandoble
+50|Katana
+51|Hacha
+52|Martillo
+53|Daga
+54|Arco
+55|Bastón
+56|Grimorio
+57|Guadaña
+58|Arma
+59|Armadura
+60|Capa
+61|Poción
+62|Gema racial
+63|Material
+64|Fuerza
+65|Velocidad
+66|Resistencia
+67|Espada de Hierro
+68|Mandoble de Hierro
+69|Katana de Hierro
+70|Hacha de Hierro
+71|Martillo de Hierro
+72|Daga de Hierro
+73|Arco de Caza
+74|Bastón de Roble
+75|Grimorio del Aprendiz
+76|Espada de Acero
+77|Katana Lunar
+78|Bastón Rúnico
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Armadura de Cuero
+84|Cota de Malla
+85|Armadura de Caballero
+86|Capa de Viajero
+87|Capa de Mago
+88|Capa Mística
+89|Mineral de Hierro
+90|Piel de Bestia
+91|Cristal Mágico
+92|Poción de Fuerza Pequeña
+93|Poción de Fuerza Mediana
+94|Poción de Fuerza Grande
+95|Poción de Fuerza Extragrande
+96|Poción de Velocidad Pequeña
+97|Poción de Velocidad Mediana
+98|Poción de Velocidad Grande
+99|Poción de Velocidad Extragrande
+100|Poción de Resistencia Pequeña
+101|Poción de Resistencia Mediana
+102|Poción de Resistencia Grande
+103|Poción de Resistencia Extragrande
+104|Gema Humana
+105|Gema Élfica
+106|Gema Orca
+107|Gema de Bestia
+108|Gema Vampírica
+109|Gema Angelical
+110|Gema Demoníaca
+111|Gema Dracónica
+112|Vinculado a la cuenta
+113|Usa {0} de maná por ataque
+114|Usa {0} de resistencia por ataque
+115|Alcance de {0} m
+116|Bono racial: +{0} en los atributos del arma
+117|{0} +{1} durante {2} min
+118|Evoluciona la raza {0}
+119|Mejora máxima (+10)
+120|Próximo +{0}: {1} de oro y {2} {3} (tienes {4})
+121|Venta al PNJ: {0} de oro
+122|Bandido
+123|Bandidos
+124|Saqueador
+125|Saqueadores
+126|Bruto
+127|Brutos
+128|Guardián de Piedra
+129|Saqueadores en el Camino
+130|Los saqueadores atacan a los viajeros. Échalos del camino.
+131|Brutos de la Cantera
+132|La Manada de los Campos
+133|Los lobos atacan los rebaños de los Campos de Valtena.
+134|Emboscada en los Campos
+135|Los bandidos se esconden en los campos. Encuéntralos y derrótalos a todos.
+136|Telarañas en la Arboleda
+137|Arañas gigantes tomaron la Arboleda Cenicienta. Despeja el sendero.
+138|Siluetas entre los Árboles
+139|Espectros vagan por la Arboleda Cenicienta de noche y de día.
+140|Huesos en la Cantera
+141|Esqueletos salieron de las viejas galerías de la cantera.
+142|Espinas en la Frontera
+143|Las Bestias de Espinas bloquean el paso a Lunaris.
+144|Sombras del Crepúsculo
+145|Sombras venidas del abismo rondan la frontera élfica.
+146|Centinelas Corrompidos
+147|Antiguos centinelas élficos perdieron la razón en el bosque de Lunaris.
+148|Necrófagos del Bosque
+149|Los necrófagos se extendieron por las raíces del bosque de Lunaris.
+150|Los brutos tomaron la Vieja Cantera. Derrótalos para que los mineros vuelvan al trabajo.
+151|Misiones individuales y repetibles. Acéptalas con el PNJ de misiones de la aldea; los enemigos aparecen repartidos por la región indicada, marcados con un punto amarillo.
+152|{0}/{1}
+153|Derrota {0} {1}  ·  {2} a la vez  ·  nivel {3}
+154|Recompensa: {0} de oro y {1} XP
+155|Completada {0}x
+156|Aceptar
+157|Abandonar
+158|{0} ({1})  ·  Nivel {2}  ·  Evolución {3}
+159|Oro {0}  ·  Rubíes {1}
+160|{0} puntos de atributo libres (tecla C)
+161|{0} +{1}%  ·  {2}s
+162|Misión: {0} ({1}/{2})
+163|[FURIA]
+164|WASD mover · R correr · Ratón mirar · Clic atacar · Espacio esquivar · Shift bloquear (parry al inicio) · F interactuar · Tab menú · I inventario · C personaje · V evolución · J misiones · M mapa
+165|Has caído
+166|ATAQUE
+167|ESQUIVA
+168|BLOQ.
+169|CORRER
+170|MENÚ
+171|Maná insuficiente
+172|Fallo
+173|¡PARRY!
+174|Has caído... reapareciendo
+175|¡Nivel {0}! {1} puntos para repartir (C)
+176|Misión completada: {0} (+{1} de oro, +{2} XP)
+177|+{1} {0}
+178|Inventario lleno: se perdieron algunos objetos
+179|¡{0} derrotado! Cofre recibido
+180|¡{0} entró en FURIA!
+181|Toca de nuevo para confirmar
+182|Nv {0}
+183|Personaje
+184|Inventario
+185|Evolución
+186|Misiones
+187|Cerrar
+188|Oro {0}  ·  Rubíes {1}
+189|Naciste como
+190|Raza {0}  ·  probabilidad de {1}
+191|La raza se sortea al nacer, sin elección manual. La apariencia híbrida viene de la skin elegida.
+192|Empezar
+193|Nivel {0}/{1}
+194|XP {0}/{1}
+195|XP al máximo (nivel 500)
+196|Evolución racial {0}/{1}
+197|Puntos libres: {0}
+198|Restablecer atributos ({0} rubíes)
+199|Atributos restablecidos. Reparte los puntos de nuevo.
+200|Ningún punto repartido
+201|Cambiar raza ({0} rubíes, nivel {1}+)
+202|El cambio de raza se desbloquea en el nivel {0}
+203|El sorteo mantuvo {0}. La evolución racial se conservó.
+204|Nueva raza: {0} ({1}). La evolución racial empieza de nuevo.
+205|Inventario {0}/{1}
+206|Ordenar
+207|Equipados
+208|vacío
+209|Selecciona un objeto
+210|Usar
+211|Equipar
+212|Desequipar
+213|Mejorar
+214|Descartar 1
+215|Descartar todo
+216|Evolución racial: {0}
+217|Etapa {0} de {1}
+218|{0}: {1}  ·  la próxima etapa cuesta {2}
+219|{0}: {1}  ·  todas las etapas completadas
+220|Evolucionar
+221|¡Etapa {0} alcanzada!
+222|Evolución máxima alcanzada
+223|Gemas insuficientes
+224|Pasivas actuales
+225|En la próxima etapa
+226|Etapa {0}: desbloquea las supremas de la raza ({1}).
+227|Etapa {0}: desbloquea la súper evolución ({1}).
+228|completado
+229|pendiente
+230|¡Mejorado!
+231|Oro insuficiente
+232|Materiales insuficientes
+233|Solo se puede mejorar el equipo
+234|Rubíes insuficientes
+235|Inventario lleno
+236|Desequipado
+237|Equipado
+238|Poción activa
+239|Ya hay una poción más fuerte activa
+240|Este objeto no se usa directamente
+241|Descartado
+242|Reino Humano
+243|Elficardia
+244|Aldea de Valtena
+245|Campos de Valtena
+246|Arboleda Cenicienta
+247|Vieja Cantera
+248|Gruta Escondida
+249|Frontera de Lunaris
+250|Aldea de Lunaris
+251|Bosque de Lunaris
+252|Catacumbas de Valtena
+253|Mina Abandonada
+254|Cripta Cenicienta
+255|Raíces de Lunaris
+256|Santuario Velado
+257|Abismo Plateado
+258|Rey Huesudo
+259|Capataz Necrófago
+260|Espectro de la Cripta
+261|Guardián de las Espinas
+262|Centinela Velado
+263|Sombra Plateada
+264|Rango E
+265|Rango D
+266|Rango C
+267|Rango B
+268|Lobo
+269|Lobos
+270|Araña del Bosque
+271|Arañas del Bosque
+272|Esqueleto
+273|Esqueletos
+274|Necrófago
+275|Necrófagos
+276|Espectro
+277|Espectros
+278|Bestia de Espinas
+279|Bestias de Espinas
+280|Centinela Élfico
+281|Centinelas Élficos
+282|Sombra
+283|Sombras
+284|Demoníaco
+285|Juramento de Lunaris
+286|El Velo Plateado
+287|Corazón de Elficardia
+288|Mazmorra descubierta: {0} ({1})
+289|Zona segura: PvP desactivado
+290|PvP activo
+291|Nivel recomendado {0}–{1}
+292|¡Área secreta descubierta!
+293|Entrar: {0} · {1} · enemigos nivel {2}
+294|Salir de la mazmorra
+295|{0} ({1})
+296|Solo (sin conexión). En línea: entra con tu grupo (hasta {0} jugadores).
+297|¡Área despejada! La siguiente sala se abrió.
+298|¡Todas las áreas despejadas! La sala del Jefe se abrió.
+299|El Jefe volvió: todos regresan al inicio de la mazmorra.
+300|El Jefe vuelve en {0}
+301|Área {0} de {1} · faltan {2} enemigos
+302|Sala del Jefe
+303|+{0} rubí(es)
+304|Mapa
+305|MAPA
+306|Estás en: {0}
+307|Mazmorras descubiertas
+308|Ninguna todavía. Acércate a las entradas de piedra.
+309|Naranja: mazmorra y rango. Rojo: Jefe de campo. Dorado: zona de misiones. Blanco: tú. Las áreas secretas solo aparecen tras descubrirlas.
+310|Misiones de progresión de Elficardia
+311|La entrada a Elficardia es libre desde el nivel 1. Estas misiones exigen nivel; su historia aún no se ha escrito.
+312|Nivel {0} alcanzado · contenido en la próxima actualización
+313|Requiere nivel {0}
+314|El cambio de raza hecho sin conexión no cuenta; cámbiala en línea.
+315|Pergamino del Estilo Demoníaco
+316|Úsalo para aprender el Estilo Demoníaco: golpes pesados, lentos y de mucho daño.
+317|Pergamino del Estilo Angelical
+318|Úsalo para aprender el Estilo Angelical: combos rápidos, menos daño por golpe.
+319|Boxeo
+320|Golpes cortos y rápidos. Estilo inicial de todo luchador.
+321|Kárate
+322|Golpes secos y precisos, un poco más fuertes que el Boxeo.
+323|Taekwondo
+324|Patadas de largo alcance: golpea desde más lejos.
+325|Muay Thai
+326|Codazos y rodillazos: golpe más fuerte, más resistencia por golpe.
+327|Kung Fu
+328|Secuencias muy rápidas de golpes ligeros.
+329|Puño Rúnico
+330|Arte élfico original de Nexoria: cada puñetazo gasta un poco de maná y marca runas.
+331|Estilo Demoníaco
+332|Ataques pesados y lentos, con daño elevado.
+333|Estilo Angelical
+334|Combos rápidos, menos daño por golpe y alta velocidad.
+335|Ráfaga de Jabs
+336|Una lluvia de puñetazos al frente (cono corto).
+337|Trueno Partido
+338|Golpe en línea recta que aturde 1 s.
+339|Patada Ciclón
+340|Giro con patada que golpea todo alrededor.
+341|Rodillazo Imperial
+342|Golpe muy fuerte al frente; aturde 0,6 s.
+343|Danza de las Cien Garras
+344|Secuencia giratoria que golpea alrededor.
+345|Sello Rúnico
+346|Gran círculo de runas: daño en área y aturde 1,5 s.
+347|Puño del Abismo
+348|Impacto demoníaco con el mayor daño de todos los estilos.
+349|Cien Alas de Luz
+350|Ráfaga de luz en abanico, con recarga corta.
+351|Corte Creciente
+352|Corte amplio en abanico al frente.
+353|Hoja Cataclismo
+354|Golpe al suelo que alcanza alrededor y aturde.
+355|Iaijutsu Relámpago
+356|Corte en línea que atraviesa 7 m.
+357|Torbellino de Hacha
+358|Giro con el hacha que golpea todo alrededor.
+359|Martillo Sísmico
+360|Temblor en un área grande que aturde 1,2 s.
+361|Mil Cortes
+362|Cortes rapidísimos al frente, recarga corta.
+363|Cosecha Sombría
+364|Giro de la guadaña envuelto en sombras.
+365|Flecha Perforante
+366|Flecha que atraviesa a todos en línea (22 m).
+367|Explosión Arcana
+368|Explosión mágica 6 m al frente (usa Poder mágico).
+369|Página Prohibida
+370|Rayo mágico en línea que aturde (usa Poder mágico).
+374|PC o emulador: WASD camina, mantén R para correr, clic ataca, Espacio esquiva, Shift bloquea, botón derecho + arrastrar gira la cámara (o Q/E), F entra en las mazmorras. Móvil: joystick a la izquierda, arrastra a la derecha para girar la cámara, CORRER activa y desactiva la carrera.
+375|Mapa
+376|Prueba
+377|Apuntado: automático (toca para manual)
+378|Apuntado: manual (toca para automático)
+379|Nivel {0} alcanzado · contenido en la próxima actualización
+380|Requiere nivel {0}
+381|Misiones de progresión de Elficardia
+382|La entrada a Elficardia es libre desde el nivel 1. Estas misiones exigen nivel; su historia aún no se ha escrito.
+383|Estás en: {0}
+384|Mazmorras descubiertas
+385|Ninguna todavía. Acércate a las entradas de piedra.
+386|Naranja: mazmorra y rango. Rojo: Jefe de campo. Círculo dorado: zona de misiones. Flecha blanca: tú. Las áreas secretas solo aparecen tras descubrirlas.
+387|Atajos solo para pruebas. En el proyecto Unity existen únicamente en el Editor y en Development Build.
+388|+1 nivel
+389|+10 niveles
+390|Ir al nivel 50
+391|+25 gemas de tu raza
+392|+100 rubíes
+393|+5.000 de oro y materiales
+394|Arma legendaria
+395|Curar
+396|Ir a la frontera de Elficardia
+397|WASD caminar · R correr · clic atacar · Espacio esquivar · Shift bloquear · G suprema de raza · T suprema de arma/estilo · H forma · Y volar (Dragón) · Q/E cámara · F interactuar · Tab menú · I C V J M
+398|PvP desactivado (el líder del grupo puede activarlo)
+399|PvP de grupo activado en esta mazmorra
+400|no ataca a Demonios
+401|huye de los Ángeles
+402|Entrar
+403|Crear cuenta
+404|Nombre: 3 a 16 letras, números o _. Contraseña: 8 a 64 caracteres.
+405|Conectando…
+406|Entrando con la sesión guardada…
+407|{0} cerca · {1} ms
+408|Tu cuenta entró desde otro dispositivo. Este se desconectó para no duplicar nada.
+409|Se perdió la conexión con el servidor (código {0}).
+410|No encontré el servidor. ¿Está encendido y en la misma red?
+411|Nombre inválido: usa 3 a 16 letras, números o _.
+412|La contraseña debe tener de 8 a 64 caracteres.
+413|Ese nombre ya existe.
+414|Nombre o contraseña incorrectos.
+415|Demasiados intentos. Espera 5 minutos.
+416|Esta cuenta está bloqueada.
+417|Sesión expirada. Entra con tu contraseña.
+418|Servidor ocupado. Inténtalo de nuevo.
+419|Versión desactualizada. Recarga la página.
+420|La conexión se cerró. Inténtalo de nuevo.
+421|Primero entra en tu cuenta.
+422|El guardado de esta cuenta tiene un problema. Avisa al administrador.
+423|-{0} bloqueado
+424|Guardia rota: sin resistencia para bloquear
+425|Capitana Mirela · Misiones
+426|Guardiana Lys · Misiones
+427|Tienda de prueba
+428|Hablar con {0}
+429|Para aceptar una misión, habla con el PNJ de misiones (marca amarilla) en la aldea de su reino.
+430|Enemigos repartidos por: {0} ({1})
+431|Tienda de prueba
+432|Todo gratis por ahora, para que pruebes razas, armas y armaduras. Solo existe en el modo sin conexión; en línea sería trampa y está desactivada.
+433|Cambiar de raza (gratis)
+434|Armas
+435|Armaduras
+436|Capas
+437|Tomar
+438|{0} fue al inventario.
+439|Ahora eres {0}. La evolución racial empezó desde cero.
+440|Grupo
+441|Mercado
+442|No estás en un grupo.
+443|líder
+444|Expulsar
+445|Salir del grupo
+446|Invitar jugador
+447|Grupos de 1 a 8. Los aliados no se atacan en el PvP. Entren juntos a la mazmorra para compartir la misma instancia.
+448|Nombre del jugador (en línea)
+449|Enviar invitación
+450|{0} te invitó a un grupo
+451|Aceptar
+452|Rechazar
+453|Botín: repartir
+454|Botín: competir
+455|PvP en la mazmorra: activado
+456|PvP en la mazmorra: desactivado
+457|Hecho.
+458|Ese jugador ya está en un grupo.
+459|No estás en un grupo.
+460|Solo el líder puede hacer eso.
+461|El grupo ya tiene 8 jugadores.
+462|No hay invitación pendiente.
+463|No puedes invitarte a ti mismo.
+464|Jugador no encontrado (debe estar en línea).
+465|Derrotaste a {0} y ganaste {1} de oro.
+466|{0} te derrotó. Tienes {1} min de protección (atacar a alguien la cancela).
+467|Publicar cuesta el 2% del precio en oro (mínimo 1), aunque no se venda. El objeto queda guardado hasta que se venda o se cancele. Los objetos vinculados a la cuenta no se pueden vender.
+468|En venta
+469|Actualizar
+470|Nada en venta por ahora.
+471|Vender
+472|Ningún objeto comerciable en el inventario.
+473|Cantidad
+474|Precio
+475|Publicar
+476|Comprar
+477|Cancelar
+478|Publicado. Tasa pagada: {0} de oro.
+479|Vendido: {0} por {1} de oro.
+480|Recibiste {0} de oro por ventas hechas mientras no estabas.
+481|Hecho.
+482|Objeto no encontrado.
+483|Objeto vinculado a la cuenta: no se puede vender.
+484|Precio inválido.
+485|Cantidad inválida.
+486|Oro insuficiente para la tasa de publicación.
+487|Límite de 20 publicaciones.
+488|Esa publicación ya no existe.
+489|No puedes comprar tu propia publicación.
+490|Oro insuficiente.
+491|Inventario lleno.
+492|Esa publicación no es tuya.
+493|Evento: ¡el Orco Gigante está en los Campos de Valtena!
+494|Evento: ¡el Orco Gigante apareció en los Campos de Valtena!
+495|¡El Orco Gigante entró en Furia ({0}/2)!
+496|¡El Orco Gigante cayó! Quien causó daño recibió la recompensa.
+497|Orco Gigante
+498|Orco Gigante
+499|Cuerpo: masculino (cambiar)
+500|Cuerpo: femenino (cambiar)
+501|Descargar personaje para jugar sin conexión
+502|Personaje descargado. En la pantalla de inicio aparece «Jugar sin conexión»; al volver a entrar en línea, el progreso se envía y se valida.
+503|Este navegador no permitió guardar el personaje.
+504|Borrar el guardado de este dispositivo y empezar de nuevo
+505|Guardado de este dispositivo cargado: continuando donde lo dejaste.
+506|Modo sin conexión: el progreso se guarda en este dispositivo hasta que sincronices en línea.
+507|Progreso sin conexión sincronizado: +{0} XP, +{1} de oro, {2} tipos de objeto.
+508|Parte del progreso sin conexión superó el límite seguro y no entró: {0} XP, {1} de oro, {2} tipos de objeto.
+509|El cambio de raza hecho sin conexión no cuenta; cámbiala en línea.
+510|Sincronización rechazada: los datos sin conexión no coinciden con los del servidor.
+511|Este progreso sin conexión ya se sincronizó antes.
+512|Sincronización rechazada: hora inválida.
+513|Sincronización rechazada: guardado sin conexión dañado.
+514|El servidor no acepta sincronización sin conexión.
+515|Crear
+516|Gremio
+517|Clasificaciones
+518|Panel
+519|Recetas: gasta materiales y oro para crear armas, armaduras, pociones y materiales. Nunca falla.
+520|oro
+521|Crear
+522|¡Creado! Fue al inventario.
+523|Receta desconocida.
+524|Nivel insuficiente para esta receta.
+525|Oro insuficiente.
+526|Faltan materiales.
+527|Inventario lleno.
+528|Logros
+529|enemigos {0} · Jefes {1} · PvP {2} · objetos creados {3}
+530|Primera cacería
+531|Cazador (500 enemigos)
+532|Cazajefes (10)
+533|Duelista (10 victorias PvP)
+534|Artesano (10 objetos)
+535|Despierto (evolución 5)
+536|Súper evolucionado (evolución 10)
+537|Rico (100.000 de oro)
+538|Veterano (nivel 50)
+539|Suprema (G): {0} — {1}
+540|Súper evolución (H): {0}
+541|desbloqueada
+542|se desbloquea en la evolución {0}
+543|Aún cargando: {0} s
+544|La Suprema de tu raza se desbloquea en la evolución racial 5.
+545|La Súper evolución se desbloquea en la evolución racial 10.
+546|Aún bloqueado por la evolución racial.
+547|Has caído.
+548|Ya está activa.
+549|La súper evolución terminó.
+550|Voluntad Inquebrantable
+551|Lluvia Estelar
+552|Terremoto de Guerra
+553|Frenesí Salvaje
+554|Luna Carmesí
+555|Aliento de Dragón
+556|Juicio Celestial
+557|Fuego Infernal
+558|¡Súper Humano Evolucionado! +70% en todo durante 30 s.
+559|¡Forma Astral! Durante 30 s.
+560|¡Furia Ancestral! Durante 30 s.
+561|¡Bestia Primordial! Durante 30 s.
+562|¡Señor de la Noche! Durante 30 s.
+563|¡Arcángel! Durante 30 s.
+564|¡Archidemonio! Durante 30 s.
+565|¡Dragón Despierto! Vuelo durante 30 s.
+566|Crear gremio
+567|Los gremios tienen nombre, símbolo, color de escudo y hasta 30 miembros. No controlan territorio.
+568|Nombre (3 a 20 letras)
+569|Símbolo
+570|Color del escudo
+571|Salir del gremio
+572|Invitación del gremio {0}
+573|Espada
+574|Escudo
+575|Dragón
+576|Luna
+577|Sol
+578|Lobo
+579|Corona
+580|Llama
+581|Hecho.
+582|Nombre inválido (3 a 20 letras, números, espacios o _).
+583|Ese nombre de gremio ya existe.
+584|Ya estás en un gremio.
+585|No estás en un gremio.
+586|Solo el líder puede hacer eso.
+587|El gremio está lleno (30).
+588|No hay invitación pendiente.
+589|Jugador no encontrado (debe estar en línea).
+590|Nivel
+591|PvP
+592|Jefes
+593|Riqueza
+594|Evolución
+595|Nadie todavía.
+596|Sin permiso.
+597|Jugadores
+598|Nombre del jugador
+599|Objeto (id)
+600|Cantidad
+601|Dar objeto
+602|Dar oro
+603|Ir a
+604|Expulsar
+605|Banear (2 clics)
+606|Quitar baneo
+607|Mundo y eventos
+608|Mensaje para todos
+609|Enviar aviso
+610|Reaparición del Orco Gigante (min)
+611|Guardar reaparición
+612|Iniciar evento ahora
+613|Todo se ejecuta y se comprueba en el servidor y queda registrado en dados/admin.log.
+614|Saliste de la mazmorra.
+615|¡Jefe derrotado! Vuelve en {0} min (entonces todos regresan al inicio).
+616|Grupo: {0} en la instancia · {1} {2}
+617|· PvP de grupo activado
+618|Acércate más a la entrada (o al círculo de salida).
+619|Descubre esta mazmorra antes de entrar.
+620|Ya estás en una mazmorra.
+621|Hay muchas mazmorras abiertas ahora. Inténtalo en un momento.
+622|La instancia de tu grupo está llena (8 jugadores).
+623|Acepta la misión con el PNJ de la aldea de su reino.
+624|Termina o abandona primero la misión actual.
+625|Misión desconocida.
+626|Estilos
+627|Maestro Kaito · Estilos de lucha
+628|Maestra Aerin · Estilos de lucha
+629|Estilo inicial (todo personaje ya lo sabe).
+630|Solo con el objeto {0} (botín raro de Jefes, 2%).
+631|Maestro de {0} · nivel {1} · {2} de oro.
+632|en uso
+633|aprendido
+634|Daño por golpe ×{0} · golpes/s ×{1} · alcance {2} m · resistencia {3} · maná {4}
+635|({0} de maná, recarga {1} s)
+636|Usar
+637|Aprender ({0} de oro)
+638|Con un arma equipada, el golpe y la suprema (T) son los del arma. Quítate el arma para luchar con {0}.
+639|Sin arma: luchas con {0}.
+640|Suprema de arma/estilo (T): {0} — {1}
+641|Para aprender, habla con el maestro de estilos de la aldea (Valtena o Lunaris).
+642|¡Aprendiste {0}!
+643|Ahora luchas con {0}.
+644|Estilo desconocido.
+645|Ya conoces ese estilo.
+646|Nivel insuficiente para {0}.
+647|Oro insuficiente para aprender {0}.
+648|{0} solo se aprende con el pergamino.
+649|Aprende {0} antes de usarlo.
+650|Habla con el maestro del reino de ese estilo, dentro de la aldea.
+651|Pergamino usado: ¡nuevo estilo aprendido! Cámbialo en la pestaña Estilos.
+652|La suprema de arma/estilo se desbloquea en la evolución racial 5.
+653|Solo el Dragón vuela, y solo con la Súper evolución activa (H).
+654|¡Volando! Gasta resistencia. Y para aterrizar.
+655|Aterrizaste.
+656|En el aire, los golpes cuerpo a cuerpo no alcanzan el suelo: usa supremas o arco/magia.
+657|Resistencia insuficiente.
+658|Vista previa web para ver y probar. El juego de verdad es el proyecto Unity.
+659|Has caído
+660|ATAQUE
+661|ESQUIVA
+662|BLOQ.
+663|CORRER
+664|SUPREMA
+665|FORMA
+666|ARMA
+667|VOLAR
+668|MAPA
+669|MENÚ
+670|Chat
+671|Salir
+672|Modo sin conexión · volver a en línea
+673|Mensaje (Enter envía, Esc cancela)
+674|Mensaje del chat
+675|Entrar
+676|Crear cuenta
+677|Nombre de usuario
+678|Contraseña
+679|Jugar sin conexión (personaje descargado)
+680|Entrar de nuevo
+681|Idioma
+682|Cargando datos del juego…
+683|Construyendo los reinos…
+684|Eligiendo tu raza…
+685|No se pudo abrir la vista previa: {0}
+686|Idioma
+687|Traducciones automáticas, aún en revisión. El texto original está en portugués.
+371|Gráficos: Bajo
+372|Gráficos: Medio
+373|Gráficos: Alto

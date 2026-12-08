@@ -1,0 +1,644 @@
+0|Nhân loại
+1|Con người lai máu, mang nét mờ của sinh vật cổ xưa. Cân bằng mọi mặt, hợp với mọi vũ khí và lối đánh.
+2|Tiên tộc
+3|Lai giữa người và linh hồn rừng. Nhanh nhẹn, hòa hợp với phép thuật, giỏi cung và bùa chú.
+4|Orc
+5|Lai giữa người và orc núi. Cơ thể bền bỉ, sức mạnh thô cho vũ khí nặng.
+6|Thú nhân
+7|Lai giữa người và dã thú. Giác quan sắc bén, tốc độ và đòn đánh không ngơi nghỉ.
+8|Ma cà rồng
+9|Lai giữa người và sinh vật bóng đêm. Đòn nhanh, chính xác, với ma thuật bóng tối trong máu.
+10|Thiên thần
+11|Lai giữa người và thực thể thiên giới. Tốc độ, ánh sáng và mana dồi dào.
+12|Ác quỷ
+13|Lai giữa người và ác quỷ. Đòn nặng tàn phá, thân thể khó quật ngã.
+14|Rồng
+15|Lai giữa người và rồng. Vảy cứng, máu khổng lồ và sức mạnh cổ xưa.
+16|Thường
+17|Hiếm
+18|Sử thi
+19|Huyền thoại
+21|Khá hiếm
+25|Thần thoại
+26|Sức mạnh
+27|Sát thương vật lý
+28|Sinh lực
+29|Máu tối đa
+30|Bền bỉ
+31|Phòng thủ và giảm sát thương
+32|Nhanh nhẹn
+33|Tốc độ và thể lực để né
+34|Trí tuệ
+35|Sức mạnh phép
+36|Tinh thần
+37|Mana và kháng phép
+38|Chính xác
+39|Độ chính xác đòn tầm xa
+40|Máu
+41|Tấn công
+42|Phòng thủ
+44|Mana
+45|Thể lực
+46|Tốc độ
+47|Chính xác tầm xa
+48|Kiếm
+49|Đại kiếm
+50|Katana
+51|Rìu
+52|Búa
+53|Dao găm
+54|Cung
+55|Gậy phép
+56|Ma thư
+57|Lưỡi hái
+58|Vũ khí
+59|Giáp
+60|Áo choàng
+61|Thuốc
+62|Ngọc chủng tộc
+63|Nguyên liệu
+66|Kháng cự
+67|Kiếm Sắt
+68|Đại Kiếm Sắt
+69|Katana Sắt
+70|Rìu Sắt
+71|Búa Sắt
+72|Dao Găm Sắt
+73|Cung Săn
+74|Gậy Gỗ Sồi
+75|Ma Thư Học Việc
+76|Kiếm Thép
+77|Katana Trăng
+78|Gậy Cổ Tự
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Giáp Da
+84|Giáp Xích
+85|Giáp Hiệp Sĩ
+86|Áo Choàng Lữ Khách
+87|Áo Choàng Pháp Sư
+88|Áo Choàng Huyền Bí
+89|Quặng Sắt
+90|Da Thú
+91|Pha Lê Ma Thuật
+92|Thuốc Sức Mạnh Nhỏ
+93|Thuốc Sức Mạnh Vừa
+94|Thuốc Sức Mạnh Lớn
+95|Thuốc Sức Mạnh Cực Lớn
+96|Thuốc Tốc Độ Nhỏ
+97|Thuốc Tốc Độ Vừa
+98|Thuốc Tốc Độ Lớn
+99|Thuốc Tốc Độ Cực Lớn
+100|Thuốc Kháng Cự Nhỏ
+101|Thuốc Kháng Cự Vừa
+102|Thuốc Kháng Cự Lớn
+103|Thuốc Kháng Cự Cực Lớn
+104|Ngọc Nhân Loại
+105|Ngọc Tiên Tộc
+106|Ngọc Orc
+107|Ngọc Thú
+108|Ngọc Ma Cà Rồng
+109|Ngọc Thiên Thần
+110|Ngọc Ác Quỷ
+111|Ngọc Rồng
+112|Gắn với tài khoản
+113|Tốn {0} mana mỗi đòn
+114|Tốn {0} thể lực mỗi đòn
+115|Tầm {0} m
+116|Thưởng chủng tộc: +{0} chỉ số vũ khí
+117|{0} +{1} trong {2} phút
+118|Tiến hóa chủng tộc {0}
+119|Cường hóa tối đa (+10)
+120|Tiếp theo +{0}: {1} vàng và {2} {3} (bạn có {4})
+121|Bán cho NPC: {0} vàng
+122|Cướp đường
+123|Cướp đường
+124|Kẻ cướp phá
+125|Kẻ cướp phá
+126|Gã khổng lồ
+127|Gã khổng lồ
+128|Hộ Vệ Đá
+129|Kẻ cướp trên đường
+130|Kẻ cướp đang tấn công lữ khách. Đuổi chúng khỏi đường.
+131|Gã khổng lồ ở mỏ đá
+132|Bầy sói đồng
+133|Sói đang tấn công đàn gia súc ở Cánh Đồng Valtena.
+134|Phục kích trên đồng
+135|Cướp đường đang ẩn trên cánh đồng. Tìm và hạ hết chúng.
+136|Mạng nhện trong lùm cây
+137|Nhện khổng lồ đã chiếm Rừng Tro. Dọn sạch lối mòn.
+138|Bóng hình giữa hàng cây
+139|Bóng ma lang thang trong Rừng Tro cả ngày lẫn đêm.
+140|Xương trong mỏ đá
+141|Bộ xương đã chui ra từ các đường hầm cũ của mỏ đá.
+142|Gai nơi biên giới
+143|Thú Gai chặn đường tới Lunaris.
+144|Bóng tối hoàng hôn
+145|Bóng tối từ vực thẳm lảng vảng ở biên giới tiên tộc.
+146|Lính gác sa đọa
+147|Những lính gác tiên tộc cổ xưa đã mất trí trong rừng Lunaris.
+148|Quỷ ăn xác trong rừng
+149|Quỷ ăn xác lan khắp rễ cây rừng Lunaris.
+150|Gã khổng lồ chiếm Mỏ Đá Cũ. Hạ chúng để thợ mỏ quay lại làm việc.
+151|Nhiệm vụ cá nhân, làm lại được. Nhận từ NPC nhiệm vụ trong làng; kẻ địch xuất hiện rải rác trong vùng được chỉ định, có chấm vàng đánh dấu.
+152|{0}/{1}
+153|Hạ {0} {1}  ·  {2} cùng lúc  ·  cấp {3}
+154|Phần thưởng: {0} vàng và {1} XP
+155|Đã hoàn thành {0} lần
+156|Nhận
+157|Bỏ
+158|{0} ({1})  ·  Cấp {2}  ·  Tiến hóa {3}
+159|Vàng {0}  ·  Hồng ngọc {1}
+160|{0} điểm thuộc tính trống (phím C)
+161|{0} +{1}%  ·  {2}s
+162|Nhiệm vụ: {0} ({1}/{2})
+163|[CUỒNG NỘ]
+164|WASD di chuyển · R chạy · Chuột nhìn · Nhấp tấn công · Space né · Shift đỡ (đỡ gạt lúc đầu) · F tương tác · Tab menu · I hành trang · C nhân vật · V tiến hóa · J nhiệm vụ · M bản đồ
+165|Bạn đã gục
+166|ĐÁNH
+167|NÉ
+168|ĐỠ
+169|CHẠY
+170|MENU
+171|Không đủ mana
+172|Trượt
+173|ĐỠ GẠT!
+174|Bạn đã gục... đang hồi sinh
+175|Cấp {0}! {1} điểm để phân phối (C)
+176|Hoàn thành nhiệm vụ: {0} (+{1} vàng, +{2} XP)
+177|+{1} {0}
+178|Hành trang đầy: một số vật phẩm đã mất
+179|Đã hạ {0}! Nhận được rương
+180|{0} đã vào trạng thái CUỒNG NỘ!
+181|Chạm lần nữa để xác nhận
+182|Cấp {0}
+183|Nhân vật
+184|Hành trang
+185|Tiến hóa
+186|Nhiệm vụ
+187|Đóng
+189|Bạn sinh ra là
+190|Chủng tộc {0}  ·  tỉ lệ {1}
+191|Chủng tộc được bốc thăm khi sinh, không tự chọn. Vẻ ngoài lai đến từ trang phục bạn chọn.
+192|Bắt đầu
+193|Cấp {0}/{1}
+194|XP {0}/{1}
+195|XP đã tối đa (cấp 500)
+196|Tiến hóa chủng tộc {0}/{1}
+197|Điểm trống: {0}
+198|Đặt lại thuộc tính ({0} hồng ngọc)
+199|Đã đặt lại thuộc tính. Hãy phân phối điểm lại.
+200|Chưa phân phối điểm nào
+201|Đổi chủng tộc ({0} hồng ngọc, cấp {1}+)
+202|Đổi chủng tộc mở ở cấp {0}
+203|Lần bốc giữ nguyên {0}. Tiến hóa chủng tộc được giữ lại.
+204|Chủng tộc mới: {0} ({1}). Tiến hóa chủng tộc bắt đầu lại.
+205|Hành trang {0}/{1}
+206|Sắp xếp
+207|Đang trang bị
+208|trống
+209|Chọn một vật phẩm
+210|Dùng
+211|Trang bị
+212|Tháo
+213|Cường hóa
+214|Bỏ 1
+215|Bỏ tất cả
+216|Tiến hóa chủng tộc: {0}
+217|Giai đoạn {0}/{1}
+218|{0}: {1}  ·  giai đoạn tiếp theo tốn {2}
+219|{0}: {1}  ·  đã xong mọi giai đoạn
+220|Tiến hóa
+221|Đạt giai đoạn {0}!
+222|Đã đạt tiến hóa tối đa
+223|Không đủ ngọc
+224|Nội tại hiện tại
+225|Ở giai đoạn tiếp theo
+226|Giai đoạn {0}: mở tuyệt kỹ của chủng tộc ({1}).
+227|Giai đoạn {0}: mở siêu tiến hóa ({1}).
+228|xong
+229|đang chờ
+230|Đã cường hóa!
+231|Không đủ vàng
+232|Không đủ nguyên liệu
+233|Chỉ trang bị mới cường hóa được
+234|Không đủ hồng ngọc
+235|Hành trang đầy
+236|Đã tháo
+237|Đã trang bị
+238|Thuốc đang có hiệu lực
+239|Đang có thuốc mạnh hơn
+240|Vật phẩm này không dùng trực tiếp
+241|Đã bỏ
+242|Vương quốc Loài người
+243|Elficardia
+244|Làng Valtena
+245|Cánh Đồng Valtena
+246|Rừng Tro
+247|Mỏ Đá Cũ
+248|Hang Bí Ẩn
+249|Biên Giới Lunaris
+250|Làng Lunaris
+251|Rừng Lunaris
+252|Hầm Mộ Valtena
+253|Mỏ Bỏ Hoang
+254|Hầm Tro
+255|Rễ Lunaris
+256|Thánh Điện Che Màn
+257|Vực Bạc
+258|Vua Xương
+259|Đốc Công Quỷ Ăn Xác
+260|Bóng Ma Hầm Mộ
+261|Hộ Vệ Gai
+262|Lính Gác Che Màn
+263|Bóng Bạc
+264|Hạng E
+265|Hạng D
+266|Hạng C
+267|Hạng B
+268|Sói
+269|Sói
+270|Nhện Rừng
+271|Nhện Rừng
+272|Bộ Xương
+273|Bộ Xương
+274|Quỷ Ăn Xác
+275|Quỷ Ăn Xác
+276|Bóng Ma
+277|Bóng Ma
+278|Thú Gai
+279|Thú Gai
+280|Lính Gác Tiên Tộc
+281|Lính Gác Tiên Tộc
+282|Bóng Tối
+283|Bóng Tối
+284|Quỷ hóa
+285|Lời Thề Lunaris
+286|Tấm Màn Bạc
+287|Trái Tim Elficardia
+288|Phát hiện hầm ngục: {0} ({1})
+289|Vùng an toàn: tắt PvP
+290|Bật PvP
+291|Cấp đề xuất {0}–{1}
+292|Phát hiện khu vực bí mật!
+293|Vào: {0} · {1} · kẻ địch cấp {2}
+294|Rời hầm ngục
+295|{0} ({1})
+296|Một mình (ngoại tuyến). Trực tuyến: vào cùng tổ đội (tối đa {0} người).
+297|Khu vực đã sạch! Phòng tiếp theo đã mở.
+298|Mọi khu vực đã sạch! Phòng Trùm đã mở.
+299|Trùm đã trở lại: mọi người về đầu hầm ngục.
+300|Trùm trở lại sau {0}
+301|Khu {0}/{1} · còn {2} kẻ địch
+302|Phòng Trùm
+303|+{0} hồng ngọc
+304|Bản đồ
+305|BẢN ĐỒ
+306|Bạn đang ở: {0}
+307|Hầm ngục đã phát hiện
+308|Chưa có. Hãy lại gần các lối vào bằng đá.
+309|Cam: hầm ngục và hạng. Đỏ: Trùm ngoài thực địa. Vàng: vùng nhiệm vụ. Trắng: bạn. Khu bí mật chỉ hiện sau khi được phát hiện.
+310|Nhiệm vụ tiến trình của Elficardia
+311|Vào Elficardia tự do từ cấp 1. Những nhiệm vụ này cần cấp độ; cốt truyện chưa được viết.
+312|Đạt cấp {0} · nội dung ở bản cập nhật sau
+313|Cần cấp {0}
+314|Đổi chủng tộc khi ngoại tuyến không được tính; hãy đổi khi trực tuyến.
+315|Cuộn Phong Cách Ác Quỷ
+316|Dùng để học Phong Cách Ác Quỷ: đòn nặng, chậm, sát thương cao.
+317|Cuộn Phong Cách Thiên Thần
+318|Dùng để học Phong Cách Thiên Thần: combo nhanh, sát thương mỗi đòn thấp hơn.
+319|Quyền Anh
+320|Những cú đấm ngắn và nhanh. Lối đánh khởi đầu của mọi võ sĩ.
+321|Karate
+322|Đòn dứt khoát, chính xác, mạnh hơn Quyền Anh một chút.
+323|Taekwondo
+324|Cú đá tầm xa: đánh trúng từ xa hơn.
+325|Muay Thái
+326|Cùi chỏ và đầu gối: đòn mạnh hơn, tốn nhiều thể lực hơn.
+327|Kung Fu
+328|Chuỗi đòn nhẹ cực nhanh.
+329|Quyền Cổ Tự
+330|Võ nghệ tiên tộc độc đáo của Nexoria: mỗi cú đấm tốn chút mana và để lại cổ tự.
+331|Phong Cách Ác Quỷ
+332|Đòn nặng và chậm, sát thương cao.
+333|Phong Cách Thiên Thần
+334|Combo nhanh, sát thương mỗi đòn thấp hơn, tốc độ cao.
+335|Mưa Đấm Thẳng
+336|Một cơn mưa cú đấm phía trước (hình nón ngắn).
+337|Sấm Chẻ Đôi
+338|Đòn đường thẳng làm choáng 1 giây.
+339|Cước Lốc Xoáy
+340|Cú đá xoay trúng mọi thứ xung quanh.
+341|Gối Đế Vương
+342|Đòn cực mạnh phía trước; choáng 0,6 giây.
+343|Vũ Điệu Trăm Vuốt
+344|Chuỗi đòn xoay trúng xung quanh.
+345|Ấn Cổ Tự
+346|Vòng cổ tự lớn: sát thương diện rộng và choáng 1,5 giây.
+347|Quyền Vực Thẳm
+348|Đòn ác quỷ có sát thương cao nhất trong mọi phong cách.
+349|Trăm Cánh Ánh Sáng
+350|Luồng sáng hình quạt, hồi chiêu ngắn.
+351|Nhát Chém Trăng Khuyết
+352|Nhát chém rộng hình quạt phía trước.
+353|Lưỡi Kiếm Đại Họa
+354|Đập xuống đất trúng xung quanh và gây choáng.
+355|Iaijutsu Tia Chớp
+356|Nhát chém đường thẳng xuyên 7 m.
+357|Lốc Rìu
+358|Xoay rìu trúng mọi thứ xung quanh.
+359|Búa Địa Chấn
+360|Rung chấn diện rộng làm choáng 1,2 giây.
+361|Nghìn Nhát Cắt
+362|Những nhát cắt cực nhanh phía trước, hồi chiêu ngắn.
+363|Mùa Gặt Bóng Tối
+364|Vòng xoay lưỡi hái bao phủ bóng tối.
+365|Mũi Tên Xuyên Thấu
+366|Mũi tên xuyên qua mọi kẻ trên một đường (22 m).
+367|Nổ Bí Thuật
+368|Vụ nổ phép thuật cách 6 m phía trước (dùng Sức mạnh phép).
+369|Trang Sách Cấm
+370|Tia sét phép thuật theo đường thẳng, gây choáng (dùng Sức mạnh phép).
+374|PC hoặc giả lập: WASD đi, giữ R để chạy, nhấp để đánh, Space để né, Shift để đỡ, chuột phải + kéo để xoay camera (hoặc Q/E), F để vào hầm ngục. Điện thoại: cần điều khiển bên trái, kéo bên phải để xoay camera, CHẠY để bật/tắt chạy.
+376|Thử
+377|Ngắm: tự động (chạm để chuyển thủ công)
+378|Ngắm: thủ công (chạm để chuyển tự động)
+386|Cam: hầm ngục và hạng. Đỏ: Trùm ngoài thực địa. Vòng vàng: vùng nhiệm vụ. Mũi tên trắng: bạn. Khu bí mật chỉ hiện sau khi được phát hiện.
+387|Phím tắt chỉ để thử nghiệm. Trong dự án Unity chúng chỉ có ở Editor và Development Build.
+388|+1 cấp
+389|+10 cấp
+390|Lên cấp 50
+391|+25 ngọc chủng tộc của bạn
+392|+100 hồng ngọc
+393|+5.000 vàng và nguyên liệu
+394|Vũ khí huyền thoại
+395|Hồi máu
+396|Đến biên giới Elficardia
+397|WASD đi · R chạy · nhấp đánh · Space né · Shift đỡ · G tuyệt kỹ chủng tộc · T tuyệt kỹ vũ khí/phong cách · H hình thái · Y bay (Rồng) · Q/E camera · F tương tác · Tab menu · I C V J M
+398|Tắt PvP (trưởng nhóm có thể bật)
+399|PvP tổ đội đang bật trong hầm ngục này
+400|không tấn công Ác quỷ
+401|bỏ chạy khỏi Thiên thần
+402|Đăng nhập
+403|Tạo tài khoản
+404|Tên: 3 đến 16 chữ cái, số hoặc _. Mật khẩu: 8 đến 64 ký tự.
+405|Đang kết nối…
+406|Đang đăng nhập bằng phiên đã lưu…
+407|{0} ở gần · {1} ms
+408|Tài khoản của bạn đã đăng nhập trên thiết bị khác. Thiết bị này bị ngắt để không bị nhân đôi dữ liệu.
+409|Mất kết nối tới máy chủ (mã {0}).
+410|Không tìm thấy máy chủ. Máy chủ đã bật và cùng mạng chưa?
+411|Tên không hợp lệ: dùng 3 đến 16 chữ cái, số hoặc _.
+412|Mật khẩu phải dài 8 đến 64 ký tự.
+413|Tên này đã tồn tại.
+414|Sai tên hoặc mật khẩu.
+415|Quá nhiều lần thử. Hãy đợi 5 phút.
+416|Tài khoản này đã bị khóa.
+417|Phiên đã hết hạn. Hãy đăng nhập bằng mật khẩu.
+418|Máy chủ đang bận. Hãy thử lại.
+419|Phiên bản cũ. Hãy tải lại trang.
+420|Kết nối đã đóng. Hãy thử lại.
+421|Hãy đăng nhập tài khoản trước.
+422|Bản lưu của tài khoản này có vấn đề. Hãy báo quản trị viên.
+423|-{0} đã đỡ
+424|Phá thế đỡ: hết thể lực để đỡ
+425|Đội trưởng Mirela · Nhiệm vụ
+426|Hộ vệ Lys · Nhiệm vụ
+427|Cửa hàng thử
+428|Nói chuyện với {0}
+429|Để nhận nhiệm vụ, hãy nói chuyện với NPC nhiệm vụ (dấu vàng) ở làng của vương quốc đó.
+430|Kẻ địch rải rác tại: {0} ({1})
+432|Tạm thời mọi thứ đều miễn phí để bạn thử chủng tộc, vũ khí và giáp. Chỉ có ở chế độ ngoại tuyến; trực tuyến sẽ là gian lận nên bị tắt.
+433|Đổi chủng tộc (miễn phí)
+434|Vũ khí
+435|Giáp
+436|Áo choàng
+437|Lấy
+438|{0} đã vào hành trang.
+439|Giờ bạn là {0}. Tiến hóa chủng tộc bắt đầu lại từ đầu.
+440|Tổ đội
+441|Chợ
+442|Bạn chưa ở trong tổ đội.
+443|trưởng nhóm
+444|Đuổi
+445|Rời tổ đội
+446|Mời người chơi
+447|Tổ đội từ 1 đến 8 người. Đồng minh không đánh nhau trong PvP. Hãy cùng vào hầm ngục để chung một phiên bản.
+448|Tên người chơi (trực tuyến)
+449|Gửi lời mời
+450|{0} đã mời bạn vào tổ đội
+451|Nhận
+452|Từ chối
+453|Chiến lợi phẩm: chia
+454|Chiến lợi phẩm: tranh
+455|PvP trong hầm ngục: bật
+456|PvP trong hầm ngục: tắt
+457|Xong.
+458|Người chơi đó đã ở trong tổ đội.
+460|Chỉ trưởng nhóm làm được việc này.
+461|Tổ đội đã đủ 8 người.
+462|Không có lời mời đang chờ.
+463|Bạn không thể tự mời mình.
+464|Không tìm thấy người chơi (phải đang trực tuyến).
+465|Bạn đã hạ {0} và nhận {1} vàng.
+466|{0} đã hạ bạn. Bạn có {1} phút bảo vệ (tấn công người khác sẽ hủy).
+467|Đăng bán tốn 2% giá bằng vàng (tối thiểu 1), dù không bán được. Vật phẩm được giữ đến khi bán hoặc hủy. Vật phẩm gắn tài khoản không thể bán.
+468|Đang bán
+469|Làm mới
+470|Hiện không có gì để bán.
+471|Bán
+472|Không có vật phẩm giao dịch được trong hành trang.
+473|Số lượng
+474|Giá
+475|Đăng bán
+476|Mua
+477|Hủy
+478|Đã đăng. Phí đã trả: {0} vàng.
+479|Đã bán: {0} giá {1} vàng.
+480|Bạn nhận {0} vàng từ các giao dịch khi bạn vắng mặt.
+482|Không tìm thấy vật phẩm.
+483|Vật phẩm gắn tài khoản: không thể bán.
+484|Giá không hợp lệ.
+485|Số lượng không hợp lệ.
+486|Không đủ vàng trả phí đăng bán.
+487|Giới hạn 20 tin đăng.
+488|Tin đăng đó không còn nữa.
+489|Bạn không thể mua tin đăng của chính mình.
+490|Không đủ vàng.
+491|Hành trang đầy.
+492|Tin đăng đó không phải của bạn.
+493|Sự kiện: Orc Khổng Lồ đang ở Cánh Đồng Valtena!
+494|Sự kiện: Orc Khổng Lồ đã xuất hiện ở Cánh Đồng Valtena!
+495|Orc Khổng Lồ đã cuồng nộ ({0}/2)!
+496|Orc Khổng Lồ đã gục! Ai gây sát thương đều nhận phần thưởng.
+497|Orc Khổng Lồ
+499|Cơ thể: nam (đổi)
+500|Cơ thể: nữ (đổi)
+501|Tải nhân vật để chơi ngoại tuyến
+502|Đã tải nhân vật. Màn hình đăng nhập sẽ có "Chơi ngoại tuyến"; khi trực tuyến lại, tiến trình được gửi và xác minh.
+503|Trình duyệt này không cho phép lưu nhân vật.
+504|Xóa bản lưu trên thiết bị này và bắt đầu lại
+505|Đã tải bản lưu trên thiết bị này: tiếp tục từ chỗ cũ.
+506|Chế độ ngoại tuyến: tiến trình lưu trên thiết bị này cho đến khi bạn đồng bộ trực tuyến.
+507|Đã đồng bộ tiến trình ngoại tuyến: +{0} XP, +{1} vàng, {2} loại vật phẩm.
+508|Một phần tiến trình ngoại tuyến vượt giới hạn an toàn và không được tính: {0} XP, {1} vàng, {2} loại vật phẩm.
+510|Từ chối đồng bộ: dữ liệu ngoại tuyến không khớp với máy chủ.
+511|Tiến trình ngoại tuyến này đã được đồng bộ trước đó.
+512|Từ chối đồng bộ: thời gian không hợp lệ.
+513|Từ chối đồng bộ: bản lưu ngoại tuyến bị hỏng.
+514|Máy chủ không chấp nhận đồng bộ ngoại tuyến.
+515|Chế tạo
+516|Bang hội
+517|Bảng xếp hạng
+518|Bảng điều khiển
+519|Công thức: dùng nguyên liệu và vàng để chế tạo vũ khí, giáp, thuốc và nguyên liệu. Không bao giờ thất bại.
+520|vàng
+522|Đã chế tạo! Đã vào hành trang.
+523|Công thức không xác định.
+524|Không đủ cấp cho công thức này.
+526|Thiếu nguyên liệu.
+528|Thành tựu
+529|kẻ địch {0} · Trùm {1} · PvP {2} · vật phẩm chế tạo {3}
+530|Cuộc săn đầu tiên
+531|Thợ săn (500 kẻ địch)
+532|Diệt Trùm (10)
+533|Đấu sĩ (10 trận thắng PvP)
+534|Thợ thủ công (10 vật phẩm)
+535|Thức tỉnh (tiến hóa 5)
+536|Siêu tiến hóa (tiến hóa 10)
+537|Giàu có (100.000 vàng)
+538|Lão làng (cấp 50)
+539|Tuyệt kỹ (G): {0} — {1}
+540|Siêu tiến hóa (H): {0}
+541|đã mở
+542|mở ở tiến hóa {0}
+543|Đang hồi: {0} giây
+544|Tuyệt kỹ chủng tộc mở ở tiến hóa chủng tộc 5.
+545|Siêu tiến hóa mở ở tiến hóa chủng tộc 10.
+546|Vẫn bị khóa bởi tiến hóa chủng tộc.
+547|Bạn đã gục.
+548|Đã kích hoạt rồi.
+549|Siêu tiến hóa đã kết thúc.
+550|Ý Chí Bất Khuất
+551|Mưa Sao Băng
+552|Động Đất Chiến Tranh
+553|Cuồng Bạo Hoang Dã
+554|Trăng Máu
+555|Hơi Thở Rồng
+556|Phán Xét Thiên Đàng
+557|Lửa Địa Ngục
+558|Siêu Nhân Tiến Hóa! +70% mọi chỉ số trong 30 giây.
+559|Hình Thái Tinh Linh! Trong 30 giây.
+560|Cuồng Nộ Tổ Tiên! Trong 30 giây.
+561|Dã Thú Nguyên Thủy! Trong 30 giây.
+562|Chúa Tể Bóng Đêm! Trong 30 giây.
+563|Tổng Lãnh Thiên Thần! Trong 30 giây.
+564|Đại Ác Quỷ! Trong 30 giây.
+565|Rồng Thức Tỉnh! Bay trong 30 giây.
+566|Lập bang hội
+567|Bang hội có tên, biểu tượng, màu huy hiệu và tối đa 30 thành viên. Không kiểm soát lãnh thổ.
+568|Tên (3 đến 20 chữ)
+569|Biểu tượng
+570|Màu huy hiệu
+571|Rời bang hội
+572|Lời mời từ bang hội {0}
+574|Khiên
+576|Mặt trăng
+577|Mặt trời
+579|Vương miện
+580|Ngọn lửa
+582|Tên không hợp lệ (3 đến 20 chữ, số, khoảng trắng hoặc _).
+583|Tên bang hội này đã tồn tại.
+584|Đã ở trong bang hội.
+585|Bạn chưa ở trong bang hội.
+587|Bang hội đã đầy (30).
+588|Không có lời mời đang chờ.
+590|Cấp
+591|PvP
+592|Trùm
+593|Tài sản
+595|Chưa có ai.
+596|Không có quyền.
+597|Người chơi
+598|Tên người chơi
+599|Vật phẩm (id)
+601|Tặng vật phẩm
+602|Tặng vàng
+603|Đi đến
+605|Cấm (nhấp 2 lần)
+606|Bỏ cấm
+607|Thế giới và sự kiện
+608|Tin nhắn cho mọi người
+609|Gửi thông báo
+610|Hồi sinh Orc Khổng Lồ (phút)
+611|Lưu thời gian hồi sinh
+612|Bắt đầu sự kiện ngay
+613|Mọi thứ được thực hiện, kiểm tra trên máy chủ và ghi vào dados/admin.log.
+614|Bạn đã rời hầm ngục.
+615|Đã hạ Trùm! Trùm trở lại sau {0} phút (khi đó mọi người về đầu hầm ngục).
+616|Tổ đội: {0} trong phiên bản · {1} {2}
+617|· bật PvP tổ đội
+618|Hãy lại gần lối vào hơn (hoặc vòng thoát).
+619|Hãy phát hiện hầm ngục này trước khi vào.
+620|Bạn đã ở trong một hầm ngục.
+621|Hiện có quá nhiều hầm ngục đang mở. Hãy thử lại sau giây lát.
+622|Phiên bản của tổ đội đã đầy (8 người).
+623|Nhận nhiệm vụ từ NPC ở làng của vương quốc đó.
+624|Hãy hoàn thành hoặc bỏ nhiệm vụ hiện tại trước.
+625|Nhiệm vụ không xác định.
+626|Phong cách
+627|Sư phụ Kaito · Phong cách chiến đấu
+628|Sư phụ Aerin · Phong cách chiến đấu
+629|Phong cách khởi đầu (nhân vật nào cũng biết).
+630|Chỉ học bằng vật phẩm {0} (rơi hiếm từ Trùm, 2%).
+631|Sư phụ của {0} · cấp {1} · {2} vàng.
+632|đang dùng
+633|đã học
+634|Sát thương mỗi đòn ×{0} · đòn/giây ×{1} · tầm {2} m · thể lực {3} · mana {4}
+635|({0} mana, hồi chiêu {1} giây)
+637|Học ({0} vàng)
+638|Khi cầm vũ khí, đòn đánh và tuyệt kỹ (T) là của vũ khí. Tháo vũ khí để đánh bằng {0}.
+639|Tay không: bạn đánh bằng {0}.
+640|Tuyệt kỹ vũ khí/phong cách (T): {0} — {1}
+641|Để học, hãy gặp sư phụ phong cách trong làng (Valtena hoặc Lunaris).
+642|Bạn đã học {0}!
+643|Giờ bạn đánh bằng {0}.
+644|Phong cách không xác định.
+645|Bạn đã biết phong cách này.
+646|Không đủ cấp để học {0}.
+647|Không đủ vàng để học {0}.
+648|{0} chỉ học được bằng cuộn.
+649|Hãy học {0} trước khi dùng.
+650|Hãy gặp sư phụ của vương quốc có phong cách này, trong làng.
+651|Đã dùng cuộn: học được phong cách mới! Đổi ở thẻ Phong cách.
+652|Tuyệt kỹ vũ khí/phong cách mở ở tiến hóa chủng tộc 5.
+653|Chỉ Rồng mới bay được, và chỉ khi Siêu tiến hóa đang bật (H).
+654|Đang bay! Tốn thể lực. Nhấn Y để đáp.
+655|Bạn đã đáp xuống.
+656|Trên không, đòn cận chiến không chạm tới mặt đất: dùng tuyệt kỹ hoặc cung/phép.
+657|Không đủ thể lực.
+658|Bản xem trước trên web để xem và thử. Trò chơi thật là dự án Unity.
+664|TUYỆT KỸ
+665|HÌNH THÁI
+666|VŨ KHÍ
+667|BAY
+670|Trò chuyện
+671|Thoát
+672|Chế độ ngoại tuyến · về trực tuyến
+673|Tin nhắn (Enter gửi, Esc hủy)
+674|Tin nhắn trò chuyện
+677|Tên người dùng
+678|Mật khẩu
+679|Chơi ngoại tuyến (nhân vật đã tải)
+680|Đăng nhập lại
+681|Ngôn ngữ
+682|Đang tải dữ liệu trò chơi…
+683|Đang dựng các vương quốc…
+684|Đang chọn chủng tộc của bạn…
+685|Không mở được bản xem trước: {0}
+687|Bản dịch máy, vẫn đang được xem lại. Văn bản gốc bằng tiếng Bồ Đào Nha.
+371|Đồ họa: Thấp
+372|Đồ họa: Trung bình
+373|Đồ họa: Cao

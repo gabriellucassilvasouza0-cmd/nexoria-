@@ -1,0 +1,644 @@
+0|Manungsa
+1|Manungsa getih campuran kanthi tilas tipis makhluk kuna. Imbang ing samubarang lan bisa nyetel karo gegaman lan gaya apa wae.
+2|Elf
+3|Campuran manungsa lan roh alas. Cekatan lan cocog karo sihir, pinter ing panah lan mantra.
+4|Orc
+5|Campuran manungsa lan orc gunung. Awak atos lan kekuwatan mentah kanggo gegaman abot.
+6|Manungsa-kewan
+7|Campuran manungsa lan kewan galak. Rasa landhep, cepet lan pukulan tanpa leren.
+8|Vampir
+9|Campuran manungsa lan makhluk wengi. Pukulan cepet lan pas, sihir peteng ing getih.
+10|Malaekat
+11|Campuran manungsa lan makhluk swarga. Cepet, cahya lan mana akeh.
+12|Dhemit
+13|Campuran manungsa lan dhemit. Serangan abot ngrusak lan awak sing angel ambruk.
+14|Naga
+15|Campuran manungsa lan naga. Sisik atos, urip akeh lan kekuwatan kuna.
+16|Biasa
+17|Langka
+18|Epik
+19|Legendaris
+21|Ora biasa
+25|Mitis
+26|Kekuwatan
+27|Karusakan fisik
+28|Daya urip
+29|Urip maksimal
+30|Ketahanan
+31|Pertahanan lan nyuda karusakan
+32|Cekatan
+33|Kacepetan lan stamina kanggo nyingkir
+34|Kapinteran
+35|Daya sihir
+36|Roh
+37|Mana lan tahan sihir
+38|Pas
+39|Ketepatan serangan adoh
+40|Urip
+41|Serangan
+42|Pertahanan
+44|Mana
+45|Stamina
+46|Kacepetan
+47|Ketepatan adoh
+48|Pedhang
+49|Pedhang gedhe
+50|Katana
+51|Kapak
+52|Palu
+53|Keris
+54|Panah
+55|Teken
+56|Kitab sihir
+57|Arit
+58|Gegaman
+59|Waja
+60|Jubah
+61|Jamu
+62|Sari bangsa
+63|Bahan
+66|Ketahanan
+67|Pedhang wesi
+68|Pedhang gedhe wesi
+69|Katana wesi
+70|Kapak wesi
+71|Palu wesi
+72|Keris wesi
+73|Panah mburu
+74|Teken kayu jati
+75|Kitab murid
+76|Pedhang baja
+77|Katana rembulan
+78|Teken rune
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Waja kulit
+84|Waja ranté
+85|Waja ksatria
+86|Jubah lelana
+87|Jubah tukang sihir
+88|Jubah mistik
+89|Watu wesi
+90|Kulit kewan
+91|Kristal sihir
+92|Jamu kekuwatan cilik
+93|Jamu kekuwatan sedheng
+94|Jamu kekuwatan gedhe
+95|Jamu kekuwatan gedhe banget
+96|Jamu kacepetan cilik
+97|Jamu kacepetan sedheng
+98|Jamu kacepetan gedhe
+99|Jamu kacepetan gedhe banget
+100|Jamu ketahanan cilik
+101|Jamu ketahanan sedheng
+102|Jamu ketahanan gedhe
+103|Jamu ketahanan gedhe banget
+104|Sari manungsa
+105|Sari elf
+106|Sari orc
+107|Sari kewan
+108|Sari vampir
+109|Sari malaekat
+110|Sari dhemit
+111|Sari naga
+112|Kaiket karo akun
+113|Nganggo {0} mana saben serangan
+114|Nganggo {0} stamina saben serangan
+115|Jangkauan {0} m
+116|Bonus bangsa: +{0} ing atribut gegaman
+117|{0} +{1} suwene {2} menit
+118|Ngembangake bangsa {0}
+119|Upgrade maksimal (+10)
+120|+{0} sabanjure: {1} emas lan {2} {3} (duwe {4})
+121|Adol menyang NPC: {0} emas
+122|Begal
+123|Para begal
+124|Perampok
+125|Para perampok
+126|Preman
+127|Para preman
+128|Penjaga watu
+129|Perampok ing dalan
+130|Perampok nyerang para lelana. Usir saka dalan.
+131|Preman ing tambang watu
+132|Gerombolan ing sawah
+133|Asu ajag nyerang ingon-ingon ing Sawah Valtena.
+134|Cegatan ing sawah
+135|Begal ndhelik ing sawah. Golek'en lan kalahna kabeh.
+136|Jaring ing grumbul
+137|Laba-laba raksasa ngrebut Grumbul Awu. Resikna dalane.
+138|Wewayangan ing antarane wit
+139|Memedi mlaku-mlaku ing Grumbul Awu awan lan wengi.
+140|Balung ing tambang
+141|Balung-balung metu saka trowongan lawas tambang.
+142|Eri ing tapel wates
+143|Kewan eri ngalangi dalan menyang Lunaris.
+144|Wewayangan surup
+145|Wewayangan saka jero mlaku-mlaku ing tapel wates elf.
+146|Penjaga sing rusak
+147|Penjaga elf kuna ilang akal ing alas Lunaris.
+148|Ghoul alas
+149|Ghoul nyebar ing oyod Alas Lunaris.
+150|Preman ngrebut tambang watu lawas. Kalahna supaya para penambang bisa bali nyambut gawe.
+151|Misi dhewekan sing bisa dibaleni. Jupuk saka NPC misi ing desa; mungsuh metu nyebar ing wilayah sing disebut lan ditandhani titik kuning.
+152|{0}/{1}
+153|Kalahna {0} {1}  ·  {2} bebarengan  ·  level {3}
+154|Ganjaran: {0} emas lan {1} XP
+155|Rampung {0} kali
+156|Tampa
+157|Tinggal
+158|{0} ({1})  ·  level {2}  ·  evolusi {3}
+159|Emas {0}  ·  Rubi {1}
+160|{0} poin atribut bebas (tombol C)
+161|{0} +{1}%  ·  {2}d
+162|Misi: {0} ({1}/{2})
+163|[NESU]
+164|WASD mlaku · R mlayu · mouse ndeleng · klik nyerang · Space nyingkir · Shift nangkis (ing wiwitan parry) · F omong · Tab menu · I tas · C paraga · V evolusi · J misi · M peta
+165|KOWE AMBRUK
+166|Serang
+167|Nyingkir
+168|Nangkis
+169|Mlayu
+170|Menu
+171|Mana ora cukup
+172|Kesalahan
+173|Parry!
+174|Kowe ambruk... lagi tangi
+175|Level {0}! {1} poin kanggo dibagi (C)
+176|Misi rampung: {0} (+{1} emas, +{2} XP)
+177|+{1} {0}
+178|Tas kebak: sawetara barang ilang
+179|{0} kalah! Peti ditampa
+180|{0} dadi NESU!
+181|Tutul maneh kanggo konfirmasi
+182|Level {0}
+183|Paraga
+184|Tas
+185|Evolusi
+186|Misi
+187|Tutup
+189|Kowe lair dadi
+190|Bangsa {0}  ·  kesempatan {1}
+191|Bangsa diundi nalika lair lan ora dipilih kanthi manual. Wujud campuran asale saka skin sing kokpilih.
+192|Wiwiti
+193|Level {0}/{1}
+194|XP {0}/{1}
+195|XP maksimal (level 500)
+196|Evolusi bangsa {0}/{1}
+197|Poin bebas: {0}
+198|Reset atribut ({0} rubi)
+199|Atribut wis direset. Bagi maneh poine.
+200|Ora ana poin sing dibagi
+201|Ganti bangsa ({0} rubi, level {1}+)
+202|Ganti bangsa kabuka ing level {0}
+203|Undian tetep {0}. Evolusi bangsa tetep disimpen.
+204|Bangsa anyar: {0} ({1}). Evolusi bangsa diwiwiti maneh.
+205|Tas {0}/{1}
+206|Tata
+207|Dienggo
+208|Kosong
+209|Pilih barang
+210|Gunakake
+211|Enggo
+212|Copot
+213|Upgrade
+214|Buwang 1
+215|Buwang kabeh
+216|Evolusi bangsa: {0}
+217|Tahap {0} saka {1}
+218|{0}: {1}  ·  tahap sabanjure regane {2}
+219|{0}: {1}  ·  kabeh tahap wis rampung
+220|Evolusi
+221|Kowe tekan tahap {0}!
+222|Evolusi maksimal wis digayuh
+223|Sari ora cukup
+224|Kemampuan pasif saiki
+225|Ing tahap sabanjure
+226|Tahap {0}: mbukak kemampuan agung bangsa ({1}).
+227|Tahap {0}: mbukak Super Evolusi ({1}).
+228|Rampung
+229|Durung
+230|Wis di-upgrade!
+231|Emas ora cukup
+232|Bahan ora cukup
+233|Mung peralatan sing bisa di-upgrade
+234|Rubi ora cukup
+235|Tas kebak
+236|Dicopot
+237|Dienggo
+238|Jamu aktif
+239|Ana jamu sing luwih kuwat lagi aktif
+240|Barang iki ora bisa digunakake langsung
+241|Dibuwang
+242|Karajan Manungsa
+243|Elficardia
+244|Desa Valtena
+245|Sawah Valtena
+246|Grumbul Awu
+247|Tambang Watu Lawas
+248|Guwa Dhelikan
+249|Tapel Wates Lunaris
+250|Desa Lunaris
+251|Alas Lunaris
+252|Katakomba Valtena
+253|Tambang Ditinggal
+254|Kubur Awu
+255|Oyod Lunaris
+256|Pura Kakudhungan
+257|Jero Salaka
+258|Raja Balung
+259|Mandhor Ghoul
+260|Memedi Kubur
+261|Pangreksa Eri
+262|Penjaga Kakudhungan
+263|Wewayangan Salaka
+264|Rangking E
+265|Rangking D
+266|Rangking C
+267|Rangking B
+268|Asu ajag
+269|Asu ajag
+270|Laba-laba alas
+271|Laba-laba alas
+272|Balung urip
+273|Balung urip
+274|Ghoul
+275|Ghoul
+276|Memedi
+277|Memedi
+278|Kewan eri
+279|Kewan eri
+280|Penjaga elf
+281|Penjaga elf
+282|Wewayangan
+283|Wewayangan
+284|Kesurupan dhemit
+285|Sumpah Lunaris
+286|Kudhung Salaka
+287|Atine Elficardia
+288|Dungeon ditemokake: {0} ({1})
+289|Wilayah aman: PvP mati
+290|PvP urip
+291|Level sing disaranake {0}–{1}
+292|Wilayah rahasia ditemokake!
+293|Mlebu: {0} · {1} · mungsuh level {2}
+294|Metu saka dungeon
+295|{0} ({1})
+296|Dhewekan (offline). Online: mlebu bareng grupmu (nganti {0} pemain).
+297|Wilayah resik! Kamar sabanjure kabuka.
+298|Kabeh wilayah resik! Kamar Boss kabuka.
+299|Boss bali: kabeh bali menyang wiwitan dungeon.
+300|Boss bali ing {0}
+301|Wilayah {0} saka {1} · {2} mungsuh kari
+302|Kamar Boss
+303|+{0} rubi
+304|Peta
+305|Peta
+306|Kowe ana ing kene: {0}
+307|Dungeon sing wis ditemokake
+308|Durung ana. Nyedhaki lawang watu.
+309|Oranye: dungeon lan rangking. Abang: boss ing jagad mbukak. Emas: wilayah misi. Putih: kowe. Wilayah rahasia mung katon sawise ditemokake.
+310|Misi kemajuan Elficardia
+311|Mlebu Elficardia bebas wiwit level 1. Misi iki butuh level; critane durung ditulis.
+312|Level {0} wis digayuh · isi ing update sabanjure
+313|Butuh level {0}
+314|Ganti bangsa offline ora diitung; ganti nalika online.
+315|Gulungan Gaya Dhemit
+316|Gunakake kanggo sinau Gaya Dhemit: pukulan abot, alon lan karusakan gedhe.
+317|Gulungan Gaya Malaekat
+318|Gunakake kanggo sinau Gaya Malaekat: combo cepet, karusakan cilik saben pukulan.
+319|Tinju
+320|Jotosan cendhak lan cepet. Gaya wiwitan saben petarung.
+321|Karate
+322|Pukulan resik lan pas, rada luwih kuwat tinimbang tinju.
+323|Taekwondo
+324|Tendhangan dawa: ngenani saka luwih adoh.
+325|Muay Thai
+326|Sikut lan dhengkul: pukulan luwih kuwat, luwih akeh stamina saben pukulan.
+327|Kung Fu
+328|Rangkéan pukulan entheng sing cepet banget.
+329|Jotosan Rune
+330|Seni elf asli Nexoria: saben jotosan nganggo mana sathithik lan ninggal rune.
+331|Gaya Dhemit
+332|Serangan abot lan alon kanthi karusakan gedhe.
+333|Gaya Malaekat
+334|Combo cepet, karusakan cilik saben pukulan lan kacepetan dhuwur.
+335|Udan Jab
+336|Udan jotosan ing ngarep (kerucut cendhak).
+337|Gludhug Pecah
+338|Pukulan garis lurus sing nggawe kliyeng 1 d.
+339|Tendhangan Lesus
+340|Tendhangan muter sing ngenani kabeh ing sakiwa tengen.
+341|Dhengkul Kaisar
+342|Pukulan kuwat banget ing ngarep; nggawe kliyeng 0.6 d.
+343|Joged Satus Cakar
+344|Rangkéan muter sing ngenani ing sakubenge.
+345|Segel Rune
+346|Bunderan rune gedhe: karusakan wilayah lan kliyeng 1.5 d.
+347|Jotosan Jero
+348|Pukulan dhemit kanthi karusakan paling gedhe saka kabeh gaya.
+349|Satus Swiwi Cahya
+350|Bledosan cahya bentuk kipas, ngenteni sedhela.
+351|Pukulan Sabit
+352|Pukulan amba bentuk kipas ing ngarep.
+353|Landhep Bilai
+354|Pukulan ing lemah sing ngenani sakubenge lan nggawe kliyeng.
+355|Iaijutsu Bledheg
+356|Pukulan garis sing ngethok 7 m.
+357|Lesus Kapak
+358|Muter nganggo kapak, ngenani kabeh ing sakiwa tengen.
+359|Palu Lindhu
+360|Guncangan ing wilayah amba sing nggawe kliyeng 1.2 d.
+361|Sewu Tatu
+362|Tatu cepet banget ing ngarep, ngenteni sedhela.
+363|Panen Wewayangan
+364|Puteran arit sing kabungkus wewayangan.
+365|Panah Nembus
+366|Panah sing nembus kabeh ing siji garis (22 m).
+367|Bledosan Mistik
+368|Bledosan sihir 6 m ing ngarep (nganggo daya sihir).
+369|Kaca Larangan
+370|Bledheg sihir ing garis sing nggawe kliyeng (nganggo daya sihir).
+374|PC utawa emulator: WASD mlaku, cekel R kanggo mlayu, klik nyerang, Space nyingkir, Shift nangkis, tombol tengen + seret kanggo muter kamera (utawa Q/E), F mlebu dungeon. HP: joystick ing kiwa, seret ing tengen kanggo muter kamera, tombol Mlayu nguripake lan mateni mlayu.
+376|Uji coba
+377|Bidikan: otomatis (tutul kanggo manual)
+378|Bidikan: manual (tutul kanggo otomatis)
+386|Oranye: dungeon lan rangking. Abang: boss ing jagad mbukak. Bunderan emas: wilayah misi. Panah putih: kowe. Wilayah rahasia mung katon sawise ditemokake.
+387|Trabasan mung kanggo uji coba. Ing proyek Unity mung ana ing Editor lan build Development.
+388|+1 level
+389|+10 level
+390|Menyang level 50
+391|+25 sari bangsamu
+392|+100 rubi
+393|+5.000 emas lan bahan
+394|Gegaman legendaris
+395|Waras
+396|Menyang tapel wates Elficardia
+397|WASD mlaku · R mlayu · klik nyerang · Space nyingkir · Shift nangkis · G agung bangsa · T agung gegaman/gaya · H wujud · Y mabur (naga) · Q/E kamera · F omong · Tab menu · I C V J M
+398|PvP mati (pimpinan grup bisa nguripake)
+399|PvP grup urip ing dungeon iki
+400|Ora nyerang dhemit
+401|Mlayu saka malaekat
+402|Mlebu
+403|Gawe akun
+404|Jeneng: 3 nganti 16 aksara, angka utawa _. Sandhi: 8 nganti 64 karakter.
+405|Nyambung…
+406|Mlebu nganggo sesi sing disimpen…
+407|{0} cedhak · {1} ms
+408|Akunmu mlebu ing piranti liya. Piranti iki dipedhot supaya ora ana sing dobel.
+409|Sambungan menyang server pedhot (kode {0}).
+410|Server ora ketemu. Apa urip lan ana ing jaringan sing padha?
+411|Jeneng ora sah: gunakake 3 nganti 16 aksara, angka utawa _.
+412|Sandhi kudu 8 nganti 64 karakter.
+413|Jeneng iki wis ana.
+414|Jeneng utawa sandhi salah.
+415|Kakehan nyoba. Enteni 5 menit.
+416|Akun iki diblokir.
+417|Sesi entek. Mlebu nganggo sandhimu.
+418|Server lagi rame. Coba maneh.
+419|Versi lawas. Muat ulang kaca.
+420|Sambungan ditutup. Coba maneh.
+421|Mlebu akunmu dhisik.
+422|Simpenan akun iki ana masalah. Kabari admin.
+423|-{0} ditangkis
+424|Pertahanan jebol: ora ana stamina kanggo nangkis
+425|Kapten Mirela · Misi
+426|Penjaga Lis · Misi
+427|Toko uji coba
+428|Omong karo {0}
+429|Kanggo njupuk misi, omong karo NPC misi (tandha kuning) ing desa karajane.
+430|Mungsuh nyebar ing: {0} ({1})
+432|Saiki kabeh gratis supaya kowe bisa nyoba bangsa, gegaman lan waja. Mung ana ing mode offline; ing online iki dadi curang, mula dipateni.
+433|Ganti bangsa (gratis)
+434|Gegaman
+435|Waja
+436|Jubah
+437|Jupuk
+438|{0} mlebu tas.
+439|Saiki kowe {0}. Evolusi bangsa diwiwiti saka nol.
+440|Grup
+441|Pasar
+442|Kowe ora ana ing grup.
+443|pimpinan
+444|Usir
+445|Metu saka grup
+446|Undang pemain
+447|Grup 1 nganti 8. Kanca ora nyerang siji lan sijine ing PvP. Mlebu dungeon bareng supaya nuduhake instance sing padha.
+448|Jeneng pemain (online)
+449|Kirim undangan
+450|{0} ngundang kowe menyang grup
+451|Tampa
+452|Tolak
+453|Rampasan: dibagi
+454|Rampasan: rebutan
+455|PvP ing dungeon: urip
+456|PvP ing dungeon: mati
+457|Rampung.
+458|Pemain iki wis ana ing grup.
+460|Mung pimpinan sing bisa.
+461|Grup wis duwe 8 pemain.
+462|Ora ana undangan sing ngenteni.
+463|Kowe ora bisa ngundang awakmu dhewe.
+464|Pemain ora ketemu (kudu online).
+465|Kowe ngalahake {0} lan entuk {1} emas.
+466|{0} ngalahake kowe. Kowe duwe pangayoman {1} menit (nyerang wong mbatalake).
+467|Ndaftar regane 2% saka rega ing emas (paling sithik 1), sanajan ora payu. Barang ditahan nganti payu utawa dibatalake. Barang sing kaiket karo akun ora bisa didol.
+468|Didol
+469|Anyarke
+470|Saiki ora ana sing didol.
+471|Adol
+472|Ora ana barang sing bisa didol ing tas.
+473|Jumlah
+474|Rega
+475|Daftar
+476|Tuku
+477|Batal
+478|Wis didaftar. Ragad sing dibayar: {0} emas.
+479|Payu: {0} kanthi {1} emas.
+480|Kowe nampa {0} emas saka dodolan nalika kowe ora ana.
+482|Barang ora ketemu.
+483|Barang kaiket karo akun: ora bisa didol.
+484|Rega ora sah.
+485|Jumlah ora sah.
+486|Emas ora cukup kanggo ragad daftar.
+487|Watesan 20 daftaran.
+488|Daftaran iki wis ora ana.
+489|Kowe ora bisa tuku daftaranmu dhewe.
+490|Emas ora cukup.
+491|Tas kebak.
+492|Daftaran iki dudu duwekmu.
+493|Acara: Orc Raksasa ana ing Sawah Valtena!
+494|Acara: Orc Raksasa metu ing Sawah Valtena!
+495|Orc Raksasa dadi nesu ({0}/2)!
+496|Orc Raksasa ambruk! Kabeh sing nggawe karusakan nampa ganjaran.
+497|Orc Raksasa
+499|Awak: lanang (ganti)
+500|Awak: wadon (ganti)
+501|Undhuh paraga kanggo dolanan offline
+502|Paraga wis diundhuh. "Dolanan offline" bakal katon ing layar mlebu; nalika bali online, kemajuan dikirim lan dipriksa.
+503|Browser iki ora ngidini nyimpen paraga.
+504|Busak simpenan piranti iki lan wiwiti maneh
+505|Simpenan piranti iki dimuat: nerusake saka papan sing ditinggal.
+506|Mode offline: kemajuan tetep ing piranti iki nganti sinkronisasi online.
+507|Kemajuan offline wis disinkronake: +{0} XP, +{1} emas, {2} jinis barang.
+508|Sapérangan kemajuan offline ngluwihi wates aman lan ora ditambahake: {0} XP, {1} emas, {2} jinis barang.
+510|Sinkronisasi ditolak: data offline ora cocog karo server.
+511|Kemajuan offline iki wis disinkronake.
+512|Sinkronisasi ditolak: wektu ora sah.
+513|Sinkronisasi ditolak: simpenan offline rusak.
+514|Server ora nampa sinkronisasi offline.
+515|Gawe
+516|Guild
+517|Rangking
+518|Panel
+519|Resep: nganggo bahan lan emas kanggo gawe gegaman, waja, jamu lan bahan. Ora tau gagal.
+520|Emas
+522|Wis digawe! Mlebu tas.
+523|Resep ora dikenal.
+524|Level ora cukup kanggo resep iki.
+526|Bahan kurang.
+528|Prestasi
+529|Mungsuh {0} · Boss {1} · PvP {2} · barang digawe {3}
+530|Mburu pisanan
+531|Pamburu (500 mungsuh)
+532|Pembasmi boss (10)
+533|Duelis (10 menang PvP)
+534|Pengrajin (10 barang)
+535|Tangi (evolusi 5)
+536|Super-evolusi (evolusi 10)
+537|Sugih (100.000 emas)
+538|Veteran (level 50)
+539|Agung (G): {0} — {1}
+540|Super Evolusi (H): {0}
+541|kabuka
+542|kabuka ing evolusi {0}
+543|Isih ngisi: {0}d
+544|Agung bangsamu kabuka ing evolusi bangsa 5.
+545|Super Evolusi kabuka ing evolusi bangsa 10.
+546|Isih dikunci dening evolusi bangsa.
+547|Kowe ambruk.
+548|Wis aktif.
+549|Super Evolusi rampung.
+550|Tekad Kukuh
+551|Udan Lintang
+552|Lindhu Perang
+553|Edan Galak
+554|Rembulan Abang
+555|Ambegan Naga
+556|Paukuman Swarga
+557|Geni Neraka
+558|Manungsa Super Evolusi! +70% ing kabeh suwene 30 d.
+559|Wujud Astral! Suwene 30 d.
+560|Nesune Leluhur! Suwene 30 d.
+561|Kewan Wiwitan! Suwene 30 d.
+562|Gustine Wengi! Suwene 30 d.
+563|Malaekat Agung! Suwene 30 d.
+564|Dhemit Agung! Suwene 30 d.
+565|Naga Tangi! Mabur suwene 30 d.
+566|Gawe guild
+567|Guild duwe jeneng, simbol, warna lambang lan nganti 30 anggota. Ora nguwasani wilayah.
+568|Jeneng (3 nganti 20 aksara)
+569|Simbol
+570|Warna lambang
+571|Metu saka guild
+572|Undangan saka guild {0}
+574|Tameng
+576|Rembulan
+577|Srengenge
+579|Makutha
+580|Geni
+582|Jeneng ora sah (3 nganti 20 aksara, angka, spasi utawa _).
+583|Jeneng guild iki wis ana.
+584|Kowe wis ana ing guild.
+585|Kowe ora ana ing guild.
+587|Guild kebak (30).
+588|Ora ana undangan sing ngenteni.
+590|Level
+591|PvP
+592|Boss
+593|Kasugihan
+595|Durung ana sapa-sapa.
+596|Ora duwe idin.
+597|Pemain
+598|Jeneng pemain
+599|Barang (id)
+601|Wenehi barang
+602|Wenehi emas
+603|Menyang
+605|Blokir (2 klik)
+606|Buka blokir
+607|Jagad lan acara
+608|Pesen kanggo kabeh
+609|Kirim woro-woro
+610|Baline Orc Raksasa (menit)
+611|Simpen bali
+612|Wiwiti acara saiki
+613|Kabeh mlaku lan dipriksa ing server lan dicathet ing dados/admin.log.
+614|Kowe metu saka dungeon.
+615|Boss kalah! Bali ing {0} menit (banjur kabeh bali menyang wiwitan).
+616|Grup: {0} ing instance · {1} {2}
+617|· PvP grup urip
+618|Nyedhaki lawang mlebu (utawa bunderan metu) maneh.
+619|Temokake dungeon iki sadurunge mlebu.
+620|Kowe wis ana ing dungeon.
+621|Akeh dungeon sing kabuka saiki. Coba mengko.
+622|Instance grupmu kebak (8 pemain).
+623|Jupuk misi saka NPC desa karajane.
+624|Rampungna utawa tinggal misi saiki dhisik.
+625|Misi ora dikenal.
+626|Gaya
+627|Guru Kaito · Gaya tarung
+628|Guru Aerin · Gaya tarung
+629|Gaya wiwitan (saben paraga wis ngerti).
+630|Mung nganggo barang {0} (rampasan boss langka, 2%).
+631|Guru {0} · level {1} · {2} emas.
+632|Lagi dienggo
+633|Wis disinau
+634|Karusakan saben pukulan ×{0} · pukulan/d ×{1} · jangkauan {2} m · stamina {3} · mana {4}
+635|({0} mana, ngenteni {1}d)
+637|Sinau ({0} emas)
+638|Yen nganggo gegaman, pukulan lan agung (T) asale saka gegaman. Copot gegaman kanggo tarung nganggo {0}.
+639|Tanpa gegaman: kowe tarung nganggo {0}.
+640|Agung gegaman/gaya (T): {0} — {1}
+641|Kanggo sinau, omong karo guru gaya ing desa (Valtena utawa Lunaris).
+642|Kowe wis sinau {0}!
+643|Saiki kowe tarung nganggo {0}.
+644|Gaya ora dikenal.
+645|Kowe wis ngerti gaya iki.
+646|Level ora cukup kanggo {0}.
+647|Emas ora cukup kanggo sinau {0}.
+648|{0} mung bisa disinau nganggo gulungan.
+649|Sinau {0} sadurunge nganggo.
+650|Omong karo guru karajan gaya iki ing njero desa.
+651|Gulungan dienggo: kowe sinau gaya anyar! Ganti ing tab Gaya.
+652|Agung gegaman/gaya kabuka ing evolusi bangsa 5.
+653|Mung naga sing bisa mabur, lan mung yen Super Evolusi aktif (H).
+654|Kowe mabur! Nganggo stamina. Y kanggo mudhun.
+655|Kowe wis mudhun.
+656|Ing awang-awang, pukulan cedhak ora tekan lemah: gunakake agung utawa panah/sihir.
+657|Stamina ora cukup.
+658|Pratinjau web kanggo ndeleng lan nyoba. Game sing sejati yaiku proyek Unity.
+664|Agung
+665|Wujud
+666|Gegaman
+667|Mabur
+670|Obrolan
+671|Metu
+672|Mode offline · bali online
+673|Pesen (Enter ngirim, Esc batal)
+674|Pesen obrolan
+677|Jeneng panganggo
+678|Sandhi
+679|Dolanan offline (paraga sing diundhuh)
+680|Mlebu maneh
+681|Basa
+682|Ngemot data game…
+683|Mbangun karajan…
+684|Milih bangsamu…
+685|Pratinjau ora bisa dibukak: {0}
+687|Terjemahan mesin, isih dipriksa. Teks asline basa Portugis.
+371|Grafis: Endhek
+372|Grafis: Sedheng
+373|Grafis: Dhuwur

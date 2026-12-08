@@ -1,0 +1,644 @@
+0|Human
+1|Human pipo wey get mixed blood plus small sign of old-old creature. Dem balance for everything and fit use any weapon and style.
+2|Elf
+3|Human mix with forest spirit. Dem quick well-well and dey follow magic, dem sabi bow and spell pass.
+4|Orc
+5|Human mix with mountain orc. Strong body and raw power for heavy weapon.
+6|Beastman
+7|Human mix with wild animal. Sharp sense, speed and blow wey no dey stop.
+8|Vampire
+9|Human mix with night creature. Quick and correct blow, dark magic for blood.
+10|Angel
+11|Human mix with heaven creature. Speed, light and plenty mana.
+12|Demon
+13|Human mix with demon. Heavy attack wey dey scatter and body wey hard to fall.
+14|Dragon
+15|Human mix with dragon. Hard scale, plenty life and old power.
+16|Normal
+17|Rare
+18|Epic
+19|Legendary
+21|No too common
+25|Mythic
+26|Power
+27|Body damage
+28|Life force
+29|Max life
+30|Strong body
+31|Defence and damage cut
+32|Quickness
+33|Speed and stamina to dodge
+34|Sense
+35|Magic power
+36|Spirit
+37|Mana and magic resistance
+38|Correct aim
+39|Aim for far attack
+40|Life
+41|Attack
+42|Defence
+44|Mana
+45|Stamina
+46|Speed
+47|Far aim
+48|Sword
+49|Big sword
+50|Katana
+51|Axe
+52|Hammer
+53|Dagger
+54|Bow
+55|Staff
+56|Grimoire
+57|Scythe
+58|Weapon
+59|Armour
+60|Cloak
+61|Potion
+62|Race essence
+63|Material
+66|Resistance
+67|Iron sword
+68|Iron big sword
+69|Iron katana
+70|Iron axe
+71|Iron hammer
+72|Iron dagger
+73|Hunting bow
+74|Oak staff
+75|Apprentice grimoire
+76|Steel sword
+77|Moon katana
+78|Rune staff
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Leather armour
+84|Chain armour
+85|Knight armour
+86|Traveller cloak
+87|Wizard cloak
+88|Mystic cloak
+89|Iron stone
+90|Animal skin
+91|Magic crystal
+92|Small power potion
+93|Medium power potion
+94|Big power potion
+95|Very big power potion
+96|Small speed potion
+97|Medium speed potion
+98|Big speed potion
+99|Very big speed potion
+100|Small resistance potion
+101|Medium resistance potion
+102|Big resistance potion
+103|Very big resistance potion
+104|Human essence
+105|Elf essence
+106|Orc essence
+107|Beast essence
+108|Vampire essence
+109|Angel essence
+110|Demon essence
+111|Dragon essence
+112|E tie to account
+113|E dey use {0} mana for every attack
+114|E dey use {0} stamina for every attack
+115|Reach {0} m
+116|Race bonus: +{0} for weapon attribute
+117|{0} +{1} for {2} min
+118|E dey grow {0} race
+119|Max upgrade (+10)
+120|Next +{0}: {1} gold and {2} {3} (you get {4})
+121|Sell to NPC: {0} gold
+122|Bandit
+123|Bandits
+124|Raider
+125|Raiders
+126|Area boy
+127|Area boys
+128|Stone guard
+129|Raiders for road
+130|Raiders dey attack travellers. Pursue dem comot for road.
+131|Area boys for quarry
+132|Wolf gang for farm
+133|Wolves dey attack cattle for Valtena Farm.
+134|Ambush for farm
+135|Bandits hide for farm. Find all of dem and beat dem.
+136|Web for bush
+137|Giant spiders don take over Ash Bush. Clear the road.
+138|Shadow for inside tree
+139|Ghosts dey waka for Ash Bush day and night.
+140|Bones for quarry
+141|Skeletons don comot from the old quarry tunnel.
+142|Thorn for border
+143|Thorn animals don block road go Lunaris.
+144|Evening shadows
+145|Shadows from deep dey waka for elf border.
+146|Guards wey don spoil
+147|Old elf guards don lose their head for Lunaris forest.
+148|Ghouls for forest
+149|Ghouls don spread for the roots of Lunaris Forest.
+150|Area boys don take over the old quarry. Beat dem make the miners fit go back work.
+151|Solo mission wey you fit do again and again. Collect am from mission NPC for village; enemies go show scatter-scatter for the area wey dem talk, and yellow dot mark dem.
+152|{0}/{1}
+153|Beat {0} {1}  ·  {2} at once  ·  level {3}
+154|Reward: {0} gold and {1} XP
+155|You don do am {0} times
+156|Accept
+157|Leave am
+158|{0} ({1})  ·  level {2}  ·  evolution {3}
+159|Gold {0}  ·  Ruby {1}
+160|{0} free attribute point (C key)
+161|{0} +{1}%  ·  {2}s
+162|Mission: {0} ({1}/{2})
+163|[VEX]
+164|WASD waka · R run · mouse look · click attack · Space dodge · Shift block (for start na parry) · F talk · Tab menu · I bag · C character · V evolution · J mission · M map
+165|YOU DON FALL
+166|Attack
+167|Dodge
+168|Block
+169|Run
+170|Menu
+171|Mana no reach
+172|Error
+173|Parry!
+174|You don fall... you dey stand up again
+175|Level {0}! {1} point to share (C)
+176|Mission don finish: {0} (+{1} gold, +{2} XP)
+177|+{1} {0}
+178|Bag don full: some items don loss
+179|{0} don lose! You get the box
+180|{0} don vex!
+181|Touch again to confirm
+182|Level {0}
+183|Character
+184|Bag
+185|Evolution
+186|Mission
+187|Close
+189|You born as
+190|{0} race  ·  chance {1}
+191|Na luck dey pick race when you born, you no fit choose am by hand. The mixed look come from the skin wey you pick.
+192|Start
+193|Level {0}/{1}
+194|XP {0}/{1}
+195|XP don reach max (level 500)
+196|Race evolution {0}/{1}
+197|Free points: {0}
+198|Reset attributes ({0} ruby)
+199|Attributes don reset. Share the points again.
+200|No point wey you share
+201|Change race ({0} ruby, level {1}+)
+202|Change race go open for level {0}
+203|The luck still give you {0}. Race evolution still dey.
+204|New race: {0} ({1}). Race evolution go start again.
+205|Bag {0}/{1}
+206|Arrange
+207|Wey you wear
+208|Empty
+209|Pick item
+210|Use
+211|Wear
+212|Remove
+213|Upgrade
+214|Throw 1 away
+215|Throw all away
+216|Race evolution: {0}
+217|Stage {0} of {1}
+218|{0}: {1}  ·  next stage cost {2}
+219|{0}: {1}  ·  all stages don complete
+220|Evolve
+221|You don reach stage {0}!
+222|You don reach max evolution
+223|Essence no reach
+224|Passive power wey you get now
+225|For next stage
+226|Stage {0}: e go open the race supreme power ({1}).
+227|Stage {0}: e go open Super Evolution ({1}).
+228|Done
+229|E never finish
+230|E don upgrade!
+231|Gold no reach
+232|Material no reach
+233|Na only equipment dem dey upgrade
+234|Ruby no reach
+235|Bag don full
+236|You don remove am
+237|You don wear am
+238|Potion dey work
+239|Stronger potion dey work already
+240|You no fit use this item direct
+241|You don throw am
+242|Human Kingdom
+243|Elficardia
+244|Valtena Village
+245|Valtena Farm
+246|Ash Bush
+247|Old Quarry
+248|Hidden Cave
+249|Lunaris Border
+250|Lunaris Village
+251|Lunaris Forest
+252|Valtena Catacombs
+253|Abandoned Mine
+254|Ash Crypt
+255|Roots of Lunaris
+256|Veiled Shrine
+257|Silver Deep
+258|King of Bones
+259|Ghoul Overseer
+260|Crypt Ghost
+261|Thorn Keeper
+262|Veiled Guard
+263|Silver Shadow
+264|Rank E
+265|Rank D
+266|Rank C
+267|Rank B
+268|Wolf
+269|Wolves
+270|Forest spider
+271|Forest spiders
+272|Skeleton
+273|Skeletons
+274|Ghoul
+275|Ghouls
+276|Ghost
+277|Ghosts
+278|Thorn animal
+279|Thorn animals
+280|Elf guard
+281|Elf guards
+282|Shadow
+283|Shadows
+284|Demon don enter am
+285|Lunaris Oath
+286|Silver Veil
+287|Heart of Elficardia
+288|Dungeon don show: {0} ({1})
+289|Safe area: PvP off
+290|PvP on
+291|Level wey dem suggest {0}–{1}
+292|Secret area don show!
+293|Enter: {0} · {1} · enemy level {2}
+294|Comot from dungeon
+295|{0} ({1})
+296|Only you (offline). Online: enter with your group (reach {0} players).
+297|Area don clear! Next room don open.
+298|All area don clear! Boss room don open.
+299|Boss don come back: everybody go back to dungeon start.
+300|Boss go come back in {0}
+301|Area {0} of {1} · {2} enemies remain
+302|Boss Room
+303|+{0} ruby
+304|Map
+305|Map
+306|You dey here: {0}
+307|Dungeons wey you don find
+308|Nothing yet. Go near the stone doors.
+309|Orange: dungeon and rank. Red: boss for open world. Gold: mission area. White: you. Secret areas go only show after you find dem.
+310|Elficardia progress missions
+311|Anybody fit enter Elficardia from level 1. These missions need level; dem never write their story.
+312|You don reach level {0} · content for next update
+313|You need level {0}
+314|Change race for offline no count; change am online.
+315|Demon Style Scroll
+316|Use am to learn Demon Style: heavy, slow blow wey dey do big damage.
+317|Angel Style Scroll
+318|Use am to learn Angel Style: quick combo, small damage for every blow.
+319|Boxing
+320|Short and quick punch. The first style for every fighter.
+321|Karate
+322|Clean and correct blow, small stronger pass boxing.
+323|Taekwondo
+324|Long kicks: e dey reach from far.
+325|Muay Thai
+326|Elbow and knee: stronger blow, more stamina for every blow.
+327|Kung Fu
+328|Very quick chain of light blow.
+329|Rune Fist
+330|Nexoria own elf art: every punch dey use small mana and leave rune.
+331|Demon Style
+332|Heavy and slow attack wey get big damage.
+333|Angel Style
+334|Quick combo, small damage for every blow and high speed.
+335|Jab Rain
+336|Rain of punch for front (short cone).
+337|Split Thunder
+338|Straight line blow wey dey stun for 1 s.
+339|Whirlwind Kick
+340|Spinning kick wey dey hit everybody around.
+341|Imperial Knee
+342|Very strong blow for front; e dey stun for 0.6 s.
+343|Hundred Claw Dance
+344|Spinning chain wey dey hit all around.
+345|Rune Seal
+346|Big rune circle: area damage and stun for 1.5 s.
+347|Fist of the Deep
+348|Demon blow wey get the highest damage for all the styles.
+349|Hundred Wings of Light
+350|Fan blast of light, short wait.
+351|Crescent Blow
+352|Wide fan blow for front.
+353|Disaster Edge
+354|Ground blow wey dey hit around and stun.
+355|Lightning Iaijutsu
+356|Line blow wey dey cut 7 m.
+357|Axe Whirlwind
+358|Spin with axe, hit everybody around.
+359|Earthquake Hammer
+360|Shake for big area wey dey stun for 1.2 s.
+361|Thousand Cuts
+362|Very quick cuts for front, short wait.
+363|Shadow Harvest
+364|Scythe spin wey shadow cover.
+365|Piercing Arrow
+366|Arrow wey dey pass through everybody for one line (22 m).
+367|Mystic Blast
+368|Magic blast 6 m for front (e dey use magic power).
+369|Forbidden Page
+370|Magic lightning for line wey dey stun (e dey use magic power).
+374|PC or emulator: WASD waka, hold R to run, click attack, Space dodge, Shift block, right button + drag to turn camera (or Q/E), F enter dungeon. Phone: joystick for left, drag for right to turn camera, Run button dey on and off running.
+376|Tests
+377|Aim: automatic (touch for manual)
+378|Aim: manual (touch for automatic)
+386|Orange: dungeon and rank. Red: boss for open world. Gold circle: mission area. White arrow: you. Secret areas go only show after you find dem.
+387|Shortcuts for test only. For the Unity project dem dey only for Editor and Development build.
+388|+1 level
+389|+10 levels
+390|Go level 50
+391|+25 essence of your race
+392|+100 ruby
+393|+5,000 gold and material
+394|Legendary weapon
+395|Heal
+396|Go Elficardia border
+397|WASD waka · R run · click attack · Space dodge · Shift block · G race supreme · T weapon/style supreme · H form · Y fly (dragon) · Q/E camera · F talk · Tab menu · I C V J M
+398|PvP off (group leader fit on am)
+399|Group PvP dey on for this dungeon
+400|E no dey attack demons
+401|E dey run from angels
+402|Login
+403|Create account
+404|Name: 3 to 16 letters, numbers or _. Password: 8 to 64 characters.
+405|E dey connect…
+406|E dey login with saved session…
+407|{0} near · {1} ms
+408|Your account don login for another device. Dem cut this one make nothing double.
+409|Connection to server don cut (code {0}).
+410|Server no dey show. E dey on and e dey the same network?
+411|Wrong name: use 3 to 16 letters, numbers or _.
+412|Password must be 8 to 64 characters.
+413|This name don already dey.
+414|Name or password no correct.
+415|Too many tries. Wait 5 minutes.
+416|Dem don block this account.
+417|Session don expire. Login with your password.
+418|Server too busy. Try again.
+419|Old version. Reload the page.
+420|Connection don close. Try again.
+421|Login to your account first.
+422|The save for this account get problem. Tell the admin.
+423|-{0} you block am
+424|Defence don break: no stamina to block
+425|Captain Mirela · Mission
+426|Guard Lis · Mission
+427|Test shop
+428|Talk to {0}
+429|To collect mission, talk to the mission NPC (yellow mark) for the village of im kingdom.
+430|Enemies scatter for: {0} ({1})
+432|Everything free for now make you fit try races, weapons and armour. E dey only for offline mode; for online e go be cheat, so e dey off.
+433|Change race (free)
+434|Weapons
+435|Armour
+436|Cloaks
+437|Collect
+438|{0} don enter bag.
+439|Now you be {0}. Race evolution don start from zero.
+440|Group
+441|Market
+442|You no dey any group.
+443|leader
+444|Pursue
+445|Leave group
+446|Invite player
+447|Groups of 1 to 8. Allies no dey attack each other for PvP. Enter dungeon together to share one instance.
+448|Player name (online)
+449|Send invite
+450|{0} don invite you join group
+451|Accept
+452|Refuse
+453|Loot: share
+454|Loot: compete
+455|PvP for dungeon: on
+456|PvP for dungeon: off
+457|E don do.
+458|This player don already dey group.
+460|Na only leader fit do am.
+461|Group don get 8 players.
+462|No invite wey dey wait.
+463|You no fit invite yourself.
+464|Player no dey (must be online).
+465|You beat {0} and you collect {1} gold.
+466|{0} beat you. You get {1} minutes protection (if you attack person, e go cancel).
+467|To list item na 2% of the price for gold (at least 1), even if e no sell. Dem go hold the item until e sell or you cancel. Items wey tie to account no fit sell.
+468|For sale
+469|Refresh
+470|Nothing for sale now.
+471|Sell
+472|No item wey you fit sell for bag.
+473|Quantity
+474|Price
+475|List am
+476|Buy
+477|Cancel
+478|E don list. Fee wey you pay: {0} gold.
+479|E don sell: {0} for {1} gold.
+480|You collect {0} gold from sales wey happen when you no dey.
+482|Item no dey.
+483|Item wey tie to account: you no fit sell am.
+484|Wrong price.
+485|Wrong quantity.
+486|Gold no reach for the listing fee.
+487|Maximum na 20 listings.
+488|This listing no dey again.
+489|You no fit buy your own listing.
+490|Gold no reach.
+491|Bag don full.
+492|This listing no be your own.
+493|Event: Giant Orc dey Valtena Farm!
+494|Event: Giant Orc don show for Valtena Farm!
+495|Giant Orc don vex ({0}/2)!
+496|Giant Orc don fall! Everybody wey give am damage don collect reward.
+497|Giant Orc
+499|Body: man (change)
+500|Body: woman (change)
+501|Download character to play offline
+502|Character don download. "Play offline" go show for login screen; when you come back online, dem go send and check the progress.
+503|This browser no gree save the character.
+504|Delete the save for this device and start again
+505|Save for this device don load: you dey continue from where you stop.
+506|Offline mode: progress go stay for this device until online sync.
+507|Offline progress don sync: +{0} XP, +{1} gold, {2} kind of items.
+508|Some offline progress pass the safe limit and dem no add am: {0} XP, {1} gold, {2} kind of items.
+510|Sync no work: offline data no match server.
+511|This offline progress don sync before.
+512|Sync no work: time no correct.
+513|Sync no work: offline save don spoil.
+514|Server no dey accept offline sync.
+515|Craft
+516|Guild
+517|Ranking
+518|Panel
+519|Recipes: use material and gold to make weapons, armour, potions and material. E no dey fail.
+520|Gold
+522|E don make! E don enter bag.
+523|Recipe wey nobody know.
+524|Your level no reach for this recipe.
+526|Material no reach.
+528|Achievements
+529|Enemies {0} · Boss {1} · PvP {2} · items wey you make {3}
+530|First hunt
+531|Hunter (500 enemies)
+532|Boss killer (10)
+533|Duel man (10 PvP wins)
+534|Craftsman (10 items)
+535|Awake (evolution 5)
+536|Super-evolved (evolution 10)
+537|Big man (100,000 gold)
+538|Veteran (level 50)
+539|Supreme (G): {0} — {1}
+540|Super Evolution (H): {0}
+541|e don open
+542|e go open for evolution {0}
+543|E still dey charge: {0}s
+544|Your race supreme go open for race evolution 5.
+545|Super Evolution go open for race evolution 10.
+546|E still lock because of race evolution.
+547|You don fall.
+548|E don already dey work.
+549|Super Evolution don finish.
+550|Strong Mind
+551|Star Rain
+552|War Earthquake
+553|Wild Madness
+554|Red Moon
+555|Dragon Breath
+556|Heaven Judgment
+557|Hell Fire
+558|Evolved Superhuman! +70% for everything for 30 s.
+559|Astral Form! For 30 s.
+560|Ancestor Vex! For 30 s.
+561|First Beast! For 30 s.
+562|Lord of the Night! For 30 s.
+563|Archangel! For 30 s.
+564|Great Demon! For 30 s.
+565|Dragon Don Wake! Fly for 30 s.
+566|Create guild
+567|Guilds get name, symbol, badge colour and reach 30 members. Dem no dey control land.
+568|Name (3 to 20 letters)
+569|Symbol
+570|Badge colour
+571|Leave guild
+572|Invite from guild {0}
+574|Shield
+576|Moon
+577|Sun
+579|Crown
+580|Flame
+582|Wrong name (3 to 20 letters, numbers, space or _).
+583|This guild name don already dey.
+584|You don already dey guild.
+585|You no dey any guild.
+587|Guild don full (30).
+588|No invite wey dey wait.
+590|Level
+591|PvP
+592|Bosses
+593|Money
+595|Nobody yet.
+596|You no get permission.
+597|Players
+598|Player name
+599|Item (id)
+601|Give item
+602|Give gold
+603|Go meet
+605|Block (2 clicks)
+606|Unblock
+607|World and events
+608|Message for everybody
+609|Send announcement
+610|Giant Orc return (minutes)
+611|Save return
+612|Start event now
+613|Everything dey run and check for server and dem dey write am for dados/admin.log.
+614|You don comot from dungeon.
+615|Boss don lose! E go come back in {0} min (then everybody go back to start).
+616|Group: {0} for instance · {1} {2}
+617|· group PvP dey on
+618|Go near the entrance more (or the exit circle).
+619|Find this dungeon before you enter.
+620|You don already dey dungeon.
+621|Plenty dungeons dey open now. Try small time later.
+622|Your group instance don full (8 players).
+623|Collect mission from the NPC for the village of im kingdom.
+624|Finish or leave the mission wey you dey do first.
+625|Mission wey nobody know.
+626|Styles
+627|Master Kaito · Fighting styles
+628|Master Aerin · Fighting styles
+629|First style (every character sabi am already).
+630|Only with item {0} (rare boss loot, 2%).
+631|Master of {0} · level {1} · {2} gold.
+632|E dey use
+633|You don learn am
+634|Damage for every blow ×{0} · blows/s ×{1} · reach {2} m · stamina {3} · mana {4}
+635|({0} mana, wait {1}s)
+637|Learn ({0} gold)
+638|When you wear weapon, the blow and supreme (T) na from weapon. Remove the weapon to fight with {0}.
+639|No weapon: you dey fight with {0}.
+640|Weapon/style supreme (T): {0} — {1}
+641|To learn, talk to the style master for village (Valtena or Lunaris).
+642|You don learn {0}!
+643|Now you dey fight with {0}.
+644|Style wey nobody know.
+645|You don already sabi this style.
+646|Your level no reach for {0}.
+647|Gold no reach to learn {0}.
+648|Na only scroll you fit use learn {0}.
+649|Learn {0} before you use am.
+650|Talk to the master of this style kingdom inside the village.
+651|Scroll don use: you don learn new style! Change am for Styles tab.
+652|Weapon/style supreme go open for race evolution 5.
+653|Na only dragon dey fly, and only when Super Evolution dey work (H).
+654|You dey fly! E dey use stamina. Y to land.
+655|You don land.
+656|For air, close blow no fit reach ground: use supreme or bow/magic.
+657|Stamina no reach.
+658|Web preview to see and test. The real game na the Unity project.
+664|Supreme
+665|Form
+666|Weapon
+667|Fly
+670|Chat
+671|Comot
+672|Offline mode · go back online
+673|Message (Enter send, Esc cancel)
+674|Chat message
+677|Username
+678|Password
+679|Play offline (character wey you download)
+680|Login again
+681|Language
+682|E dey load game data…
+683|E dey build the kingdoms…
+684|E dey pick your race…
+685|Preview no fit open: {0}
+687|Machine translation, dem still dey check am. The original text na Portuguese.
+371|Graphics: Low
+372|Graphics: Medium
+373|Graphics: High

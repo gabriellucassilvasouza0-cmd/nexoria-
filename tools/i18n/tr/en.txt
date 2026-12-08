@@ -1,0 +1,688 @@
+0|Human
+1|Mixed-blood humans with subtle traits of ancient creatures. Balanced in everything, they adapt to any weapon and style.
+2|Elf
+3|Hybrids of human and forest spirit. Fast and attuned to magic, they excel with bows and spells.
+4|Orc
+5|Hybrids of human and mountain orc. Tough bodies and raw strength for heavy weapons.
+6|Beastfolk
+7|Hybrids of human and wild beast. Sharp senses, speed and relentless strikes.
+8|Vampire
+9|Hybrids of human and creature of the night. Fast, precise strikes with dark magic in their blood.
+10|Angel
+11|Hybrids of human and celestial being. Speed, light and plenty of mana.
+12|Demon
+13|Hybrids of human and demon. Heavy, devastating attacks and a body that is hard to bring down.
+14|Dragon
+15|Hybrids of human and dragon. Hard scales, huge health and ancestral strength.
+16|Common
+17|Rare
+18|Epic
+19|Legendary
+20|Common
+21|Uncommon
+22|Rare
+23|Epic
+24|Legendary
+25|Mythic
+26|Strength
+27|Physical damage
+28|Vitality
+29|Max health
+30|Endurance
+31|Defense and damage mitigation
+32|Agility
+33|Speed and stamina for dodging
+34|Intelligence
+35|Magic power
+36|Spirit
+37|Mana and magic resistance
+38|Precision
+39|Accuracy of ranged attacks
+40|Health
+41|Attack
+42|Defense
+43|Magic power
+44|Mana
+45|Stamina
+46|Speed
+47|Ranged accuracy
+48|Sword
+49|Greatsword
+50|Katana
+51|Axe
+52|Hammer
+53|Dagger
+54|Bow
+55|Staff
+56|Grimoire
+57|Scythe
+58|Weapon
+59|Armor
+60|Cloak
+61|Potion
+62|Race gem
+63|Material
+64|Strength
+65|Speed
+66|Resistance
+67|Iron Sword
+68|Iron Greatsword
+69|Iron Katana
+70|Iron Axe
+71|Iron Hammer
+72|Iron Dagger
+73|Hunting Bow
+74|Oak Staff
+75|Apprentice's Grimoire
+76|Steel Sword
+77|Moon Katana
+78|Rune Staff
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Leather Armor
+84|Chainmail
+85|Knight Armor
+86|Traveler's Cloak
+87|Mage Cloak
+88|Mystic Cloak
+89|Iron Ore
+90|Beast Hide
+91|Magic Crystal
+92|Small Strength Potion
+93|Medium Strength Potion
+94|Large Strength Potion
+95|Extra-Large Strength Potion
+96|Small Speed Potion
+97|Medium Speed Potion
+98|Large Speed Potion
+99|Extra-Large Speed Potion
+100|Small Resistance Potion
+101|Medium Resistance Potion
+102|Large Resistance Potion
+103|Extra-Large Resistance Potion
+104|Human Gem
+105|Elven Gem
+106|Orc Gem
+107|Beast Gem
+108|Vampiric Gem
+109|Angelic Gem
+110|Demonic Gem
+111|Draconic Gem
+112|Account-bound
+113|Uses {0} mana per attack
+114|Uses {0} stamina per attack
+115|Range: {0} m
+116|Racial bonus: +{0} to weapon stats
+117|{0} +{1} for {2} min
+118|Evolves the {0} race
+119|Maximum upgrade (+10)
+120|Next +{0}: {1} gold and {2} {3} (you have {4})
+121|Sell to NPC: {0} gold
+122|Bandit
+123|Bandits
+124|Raider
+125|Raiders
+126|Brute
+127|Brutes
+128|Stone Guardian
+129|Raiders on the Road
+130|Raiders are attacking travelers. Drive them off the road.
+131|Quarry Brutes
+132|The Field Pack
+133|Wolves are attacking the herds of the Valtena Fields.
+134|Ambush in the Fields
+135|Bandits are hiding in the fields. Find and defeat them all.
+136|Webs in the Grove
+137|Giant spiders have taken over the Ashen Grove. Clear the trail.
+138|Shapes Among the Trees
+139|Wraiths roam the Ashen Grove by night and by day.
+140|Bones in the Quarry
+141|Skeletons have crawled out of the quarry's old tunnels.
+142|Thorns on the Border
+143|Thorn Beasts are blocking the way to Lunaris.
+144|Twilight Shadows
+145|Shadows from the abyss prowl the elven border.
+146|Corrupted Sentinels
+147|Ancient elven sentinels have lost their minds in the Lunaris forest.
+148|Forest Ghouls
+149|Ghouls have spread through the roots of the Lunaris forest.
+150|Brutes have taken the Old Quarry. Defeat them so the miners can get back to work.
+151|Solo, repeatable missions. Accept them from the village mission NPC; enemies appear spread across the indicated region, marked with a yellow dot.
+152|{0}/{1}
+153|Defeat {0} {1}  ·  {2} at a time  ·  level {3}
+154|Reward: {0} gold and {1} XP
+155|Completed {0}x
+156|Accept
+157|Abandon
+158|{0} ({1})  ·  Level {2}  ·  Evolution {3}
+159|Gold {0}  ·  Rubies {1}
+160|{0} free attribute points (C key)
+161|{0} +{1}%  ·  {2}s
+162|Mission: {0} ({1}/{2})
+163|[FURY]
+164|WASD move · R run · Mouse look · Click attack · Space dodge · Shift block (parry at the start) · F interact · Tab menu · I inventory · C character · V evolution · J missions · M map
+165|You fell
+166|ATTACK
+167|DODGE
+168|BLOCK
+169|RUN
+170|MENU
+171|Not enough mana
+172|Miss
+173|PARRY!
+174|You fell... respawning
+175|Level {0}! {1} points to spend (C)
+176|Mission complete: {0} (+{1} gold, +{2} XP)
+177|+{1} {0}
+178|Inventory full: some items were lost
+179|{0} defeated! Chest received
+180|{0} has entered FURY!
+181|Tap again to confirm
+182|Lv {0}
+183|Character
+184|Inventory
+185|Evolution
+186|Missions
+187|Close
+188|Gold {0}  ·  Rubies {1}
+189|You were born as
+190|{0} race  ·  {1} chance
+191|Your race is drawn at birth, with no manual choice. Your hybrid look comes from the skin you pick.
+192|Start
+193|Level {0}/{1}
+194|XP {0}/{1}
+195|XP maxed out (level 500)
+196|Racial evolution {0}/{1}
+197|Free points: {0}
+198|Reset attributes ({0} rubies)
+199|Attributes reset. Spend your points again.
+200|No points spent
+201|Change race ({0} rubies, level {1}+)
+202|Race change unlocks at level {0}
+203|The draw kept {0}. Your racial evolution was preserved.
+204|New race: {0} ({1}). Racial evolution starts over.
+205|Inventory {0}/{1}
+206|Sort
+207|Equipped
+208|empty
+209|Select an item
+210|Use
+211|Equip
+212|Unequip
+213|Upgrade
+214|Discard 1
+215|Discard all
+216|Racial evolution: {0}
+217|Stage {0} of {1}
+218|{0}: {1}  ·  the next stage costs {2}
+219|{0}: {1}  ·  all stages complete
+220|Evolve
+221|Stage {0} reached!
+222|Maximum evolution reached
+223|Not enough gems
+224|Current passives
+225|At the next stage
+226|Stage {0}: unlocks the race's supremes ({1}).
+227|Stage {0}: unlocks super evolution ({1}).
+228|done
+229|pending
+230|Upgraded!
+231|Not enough gold
+232|Not enough materials
+233|Only equipment can be upgraded
+234|Not enough rubies
+235|Inventory full
+236|Unequipped
+237|Equipped
+238|Potion active
+239|A stronger potion is already active
+240|This item isn't used directly
+241|Discarded
+242|Human Kingdom
+243|Elficardia
+244|Valtena Village
+245|Valtena Fields
+246|Ashen Grove
+247|Old Quarry
+248|Hidden Cave
+249|Lunaris Border
+250|Lunaris Village
+251|Lunaris Woods
+252|Valtena Catacombs
+253|Abandoned Mine
+254|Ashen Crypt
+255|Roots of Lunaris
+256|Veiled Sanctum
+257|Silver Abyss
+258|Bone King
+259|Ghoul Foreman
+260|Crypt Wraith
+261|Thorn Guardian
+262|Veiled Sentinel
+263|Silver Shadow
+264|Rank E
+265|Rank D
+266|Rank C
+267|Rank B
+268|Wolf
+269|Wolves
+270|Forest Spider
+271|Forest Spiders
+272|Skeleton
+273|Skeletons
+274|Ghoul
+275|Ghouls
+276|Wraith
+277|Wraiths
+278|Thorn Beast
+279|Thorn Beasts
+280|Elven Sentinel
+281|Elven Sentinels
+282|Shadow
+283|Shadows
+284|Demonic
+285|Oath of Lunaris
+286|The Silver Veil
+287|Heart of Elficardia
+288|Dungeon discovered: {0} ({1})
+289|Safe zone: PvP off
+290|PvP on
+291|Recommended level {0}–{1}
+292|Secret area discovered!
+293|Enter: {0} · {1} · enemies level {2}
+294|Leave the dungeon
+295|{0} ({1})
+296|Solo (offline). Online: enter with your party (up to {0} players).
+297|Area cleared! The next room is open.
+298|All areas cleared! The Boss room is open.
+299|The Boss is back: everyone returns to the start of the dungeon.
+300|Boss returns in {0}
+301|Area {0} of {1} · {2} enemies left
+302|Boss room
+303|+{0} ruby(ies)
+304|Map
+305|MAP
+306|You are in: {0}
+307|Discovered dungeons
+308|None yet. Get close to the stone entrances.
+309|Orange: dungeon and rank. Red: field Boss. Gold: mission area. White: you. Secret areas only appear once discovered.
+310|Elficardia progression quests
+311|Entering Elficardia is free from level 1. These quests require a level; their story hasn't been written yet.
+312|Level {0} reached · content in the next update
+313|Requires level {0}
+314|A race change made offline doesn't count; change it online.
+315|Demonic Style Scroll
+316|Use it to learn the Demonic Style: heavy, slow, high-damage strikes.
+317|Angelic Style Scroll
+318|Use it to learn the Angelic Style: fast combos, less damage per hit.
+319|Boxing
+320|Short, fast punches. Every fighter's starting style.
+321|Karate
+322|Crisp, precise strikes, a little stronger than Boxing.
+323|Taekwondo
+324|Long-range kicks: hits from farther away.
+325|Muay Thai
+326|Elbows and knees: stronger hits, more stamina per hit.
+327|Kung Fu
+328|Very fast sequences of light strikes.
+329|Rune Fist
+330|An original elven art of Nexoria: each punch spends a little mana and marks runes.
+331|Demonic Style
+332|Heavy, slow attacks with high damage.
+333|Angelic Style
+334|Fast combos, less damage per hit and high speed.
+335|Jab Barrage
+336|A rain of punches ahead (short cone).
+337|Split Thunder
+338|A straight-line strike that stuns for 1 s.
+339|Cyclone Kick
+340|A spinning kick that hits everything around you.
+341|Imperial Knee
+342|A very strong strike ahead; stuns for 0.6 s.
+343|Dance of a Hundred Claws
+344|A spinning sequence that hits all around you.
+345|Rune Seal
+346|A large circle of runes: area damage and a 1.5 s stun.
+347|Fist of the Abyss
+348|A demonic impact with the highest damage of all styles.
+349|Hundred Wings of Light
+350|A fan-shaped burst of light with a short cooldown.
+351|Crescent Slash
+352|A wide fan-shaped slash ahead.
+353|Cataclysm Blade
+354|A ground strike that hits all around and stuns.
+355|Lightning Iaijutsu
+356|A line slash that cuts through 7 m.
+357|Axe Whirlwind
+358|A spin with the axe that hits everything around you.
+359|Seismic Hammer
+360|A large-area tremor that stuns for 1.2 s.
+361|Thousand Cuts
+362|Lightning-fast cuts ahead, short cooldown.
+363|Shadow Harvest
+364|A scythe spin wreathed in shadow.
+365|Piercing Arrow
+366|An arrow that pierces everyone in a line (22 m).
+367|Arcane Blast
+368|A magic explosion 6 m ahead (uses Magic Power).
+369|Forbidden Page
+370|A line of magic lightning that stuns (uses Magic Power).
+374|PC or emulator: WASD walks, hold R to run, click attacks, Space dodges, Shift blocks, right button + drag turns the camera (or Q/E), F enters dungeons. Phone: joystick on the left, drag on the right to turn the camera, RUN toggles running.
+375|Map
+376|Test
+377|Aim: automatic (tap for manual)
+378|Aim: manual (tap for automatic)
+379|Level {0} reached · content in the next update
+380|Requires level {0}
+381|Elficardia progression quests
+382|Entering Elficardia is free from level 1. These quests require a level; their story hasn't been written yet.
+383|You are in: {0}
+384|Discovered dungeons
+385|None yet. Get close to the stone entrances.
+386|Orange: dungeon and rank. Red: field Boss. Gold circle: mission area. White arrow: you. Secret areas only appear once discovered.
+387|Shortcuts for testing only. In the Unity project they exist only in the Editor and in Development Builds.
+388|+1 level
+389|+10 levels
+390|Go to level 50
+391|+25 gems of your race
+392|+100 rubies
+393|+5,000 gold and materials
+394|Legendary weapon
+395|Heal
+396|Go to the Elficardia border
+397|WASD walk · R run · click attack · Space dodge · Shift block · G race supreme · T weapon/style supreme · H form · Y fly (Dragon) · Q/E camera · F interact · Tab menu · I C V J M
+398|PvP off (the party leader can turn it on)
+399|Party PvP on in this dungeon
+400|doesn't attack Demons
+401|flees from Angels
+402|Log in
+403|Create account
+404|Name: 3 to 16 letters, numbers or _. Password: 8 to 64 characters.
+405|Connecting…
+406|Logging in with the saved session…
+407|{0} nearby · {1} ms
+408|Your account logged in on another device. This one was disconnected so nothing gets duplicated.
+409|The connection to the server dropped (code {0}).
+410|Couldn't find the server. Is it on and on the same network?
+411|Invalid name: use 3 to 16 letters, numbers or _.
+412|The password must be 8 to 64 characters long.
+413|That name is already taken.
+414|Wrong name or password.
+415|Too many attempts. Wait 5 minutes.
+416|This account is blocked.
+417|Session expired. Log in with your password.
+418|Server busy. Try again.
+419|Outdated version. Reload the page.
+420|The connection closed. Try again.
+421|Log in to your account first.
+422|This account's save has a problem. Tell the administrator.
+423|-{0} blocked
+424|Guard broken: no stamina to block
+425|Captain Mirela · Missions
+426|Warden Lys · Missions
+427|Test shop
+428|Talk to {0}
+429|To accept a mission, talk to the mission NPC (yellow marker) in the village of its kingdom.
+430|Enemies spread across: {0} ({1})
+431|Test shop
+432|Everything is free for now, so you can test races, weapons and armor. It only exists in offline mode; online it would be cheating, so it's off.
+433|Change race (free)
+434|Weapons
+435|Armor
+436|Cloaks
+437|Take
+438|{0} went to your inventory.
+439|You are now {0}. Racial evolution started over from zero.
+440|Party
+441|Market
+442|You're not in a party.
+443|leader
+444|Kick
+445|Leave party
+446|Invite player
+447|Parties of 1 to 8. Allies can't attack each other in PvP. Enter the dungeon together to share the same instance.
+448|Player name (online)
+449|Send invite
+450|{0} invited you to a party
+451|Accept
+452|Decline
+453|Loot: share
+454|Loot: compete
+455|Dungeon PvP: on
+456|Dungeon PvP: off
+457|Done.
+458|That player is already in a party.
+459|You're not in a party.
+460|Only the leader can do that.
+461|The party already has 8 players.
+462|No pending invite.
+463|You can't invite yourself.
+464|Player not found (must be online).
+465|You defeated {0} and earned {1} gold.
+466|{0} defeated you. You have {1} min of protection (attacking someone cancels it).
+467|Listing costs 2% of the price in gold (minimum 1), even if it doesn't sell. The item is held until it sells or you cancel. Account-bound items can't be sold.
+468|For sale
+469|Refresh
+470|Nothing for sale right now.
+471|Sell
+472|No tradable items in your inventory.
+473|Quantity
+474|Price
+475|List
+476|Buy
+477|Cancel
+478|Listed. Fee paid: {0} gold.
+479|Sold: {0} for {1} gold.
+480|You received {0} gold from sales made while you were away.
+481|Done.
+482|Item not found.
+483|Account-bound item: it can't be sold.
+484|Invalid price.
+485|Invalid quantity.
+486|Not enough gold for the listing fee.
+487|Limit of 20 listings.
+488|That listing no longer exists.
+489|You can't buy your own listing.
+490|Not enough gold.
+491|Inventory full.
+492|That listing isn't yours.
+493|Event: the Giant Orc is in the Valtena Fields!
+494|Event: the Giant Orc has appeared in the Valtena Fields!
+495|The Giant Orc has entered Fury ({0}/2)!
+496|The Giant Orc has fallen! Everyone who dealt damage got the reward.
+497|Giant Orc
+498|Giant Orc
+499|Body: male (change)
+500|Body: female (change)
+501|Download character to play offline
+502|Character downloaded. "Play offline" now appears on the login screen; when you go online again, your progress is sent and validated.
+503|This browser didn't allow saving the character.
+504|Delete this device's save and start over
+505|This device's save loaded: picking up where you left off.
+506|Offline mode: progress is saved on this device until you sync online.
+507|Offline progress synced: +{0} XP, +{1} gold, {2} item types.
+508|Part of the offline progress went over the safe limit and was not added: {0} XP, {1} gold, {2} item types.
+509|A race change made offline doesn't count; change it online.
+510|Sync refused: the offline data doesn't match the server's.
+511|This offline progress was already synced before.
+512|Sync refused: invalid time.
+513|Sync refused: offline save is corrupted.
+514|The server doesn't accept offline sync.
+515|Craft
+516|Guild
+517|Rankings
+518|Panel
+519|Recipes: spend materials and gold to craft weapons, armor, potions and materials. It never fails.
+520|gold
+521|Craft
+522|Crafted! It went to your inventory.
+523|Unknown recipe.
+524|Your level is too low for this recipe.
+525|Not enough gold.
+526|Missing materials.
+527|Inventory full.
+528|Achievements
+529|enemies {0} · Bosses {1} · PvP {2} · items crafted {3}
+530|First hunt
+531|Hunter (500 enemies)
+532|Boss Slayer (10)
+533|Duelist (10 PvP wins)
+534|Artisan (10 items)
+535|Awakened (evolution 5)
+536|Super evolved (evolution 10)
+537|Rich (100,000 gold)
+538|Veteran (level 50)
+539|Supreme (G): {0} — {1}
+540|Super evolution (H): {0}
+541|unlocked
+542|unlocks at evolution {0}
+543|Still charging: {0} s
+544|Your race's Supreme unlocks at racial evolution 5.
+545|Super evolution unlocks at racial evolution 10.
+546|Still locked by racial evolution.
+547|You fell.
+548|It's already active.
+549|Super evolution ended.
+550|Unshakable Will
+551|Starfall
+552|War Quake
+553|Savage Frenzy
+554|Crimson Moon
+555|Dragon's Breath
+556|Heavenly Judgment
+557|Hellfire
+558|Evolved Super Human! +70% to everything for 30 s.
+559|Astral Form! For 30 s.
+560|Ancestral Fury! For 30 s.
+561|Primal Beast! For 30 s.
+562|Lord of the Night! For 30 s.
+563|Archangel! For 30 s.
+564|Archdemon! For 30 s.
+565|Awakened Dragon! Flight for 30 s.
+566|Create guild
+567|Guilds have a name, symbol, crest color and up to 30 members. They don't control territory.
+568|Name (3 to 20 letters)
+569|Symbol
+570|Crest color
+571|Leave guild
+572|Invite from guild {0}
+573|Sword
+574|Shield
+575|Dragon
+576|Moon
+577|Sun
+578|Wolf
+579|Crown
+580|Flame
+581|Done.
+582|Invalid name (3 to 20 letters, numbers, spaces or _).
+583|That guild name already exists.
+584|Already in a guild.
+585|You're not in a guild.
+586|Only the leader can do that.
+587|The guild is full (30).
+588|No pending invite.
+589|Player not found (must be online).
+590|Level
+591|PvP
+592|Bosses
+593|Wealth
+594|Evolution
+595|No one yet.
+596|No permission.
+597|Players
+598|Player name
+599|Item (id)
+600|Quantity
+601|Give item
+602|Give gold
+603|Go to
+604|Kick
+605|Ban (2 clicks)
+606|Unban
+607|World and events
+608|Message to everyone
+609|Send notice
+610|Giant Orc respawn (min)
+611|Save respawn
+612|Start event now
+613|Everything is executed and checked on the server and logged in dados/admin.log.
+614|You left the dungeon.
+615|Boss defeated! It returns in {0} min (then everyone goes back to the start).
+616|Party: {0} in the instance · {1} {2}
+617|· party PvP on
+618|Get closer to the entrance (or to the exit circle).
+619|Discover this dungeon before entering.
+620|You're already in a dungeon.
+621|Too many dungeons open right now. Try again in a moment.
+622|Your party's instance is full (8 players).
+623|Accept the mission from the NPC in the village of its kingdom.
+624|Finish or abandon your current mission first.
+625|Unknown mission.
+626|Styles
+627|Master Kaito · Fighting styles
+628|Master Aerin · Fighting styles
+629|Starting style (every character already knows it).
+630|Only with the item {0} (rare Boss drop, 2%).
+631|Master of {0} · level {1} · {2} gold.
+632|in use
+633|learned
+634|Damage per hit ×{0} · hits/s ×{1} · range {2} m · stamina {3} · mana {4}
+635|({0} mana, {1} s cooldown)
+636|Use
+637|Learn ({0} gold)
+638|With a weapon equipped, the strike and the supreme (T) come from the weapon. Unequip it to fight with {0}.
+639|Unarmed: you fight with {0}.
+640|Weapon/style supreme (T): {0} — {1}
+641|To learn, talk to the fighting-style master in the village (Valtena or Lunaris).
+642|You learned {0}!
+643|You now fight with {0}.
+644|Unknown style.
+645|You already know that style.
+646|Your level is too low for {0}.
+647|Not enough gold to learn {0}.
+648|{0} can only be learned from the scroll.
+649|Learn {0} before using it.
+650|Talk to the master of that style's kingdom, inside the village.
+651|Scroll used: new style learned! Switch to it in the Styles tab.
+652|The weapon/style supreme unlocks at racial evolution 5.
+653|Only the Dragon flies, and only with Super evolution active (H).
+654|Flying! It uses stamina. Y to land.
+655|You landed.
+656|In the air, melee strikes can't reach the ground: use supremes or a bow/magic.
+657|Not enough stamina.
+658|Web preview to see and test. The real game is the Unity project.
+659|You fell
+660|ATTACK
+661|DODGE
+662|BLOCK
+663|RUN
+664|SUPREME
+665|FORM
+666|WEAPON
+667|FLY
+668|MAP
+669|MENU
+670|Chat
+671|Log out
+672|Offline mode · back to online
+673|Message (Enter sends, Esc cancels)
+674|Chat message
+675|Log in
+676|Create account
+677|Username
+678|Password
+679|Play offline (downloaded character)
+680|Log in again
+681|Language
+682|Loading game data…
+683|Building the kingdoms…
+684|Choosing your race…
+685|Couldn't open the preview: {0}
+686|Language
+687|Machine translations, still under review. The original text is Portuguese.
+371|Graphics: Low
+372|Graphics: Medium
+373|Graphics: High

@@ -1,0 +1,644 @@
+0|Binadamu
+1|Binadamu wenye damu mchanganyiko na dalili hafifu za viumbe wa kale. Wana uwiano katika kila kitu na hujizoesha kwa silaha na mtindo wowote.
+2|Elfu
+3|Chotara wa binadamu na roho ya msitu. Wepesi na wanaopatana na uchawi, mahiri kwa upinde na tahajia.
+4|Orki
+5|Chotara wa binadamu na orki wa milimani. Mwili mgumu na nguvu ghafi kwa silaha nzito.
+6|Mnyama-mtu
+7|Chotara wa binadamu na mnyama wa porini. Hisia kali, kasi na mapigo yasiyokoma.
+8|Vampaya
+9|Chotara wa binadamu na kiumbe wa usiku. Mapigo ya haraka na sahihi, uchawi wa giza damuni.
+10|Malaika
+11|Chotara wa binadamu na kiumbe wa mbinguni. Kasi, nuru na mana tele.
+12|Pepo
+13|Chotara wa binadamu na pepo. Mashambulizi mazito ya kuangamiza na mwili usioanguka kwa urahisi.
+14|Joka
+15|Chotara wa binadamu na joka. Magamba magumu, uhai mwingi na nguvu ya kale.
+16|Kawaida
+17|Adimu
+18|Kishujaa
+19|Kihadithi
+21|Si kawaida
+25|Kingano
+26|Nguvu
+27|Madhara ya kimwili
+28|Uhai
+29|Uhai wa juu kabisa
+30|Ustahimilivu
+31|Ulinzi na kupunguza madhara
+32|Wepesi
+33|Kasi na stamina ya kukwepa
+34|Akili
+35|Nguvu za kichawi
+36|Roho
+37|Mana na ukinzani wa kichawi
+38|Usahihi
+39|Usahihi wa mashambulizi ya mbali
+40|Uhai
+41|Shambulizi
+42|Ulinzi
+44|Mana
+45|Stamina
+46|Kasi
+47|Usahihi wa mbali
+48|Upanga
+49|Upanga mkubwa
+50|Katana
+51|Shoka
+52|Nyundo
+53|Jambia
+54|Upinde
+55|Fimbo
+56|Kitabu cha uchawi
+57|Mundu
+58|Silaha
+59|Deraya
+60|Joho
+61|Dawa
+62|Kiini cha jamii
+63|Malighafi
+66|Ukinzani
+67|Upanga wa chuma
+68|Upanga mkubwa wa chuma
+69|Katana ya chuma
+70|Shoka la chuma
+71|Nyundo ya chuma
+72|Jambia la chuma
+73|Upinde wa kuwinda
+74|Fimbo ya mwaloni
+75|Kitabu cha mwanafunzi
+76|Upanga wa chuma cha pua
+77|Katana ya mwezi
+78|Fimbo ya runi
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Deraya ya ngozi
+84|Deraya ya minyororo
+85|Deraya ya shujaa
+86|Joho la msafiri
+87|Joho la mchawi
+88|Joho la fumbo
+89|Madini ya chuma
+90|Ngozi ya mnyama
+91|Fuwele ya uchawi
+92|Dawa ndogo ya nguvu
+93|Dawa ya wastani ya nguvu
+94|Dawa kubwa ya nguvu
+95|Dawa kubwa sana ya nguvu
+96|Dawa ndogo ya kasi
+97|Dawa ya wastani ya kasi
+98|Dawa kubwa ya kasi
+99|Dawa kubwa sana ya kasi
+100|Dawa ndogo ya ukinzani
+101|Dawa ya wastani ya ukinzani
+102|Dawa kubwa ya ukinzani
+103|Dawa kubwa sana ya ukinzani
+104|Kiini cha binadamu
+105|Kiini cha elfu
+106|Kiini cha orki
+107|Kiini cha mnyama
+108|Kiini cha vampaya
+109|Kiini cha malaika
+110|Kiini cha pepo
+111|Kiini cha joka
+112|Imefungwa kwa akaunti
+113|Hutumia mana {0} kwa kila shambulizi
+114|Hutumia stamina {0} kwa kila shambulizi
+115|Umbali {0} m
+116|Bonasi ya jamii: +{0} kwa sifa za silaha
+117|{0} +{1} kwa dakika {2}
+118|Huendeleza jamii {0}
+119|Uboreshaji wa juu kabisa (+10)
+120|+{0} inayofuata: dhahabu {1} na {2} {3} (unazo {4})
+121|Uza kwa NPC: dhahabu {0}
+122|Jambazi
+123|Majambazi
+124|Mporaji
+125|Waporaji
+126|Mbabe
+127|Wababe
+128|Mlinzi wa mawe
+129|Waporaji barabarani
+130|Waporaji wanawashambulia wasafiri. Wafukuze barabarani.
+131|Wababe wa machimbo
+132|Kundi la mashambani
+133|Mbwa mwitu wanashambulia mifugo ya mashamba ya Valtena.
+134|Mtego mashambani
+135|Majambazi wamejificha mashambani. Watafute na uwashinde wote.
+136|Utando kichakani
+137|Buibui wakubwa wameteka Kichaka cha Majivu. Safisha njia.
+138|Vivuli kati ya miti
+139|Mizimu huzurura Kichaka cha Majivu mchana na usiku.
+140|Mifupa machimboni
+141|Mifupa imetoka kwenye mahandaki ya zamani ya machimbo.
+142|Miiba mpakani
+143|Wanyama wa miiba wanazuia njia ya Lunaris.
+144|Vivuli vya machweo
+145|Vivuli kutoka vilindini vinazurura mpaka wa elfu.
+146|Walinzi waliopotoka
+147|Walinzi wa kale wa elfu wamepoteza akili katika msitu wa Lunaris.
+148|Mazimwi ya msitu
+149|Mazimwi wameenea kwenye mizizi ya Msitu wa Lunaris.
+150|Wababe wameteka machimbo ya zamani. Washinde ili wachimbaji warudi kazini.
+151|Misheni za mtu mmoja zinazorudiwa. Zichukue kwa NPC wa misheni kijijini; maadui hutokea wakiwa wametawanyika katika eneo lililotajwa na huwekwa alama ya nukta ya njano.
+152|{0}/{1}
+153|Washinde {0} {1}  ·  {2} kwa wakati mmoja  ·  ngazi {3}
+154|Zawadi: dhahabu {0} na {1} XP
+155|Imekamilika mara {0}
+156|Kubali
+157|Acha
+158|{0} ({1})  ·  ngazi {2}  ·  maendeleo {3}
+159|Dhahabu {0}  ·  Rubi {1}
+160|Pointi {0} za sifa zisizotumika (kitufe C)
+161|{0} +{1}%  ·  {2}s
+162|Misheni: {0} ({1}/{2})
+163|[HASIRA]
+164|WASD tembea · R kimbia · kipanya tazama · bofya shambulia · Space kwepa · Shift zuia (mwanzoni hupangua) · F ongea · Tab menyu · I begi · C mhusika · V maendeleo · J misheni · M ramani
+165|UMEANGUKA
+166|Piga
+167|Kwepa
+168|Zuia
+169|Kimbia
+170|Menyu
+171|Mana haitoshi
+172|Hitilafu
+173|Umepangua!
+174|Umeanguka... unafufuka
+175|Ngazi {0}! Pointi {1} za kugawa (C)
+176|Misheni imekamilika: {0} (+{1} dhahabu, +{2} XP)
+177|+{1} {0}
+178|Begi limejaa: baadhi ya vitu vimepotea
+179|{0} ameshindwa! Kasha limepatikana
+180|{0} amepandwa na HASIRA!
+181|Gusa tena kuthibitisha
+182|Ngazi {0}
+183|Mhusika
+184|Begi
+185|Maendeleo
+186|Misheni
+187|Funga
+189|Umezaliwa kama
+190|Jamii {0}  ·  nafasi {1}
+191|Jamii huchaguliwa kwa bahati wakati wa kuzaliwa na haichaguliwi kwa mkono. Sura ya chotara hutoka kwenye ngozi uliyochagua.
+192|Anza
+193|Ngazi {0}/{1}
+194|XP {0}/{1}
+195|XP ya juu kabisa (ngazi 500)
+196|Maendeleo ya jamii {0}/{1}
+197|Pointi zisizotumika: {0}
+198|Weka upya sifa (rubi {0})
+199|Sifa zimewekwa upya. Gawa pointi tena.
+200|Hakuna pointi zilizogawiwa
+201|Badilisha jamii (rubi {0}, ngazi {1}+)
+202|Kubadilisha jamii hufunguka ngazi {0}
+203|Bahati imebaki {0}. Maendeleo ya jamii yamehifadhiwa.
+204|Jamii mpya: {0} ({1}). Maendeleo ya jamii yanaanza upya.
+205|Begi {0}/{1}
+206|Panga
+207|Vilivyovaliwa
+208|Tupu
+209|Chagua kitu
+210|Tumia
+211|Vaa
+212|Vua
+213|Boresha
+214|Tupa 1
+215|Tupa vyote
+216|Maendeleo ya jamii: {0}
+217|Hatua {0} kati ya {1}
+218|{0}: {1}  ·  hatua inayofuata inagharimu {2}
+219|{0}: {1}  ·  hatua zote zimekamilika
+220|Endeleza
+221|Umefikia hatua {0}!
+222|Maendeleo ya juu kabisa yamefikiwa
+223|Viini havitoshi
+224|Uwezo tulivu wa sasa
+225|Katika hatua inayofuata
+226|Hatua {0}: hufungua uwezo mkuu wa jamii ({1}).
+227|Hatua {0}: hufungua Maendeleo Makuu ({1}).
+228|Imekamilika
+229|Inasubiri
+230|Imeboreshwa!
+231|Dhahabu haitoshi
+232|Malighafi haitoshi
+233|Vifaa pekee ndivyo huboreshwa
+234|Rubi hazitoshi
+235|Begi limejaa
+236|Imevuliwa
+237|Imevaliwa
+238|Dawa inafanya kazi
+239|Dawa yenye nguvu zaidi inafanya kazi
+240|Kitu hiki hakitumiki moja kwa moja
+241|Imetupwa
+242|Ufalme wa Binadamu
+243|Elficardia
+244|Kijiji cha Valtena
+245|Mashamba ya Valtena
+246|Kichaka cha Majivu
+247|Machimbo ya Zamani
+248|Pango Lililofichwa
+249|Mpaka wa Lunaris
+250|Kijiji cha Lunaris
+251|Msitu wa Lunaris
+252|Vyumba vya chini vya Valtena
+253|Mgodi Uliotelekezwa
+254|Kaburi la Majivu
+255|Mizizi ya Lunaris
+256|Hekalu Lililofunikwa
+257|Kilindi cha Fedha
+258|Mfalme wa Mifupa
+259|Msimamizi Zimwi
+260|Mzimu wa Kaburi
+261|Mlinzi wa Miiba
+262|Mlinzi Aliyefunikwa
+263|Kivuli cha Fedha
+264|Daraja E
+265|Daraja D
+266|Daraja C
+267|Daraja B
+268|Mbwa mwitu
+269|Mbwa mwitu
+270|Buibui wa msitu
+271|Buibui wa msitu
+272|Mifupa
+273|Mifupa
+274|Zimwi
+275|Mazimwi
+276|Mzimu
+277|Mizimu
+278|Mnyama wa miiba
+279|Wanyama wa miiba
+280|Mlinzi wa elfu
+281|Walinzi wa elfu
+282|Kivuli
+283|Vivuli
+284|Mwenye pepo
+285|Kiapo cha Lunaris
+286|Pazia la Fedha
+287|Moyo wa Elficardia
+288|Shimo limegunduliwa: {0} ({1})
+289|Eneo salama: PvP imezimwa
+290|PvP imewashwa
+291|Ngazi inayopendekezwa {0}–{1}
+292|Eneo la siri limegunduliwa!
+293|Ingia: {0} · {1} · maadui ngazi {2}
+294|Toka shimoni
+295|{0} ({1})
+296|Peke yako (nje ya mtandao). Mtandaoni: ingia na kikundi chako (hadi wachezaji {0}).
+297|Eneo limesafishwa! Chumba kinachofuata kimefunguka.
+298|Maeneo yote yamesafishwa! Chumba cha Bosi kimefunguka.
+299|Bosi amerudi: kila mtu anarudi mwanzo wa shimo.
+300|Bosi atarudi baada ya {0}
+301|Eneo {0} kati ya {1} · maadui {2} wamebaki
+302|Chumba cha Bosi
+303|+{0} rubi
+304|Ramani
+305|Ramani
+306|Uko hapa: {0}
+307|Mashimo yaliyogunduliwa
+308|Bado hakuna. Karibia milango ya mawe.
+309|Machungwa: shimo na daraja. Nyekundu: bosi wa uwanjani. Dhahabu: eneo la misheni. Nyeupe: wewe. Maeneo ya siri huonekana tu baada ya kugunduliwa.
+310|Misheni za maendeleo ya Elficardia
+311|Kuingia Elficardia ni huru tangu ngazi 1. Misheni hizi zinahitaji ngazi; hadithi yake bado haijaandikwa.
+312|Ngazi {0} imefikiwa · maudhui katika sasisho lijalo
+313|Inahitaji ngazi {0}
+314|Kubadilisha jamii nje ya mtandao hakuhesabiwi; badilisha ukiwa mtandaoni.
+315|Hati ya Mtindo wa Kipepo
+316|Tumia ili ujifunze Mtindo wa Kipepo: mapigo mazito, ya polepole na yenye madhara makubwa.
+317|Hati ya Mtindo wa Kimalaika
+318|Tumia ili ujifunze Mtindo wa Kimalaika: mfululizo wa haraka, madhara kidogo kwa kila pigo.
+319|Ndondi
+320|Ngumi fupi na za haraka. Mtindo wa kwanza wa kila mpiganaji.
+321|Karate
+322|Mapigo safi na sahihi, yenye nguvu kidogo kuliko ndondi.
+323|Taekwondo
+324|Mateke ya mbali: hufika mbali zaidi.
+325|Muay Thai
+326|Viwiko na magoti: pigo zito zaidi, stamina zaidi kwa kila pigo.
+327|Kung Fu
+328|Mfululizo wa haraka sana wa mapigo mepesi.
+329|Ngumi ya Runi
+330|Sanaa asili ya elfu ya Nexoria: kila ngumi hutumia mana kidogo na huacha runi.
+331|Mtindo wa Kipepo
+332|Mashambulizi mazito na ya polepole yenye madhara makubwa.
+333|Mtindo wa Kimalaika
+334|Mfululizo wa haraka, madhara kidogo kwa kila pigo na kasi kubwa.
+335|Mvua ya Jab
+336|Mvua ya ngumi mbele (koni fupi).
+337|Radi Iliyopasuka
+338|Pigo la mstari ulionyooka linalopumbaza kwa sekunde 1.
+339|Teke la Kimbunga
+340|Teke la kuzunguka linalompiga kila aliye karibu.
+341|Goti la Kifalme
+342|Pigo zito sana mbele; hupumbaza kwa sekunde 0.6.
+343|Ngoma ya Makucha Mia
+344|Mfululizo wa kuzunguka unaopiga pande zote.
+345|Muhuri wa Runi
+346|Duara kubwa la runi: madhara ya eneo na kupumbaza kwa sekunde 1.5.
+347|Ngumi ya Kilindi
+348|Pigo la kipepo lenye madhara makubwa kuliko mitindo yote.
+349|Mabawa Mia ya Nuru
+350|Mlipuko wa nuru wa umbo la pepeo, kusubiri kidogo.
+351|Pigo la Hilali
+352|Pigo pana la umbo la pepeo mbele.
+353|Ukingo wa Maafa
+354|Pigo ardhini linalopiga pande zote na kupumbaza.
+355|Iaijutsu ya Radi
+356|Pigo la mstari linalopasua mita 7.
+357|Kimbunga cha Shoka
+358|Kuzunguka na shoka, kupiga kila aliye karibu.
+359|Nyundo ya Tetemeko
+360|Mshtuko katika eneo kubwa unaopumbaza kwa sekunde 1.2.
+361|Majeraha Elfu
+362|Majeraha ya haraka sana mbele, kusubiri kidogo.
+363|Mavuno ya Kivuli
+364|Mzunguko wa mundu uliofunikwa kwa kivuli.
+365|Mshale Utobozao
+366|Mshale unaotoboa wote katika mstari mmoja (m 22).
+367|Mlipuko wa Fumbo
+368|Mlipuko wa kichawi m 6 mbele (hutumia nguvu za kichawi).
+369|Ukurasa Uliokatazwa
+370|Radi ya kichawi katika mstari inayopumbaza (hutumia nguvu za kichawi).
+374|PC au emuleta: WASD tembea, shikilia R kukimbia, bofya kushambulia, Space kukwepa, Shift kuzuia, kitufe cha kulia + buruta kuzungusha kamera (au Q/E), F kuingia mashimoni. Simu: kijiti kushoto, buruta kulia kuzungusha kamera, kitufe cha Kimbia huwasha na kuzima kukimbia.
+376|Majaribio
+377|Lengo: otomatiki (gusa kwa mkono)
+378|Lengo: kwa mkono (gusa kwa otomatiki)
+386|Machungwa: shimo na daraja. Nyekundu: bosi wa uwanjani. Duara la dhahabu: eneo la misheni. Mshale mweupe: wewe. Maeneo ya siri huonekana tu baada ya kugunduliwa.
+387|Njia za mkato za majaribio tu. Katika mradi wa Unity zipo tu kwenye Editor na builds za Development.
+388|+1 ngazi
+389|+10 ngazi
+390|Nenda ngazi 50
+391|+25 viini vya jamii yako
+392|+100 rubi
+393|+5,000 dhahabu na malighafi
+394|Silaha ya kihadithi
+395|Ponya
+396|Nenda mpaka wa Elficardia
+397|WASD tembea · R kimbia · bofya shambulia · Space kwepa · Shift zuia · G uwezo mkuu wa jamii · T uwezo mkuu wa silaha/mtindo · H umbo · Y ruka (joka) · Q/E kamera · F ongea · Tab menyu · I C V J M
+398|PvP imezimwa (kiongozi wa kikundi anaweza kuiwasha)
+399|PvP ya kikundi imewashwa katika shimo hili
+400|Hawashambulii mapepo
+401|Hukimbia malaika
+402|Ingia
+403|Fungua akaunti
+404|Jina: herufi 3 hadi 16, namba au _. Nenosiri: herufi 8 hadi 64.
+405|Inaunganisha…
+406|Inaingia kwa kipindi kilichohifadhiwa…
+407|{0} karibu · {1} ms
+408|Akaunti yako imeingia kwenye kifaa kingine. Kifaa hiki kimetenganishwa ili kitu kisirudiwe.
+409|Muunganisho na seva umekatika (msimbo {0}).
+410|Seva haikupatikana. Je, imewashwa na iko kwenye mtandao uleule?
+411|Jina batili: tumia herufi 3 hadi 16, namba au _.
+412|Nenosiri lazima liwe na herufi 8 hadi 64.
+413|Jina hili tayari lipo.
+414|Jina au nenosiri si sahihi.
+415|Majaribio mengi mno. Subiri dakika 5.
+416|Akaunti hii imezuiwa.
+417|Kipindi kimeisha. Ingia kwa nenosiri lako.
+418|Seva ina shughuli nyingi. Jaribu tena.
+419|Toleo la zamani. Pakia ukurasa upya.
+420|Muunganisho umefungwa. Jaribu tena.
+421|Ingia kwenye akaunti yako kwanza.
+422|Hifadhi ya akaunti hii ina tatizo. Mjulishe msimamizi.
+423|-{0} imezuiwa
+424|Ulinzi umevunjika: hakuna stamina ya kuzuia
+425|Kapteni Mirela · Misheni
+426|Mlinzi Lis · Misheni
+427|Duka la majaribio
+428|Ongea na {0}
+429|Kuchukua misheni, ongea na NPC wa misheni (alama ya njano) katika kijiji cha ufalme wake.
+430|Maadui wametawanyika katika: {0} ({1})
+432|Kwa sasa kila kitu ni bure ili ujaribu jamii, silaha na deraya. Iko tu katika hali ya nje ya mtandao; mtandaoni ingekuwa udanganyifu, kwa hiyo imezimwa.
+433|Badilisha jamii (bure)
+434|Silaha
+435|Deraya
+436|Majoho
+437|Chukua
+438|{0} imeingia begini.
+439|Sasa wewe ni {0}. Maendeleo ya jamii yameanza upya kutoka sifuri.
+440|Kikundi
+441|Soko
+442|Hauko katika kikundi.
+443|kiongozi
+444|Ondoa
+445|Ondoka kikundini
+446|Mwalike mchezaji
+447|Vikundi vya 1 hadi 8. Washirika hawashambuliani katika PvP. Ingieni shimoni pamoja ili mshiriki instance moja.
+448|Jina la mchezaji (mtandaoni)
+449|Tuma mwaliko
+450|{0} amekualika kwenye kikundi
+451|Kubali
+452|Kataa
+453|Nyara: kugawana
+454|Nyara: kushindana
+455|PvP shimoni: imewashwa
+456|PvP shimoni: imezimwa
+457|Imefanyika.
+458|Mchezaji huyu tayari yuko katika kikundi.
+460|Kiongozi pekee ndiye anaweza.
+461|Kikundi tayari kina wachezaji 8.
+462|Hakuna mwaliko unaosubiri.
+463|Huwezi kujialika mwenyewe.
+464|Mchezaji hakupatikana (lazima awe mtandaoni).
+465|Umemshinda {0} na kupata dhahabu {1}.
+466|{0} amekushinda. Una ulinzi wa dakika {1} (kumshambulia mtu kunaughairi).
+467|Kutangaza kunagharimu 2% ya bei kwa dhahabu (angalau 1), hata kisipouzwa. Kitu hushikiliwa hadi kiuzwe au kughairiwa. Vitu vilivyofungwa kwa akaunti haviuzwi.
+468|Vinauzwa
+469|Onyesha upya
+470|Hakuna kinachouzwa kwa sasa.
+471|Uza
+472|Hakuna kitu cha kuuzwa begini.
+473|Idadi
+474|Bei
+475|Tangaza
+476|Nunua
+477|Ghairi
+478|Kimetangazwa. Ada iliyolipwa: dhahabu {0}.
+479|Kimeuzwa: {0} kwa dhahabu {1}.
+480|Umepokea dhahabu {0} kutokana na mauzo ukiwa haupo.
+482|Kitu hakikupatikana.
+483|Kitu kilichofungwa kwa akaunti: hakiuzwi.
+484|Bei batili.
+485|Idadi batili.
+486|Dhahabu haitoshi kwa ada ya tangazo.
+487|Kikomo cha matangazo 20.
+488|Tangazo hili halipo tena.
+489|Huwezi kununua tangazo lako mwenyewe.
+490|Dhahabu haitoshi.
+491|Begi limejaa.
+492|Tangazo hili si lako.
+493|Tukio: Orki Mkubwa yuko katika Mashamba ya Valtena!
+494|Tukio: Orki Mkubwa ametokea katika Mashamba ya Valtena!
+495|Orki Mkubwa amepandwa na hasira ({0}/2)!
+496|Orki Mkubwa ameanguka! Kila aliyesababisha madhara amepata zawadi.
+497|Orki Mkubwa
+499|Mwili: mwanaume (badilisha)
+500|Mwili: mwanamke (badilisha)
+501|Pakua mhusika ili ucheze nje ya mtandao
+502|Mhusika amepakuliwa. "Cheza nje ya mtandao" itaonekana kwenye skrini ya kuingia; ukirudi mtandaoni, maendeleo hutumwa na kukaguliwa.
+503|Kivinjari hiki hakikuruhusu kuhifadhi mhusika.
+504|Futa hifadhi ya kifaa hiki na uanze upya
+505|Hifadhi ya kifaa hiki imepakiwa: unaendelea ulipoishia.
+506|Hali ya nje ya mtandao: maendeleo hukaa kwenye kifaa hiki hadi usawazishaji wa mtandaoni.
+507|Maendeleo ya nje ya mtandao yamesawazishwa: +{0} XP, +{1} dhahabu, aina {2} za vitu.
+508|Sehemu ya maendeleo ya nje ya mtandao ilizidi kikomo salama na haikuongezwa: {0} XP, dhahabu {1}, aina {2} za vitu.
+510|Usawazishaji umekataliwa: data ya nje ya mtandao hailingani na seva.
+511|Maendeleo haya ya nje ya mtandao yalishasawazishwa.
+512|Usawazishaji umekataliwa: muda batili.
+513|Usawazishaji umekataliwa: hifadhi ya nje ya mtandao imeharibika.
+514|Seva haikubali usawazishaji wa nje ya mtandao.
+515|Tengeneza
+516|Chama
+517|Viwango
+518|Paneli
+519|Mapishi: tumia malighafi na dhahabu kutengeneza silaha, deraya, dawa na malighafi. Haishindwi kamwe.
+520|Dhahabu
+522|Imetengenezwa! Imeingia begini.
+523|Mapishi yasiyojulikana.
+524|Ngazi haitoshi kwa mapishi haya.
+526|Malighafi haitoshi.
+528|Mafanikio
+529|Maadui {0} · Bosi {1} · PvP {2} · vitu vilivyotengenezwa {3}
+530|Uwindaji wa kwanza
+531|Mwindaji (maadui 500)
+532|Mwangamizi wa bosi (10)
+533|Mpambanaji (ushindi 10 wa PvP)
+534|Fundi (vitu 10)
+535|Aliyeamka (maendeleo 5)
+536|Aliyeendelea kupita kiasi (maendeleo 10)
+537|Tajiri (dhahabu 100,000)
+538|Mkongwe (ngazi 50)
+539|Uwezo mkuu (G): {0} — {1}
+540|Maendeleo Makuu (H): {0}
+541|imefunguliwa
+542|hufunguka katika maendeleo {0}
+543|Bado inajaa: {0}s
+544|Uwezo mkuu wa jamii yako hufunguka katika maendeleo ya jamii 5.
+545|Maendeleo Makuu hufunguka katika maendeleo ya jamii 10.
+546|Bado imefungwa na maendeleo ya jamii.
+547|Umeanguka.
+548|Tayari inafanya kazi.
+549|Maendeleo Makuu yamekwisha.
+550|Nia Isiyotikisika
+551|Mvua ya Nyota
+552|Tetemeko la Vita
+553|Wazimu wa Porini
+554|Mwezi Mwekundu
+555|Pumzi ya Joka
+556|Hukumu ya Mbinguni
+557|Moto wa Jehanamu
+558|Binadamu-Mkuu Aliyeendelea! +70% katika kila kitu kwa sekunde 30.
+559|Umbo la Nyota! Kwa sekunde 30.
+560|Hasira ya Mababu! Kwa sekunde 30.
+561|Mnyama wa Asili! Kwa sekunde 30.
+562|Bwana wa Usiku! Kwa sekunde 30.
+563|Malaika Mkuu! Kwa sekunde 30.
+564|Pepo Mkuu! Kwa sekunde 30.
+565|Joka Lililoamka! Kuruka kwa sekunde 30.
+566|Anzisha chama
+567|Vyama vina jina, ishara, rangi ya nembo na hadi wanachama 30. Havitawali ardhi.
+568|Jina (herufi 3 hadi 20)
+569|Ishara
+570|Rangi ya nembo
+571|Ondoka chamani
+572|Mwaliko wa chama {0}
+574|Ngao
+576|Mwezi
+577|Jua
+579|Taji
+580|Mwali
+582|Jina batili (herufi 3 hadi 20, namba, nafasi au _).
+583|Jina hili la chama tayari lipo.
+584|Tayari uko katika chama.
+585|Hauko katika chama.
+587|Chama kimejaa (30).
+588|Hakuna mwaliko unaosubiri.
+590|Ngazi
+591|PvP
+592|Bosi
+593|Utajiri
+595|Bado hakuna mtu.
+596|Huna ruhusa.
+597|Wachezaji
+598|Jina la mchezaji
+599|Kitu (id)
+601|Toa kitu
+602|Toa dhahabu
+603|Nenda kwa
+605|Zuia (bofya 2)
+606|Ondoa kizuizi
+607|Dunia na matukio
+608|Ujumbe kwa wote
+609|Tuma tangazo
+610|Kurudi kwa Orki Mkubwa (dakika)
+611|Hifadhi kurudi
+612|Anzisha tukio sasa
+613|Kila kitu huendeshwa na kukaguliwa kwenye seva na kuandikwa katika dados/admin.log.
+614|Umetoka shimoni.
+615|Bosi ameshindwa! Atarudi baada ya dakika {0} (hapo kila mtu atarudi mwanzo).
+616|Kikundi: {0} katika instance · {1} {2}
+617|· PvP ya kikundi imewashwa
+618|Sogea karibu zaidi na mlango (au duara la kutokea).
+619|Gundua shimo hili kabla ya kuingia.
+620|Tayari uko shimoni.
+621|Mashimo mengi yamefunguliwa sasa. Jaribu baadaye kidogo.
+622|Instance ya kikundi chako imejaa (wachezaji 8).
+623|Chukua misheni kwa NPC wa kijiji cha ufalme wake.
+624|Kwanza maliza au acha misheni ya sasa.
+625|Misheni isiyojulikana.
+626|Mitindo
+627|Mwalimu Kaito · Mitindo ya mapigano
+628|Mwalimu Aerin · Mitindo ya mapigano
+629|Mtindo wa kwanza (kila mhusika tayari anaujua).
+630|Kwa kitu {0} pekee (nyara adimu ya bosi, 2%).
+631|Mwalimu wa {0} · ngazi {1} · dhahabu {2}.
+632|Kinatumika
+633|Umejifunza
+634|Madhara kwa pigo ×{0} · mapigo/s ×{1} · umbali {2} m · stamina {3} · mana {4}
+635|(mana {0}, subiri {1}s)
+637|Jifunze (dhahabu {0})
+638|Ukiwa umevaa silaha, pigo na uwezo mkuu (T) ni vya silaha. Vua silaha ili upigane kwa {0}.
+639|Bila silaha: unapigana kwa {0}.
+640|Uwezo mkuu wa silaha/mtindo (T): {0} — {1}
+641|Ili ujifunze, ongea na mwalimu wa mitindo kijijini (Valtena au Lunaris).
+642|Umejifunza {0}!
+643|Sasa unapigana kwa {0}.
+644|Mtindo usiojulikana.
+645|Tayari unaujua mtindo huu.
+646|Ngazi haitoshi kwa {0}.
+647|Dhahabu haitoshi kujifunza {0}.
+648|{0} hujifunzwa kwa hati pekee.
+649|Jifunze {0} kabla ya kuutumia.
+650|Ongea na mwalimu wa ufalme wa mtindo huu ndani ya kijiji.
+651|Hati imetumika: umejifunza mtindo mpya! Ubadilishe katika kichupo cha Mitindo.
+652|Uwezo mkuu wa silaha/mtindo hufunguka katika maendeleo ya jamii 5.
+653|Joka pekee ndilo huruka, na tu Maendeleo Makuu yakiwa yanafanya kazi (H).
+654|Unaruka! Hutumia stamina. Y kutua.
+655|Umetua.
+656|Ukiwa hewani, mapigo ya karibu hayafiki ardhini: tumia uwezo mkuu au upinde/uchawi.
+657|Stamina haitoshi.
+658|Onyesho la wavuti la kutazama na kujaribu. Mchezo halisi ni mradi wa Unity.
+664|Mkuu
+665|Umbo
+666|Silaha
+667|Ruka
+670|Gumzo
+671|Toka
+672|Hali ya nje ya mtandao · rudi mtandaoni
+673|Ujumbe (Enter hutuma, Esc hughairi)
+674|Ujumbe wa gumzo
+677|Jina la mtumiaji
+678|Nenosiri
+679|Cheza nje ya mtandao (mhusika aliyepakuliwa)
+680|Ingia tena
+681|Lugha
+682|Inapakia data ya mchezo…
+683|Inajenga falme…
+684|Inachagua jamii yako…
+685|Imeshindwa kufungua onyesho: {0}
+687|Tafsiri ya mashine, bado inakaguliwa. Maandishi asili ni ya Kireno.
+371|Michoro: Chini
+372|Michoro: Wastani
+373|Michoro: Juu

@@ -1,0 +1,644 @@
+0|Tao
+1|Mga taong may halong dugo at bahagyang bakas ng sinaunang nilalang. Balanse sa lahat at umaangkop sa anumang sandata at istilo.
+2|Elf
+3|Halo ng tao at diwata ng gubat. Maliksi at kaayon ng mahika, mahusay sa pana at orasyon.
+4|Orc
+5|Halo ng tao at orc ng bundok. Matibay na katawan at hilaw na lakas para sa mabibigat na sandata.
+6|Taong-hayop
+7|Halo ng tao at mabangis na hayop. Matalas na pandama, bilis at walang-tigil na palo.
+8|Bampira
+9|Halo ng tao at nilalang ng gabi. Mabilis at tumpak na palo, madilim na mahika sa dugo.
+10|Anghel
+11|Halo ng tao at nilalang ng langit. Bilis, liwanag at saganang mana.
+12|Demonyo
+13|Halo ng tao at demonyo. Mabibigat at mapanirang atake at katawang mahirap pabagsakin.
+14|Dragon
+15|Halo ng tao at dragon. Matitigas na kaliskis, napakaraming buhay at sinaunang lakas.
+16|Karaniwan
+17|Bihira
+18|Epiko
+19|Alamat
+21|Di-karaniwan
+25|Mitiko
+26|Lakas
+27|Pisikal na pinsala
+28|Sigla
+29|Pinakamataas na buhay
+30|Tibay
+31|Depensa at bawas-pinsala
+32|Liksi
+33|Bilis at stamina para umiwas
+34|Talino
+35|Kapangyarihang mahika
+36|Espiritu
+37|Mana at resistensya sa mahika
+38|Katumpakan
+39|Katumpakan ng malayuang atake
+40|Buhay
+41|Atake
+42|Depensa
+44|Mana
+45|Stamina
+46|Bilis
+47|Malayuang katumpakan
+48|Espada
+49|Malaking espada
+50|Katana
+51|Palakol
+52|Maso
+53|Punyal
+54|Pana
+55|Tungkod
+56|Grimoryo
+57|Karit
+58|Sandata
+59|Baluti
+60|Balabal
+61|Gayuma
+62|Diwa ng lahi
+63|Materyal
+66|Resistensya
+67|Bakal na espada
+68|Bakal na malaking espada
+69|Bakal na katana
+70|Bakal na palakol
+71|Bakal na maso
+72|Bakal na punyal
+73|Panang pangaso
+74|Tungkod na roble
+75|Grimoryo ng aprentis
+76|Asero na espada
+77|Katana ng buwan
+78|Tungkod na runiko
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Balat na baluti
+84|Baluting kadena
+85|Baluti ng kabalyero
+86|Balabal ng manlalakbay
+87|Balabal ng salamangkero
+88|Mistikong balabal
+89|Batong bakal
+90|Balat ng hayop
+91|Mahikong kristal
+92|Maliit na gayuma ng lakas
+93|Katamtamang gayuma ng lakas
+94|Malaking gayuma ng lakas
+95|Napakalaking gayuma ng lakas
+96|Maliit na gayuma ng bilis
+97|Katamtamang gayuma ng bilis
+98|Malaking gayuma ng bilis
+99|Napakalaking gayuma ng bilis
+100|Maliit na gayuma ng resistensya
+101|Katamtamang gayuma ng resistensya
+102|Malaking gayuma ng resistensya
+103|Napakalaking gayuma ng resistensya
+104|Diwang pantao
+105|Diwang elf
+106|Diwang orc
+107|Diwang hayop
+108|Diwang bampira
+109|Diwang anghel
+110|Diwang demonyo
+111|Diwang dragon
+112|Nakatali sa account
+113|Gumagamit ng {0} mana bawat atake
+114|Gumagamit ng {0} stamina bawat atake
+115|Abot {0} m
+116|Bonus ng lahi: +{0} sa katangian ng sandata
+117|{0} +{1} sa loob ng {2} min
+118|Pinauunlad ang lahing {0}
+119|Pinakamataas na upgrade (+10)
+120|Susunod na +{0}: {1} ginto at {2} {3} (mayroon kang {4})
+121|Ibenta sa NPC: {0} ginto
+122|Tulisan
+123|Mga tulisan
+124|Mandarambong
+125|Mga mandarambong
+126|Siga
+127|Mga siga
+128|Bantay na bato
+129|Mga mandarambong sa daan
+130|Inaatake ng mga mandarambong ang mga manlalakbay. Itaboy sila mula sa daan.
+131|Mga siga ng tibagan
+132|Kawan sa bukirin
+133|Inaatake ng mga lobo ang mga kawan sa mga Bukid ng Valtena.
+134|Tambangan sa bukid
+135|Nagtatago ang mga tulisan sa mga bukid. Hanapin at talunin silang lahat.
+136|Sapot sa kasukalan
+137|Sinakop ng mga higanteng gagamba ang Kasukalang Abo. Linisin ang daan.
+138|Mga anino sa mga puno
+139|Gumagala ang mga multo sa Kasukalang Abo araw at gabi.
+140|Mga buto sa tibagan
+141|Lumabas ang mga kalansay mula sa lumang lagusan ng tibagan.
+142|Mga tinik sa hangganan
+143|Hinaharangan ng mga hayop na may tinik ang daan patungong Lunaris.
+144|Mga anino ng takipsilim
+145|Gumagala sa hangganan ng elf ang mga anino mula sa kailaliman.
+146|Mga baluktot na bantay
+147|Nawalan ng bait ang mga sinaunang bantay na elf sa gubat ng Lunaris.
+148|Mga ghoul ng gubat
+149|Kumalat ang mga ghoul sa mga ugat ng Gubat ng Lunaris.
+150|Sinakop ng mga siga ang lumang tibagan. Talunin sila para makabalik sa trabaho ang mga minero.
+151|Mga solong misyon na mauulit. Kunin sa NPC ng misyon sa nayon; lumilitaw ang mga kalaban nang nakakalat sa nakasaad na lugar at may dilaw na tuldok.
+152|{0}/{1}
+153|Talunin ang {0} {1}  ·  {2} nang sabay  ·  antas {3}
+154|Gantimpala: {0} ginto at {1} XP
+155|Natapos nang {0} beses
+156|Tanggapin
+157|Iwan
+158|{0} ({1})  ·  antas {2}  ·  ebolusyon {3}
+159|Ginto {0}  ·  Rubi {1}
+160|{0} libreng puntos ng katangian (pindutang C)
+161|{0} +{1}%  ·  {2}s
+162|Misyon: {0} ({1}/{2})
+163|[GALIT]
+164|WASD lakad · R takbo · mouse tingin · click atake · Space iwas · Shift salag (sa simula ay parry) · F makipag-usap · Tab menu · I bag · C karakter · V ebolusyon · J misyon · M mapa
+165|BUMAGSAK KA
+166|Atake
+167|Iwas
+168|Salag
+169|Takbo
+170|Menu
+171|Kulang ang mana
+172|Error
+173|Parry!
+174|Bumagsak ka... bumabangon
+175|Antas {0}! {1} puntos na hahatiin (C)
+176|Tapos ang misyon: {0} (+{1} ginto, +{2} XP)
+177|+{1} {0}
+178|Puno ang bag: may mga gamit na nawala
+179|Natalo si {0}! Nakuha ang baul
+180|Nagalit si {0}!
+181|Pindutin muli para kumpirmahin
+182|Antas {0}
+183|Karakter
+184|Bag
+185|Ebolusyon
+186|Misyon
+187|Isara
+189|Ipinanganak ka bilang
+190|Lahing {0}  ·  tsansa {1}
+191|Binubunot ang lahi sa pagsilang at hindi pinipili nang manwal. Ang anyong hybrid ay galing sa skin na pinili mo.
+192|Simulan
+193|Antas {0}/{1}
+194|XP {0}/{1}
+195|Pinakamataas na XP (antas 500)
+196|Ebolusyon ng lahi {0}/{1}
+197|Libreng puntos: {0}
+198|I-reset ang katangian ({0} rubi)
+199|Na-reset ang katangian. Hatiin muli ang puntos.
+200|Walang naibahaging puntos
+201|Palitan ang lahi ({0} rubi, antas {1}+)
+202|Bubukas ang pagpapalit ng lahi sa antas {0}
+203|Nanatili ang bunot sa {0}. Napanatili ang ebolusyon ng lahi.
+204|Bagong lahi: {0} ({1}). Magsisimula muli ang ebolusyon ng lahi.
+205|Bag {0}/{1}
+206|Ayusin
+207|Suot
+208|Walang laman
+209|Pumili ng gamit
+210|Gamitin
+211|Isuot
+212|Hubarin
+213|I-upgrade
+214|Itapon ang 1
+215|Itapon lahat
+216|Ebolusyon ng lahi: {0}
+217|Yugto {0} sa {1}
+218|{0}: {1}  ·  ang susunod na yugto ay nagkakahalaga ng {2}
+219|{0}: {1}  ·  kumpleto ang lahat ng yugto
+220|Mag-ebolb
+221|Naabot mo ang yugto {0}!
+222|Naabot ang pinakamataas na ebolusyon
+223|Kulang ang diwa
+224|Kasalukuyang pasibong kakayahan
+225|Sa susunod na yugto
+226|Yugto {0}: binubuksan ang pinakamataas na kakayahan ng lahi ({1}).
+227|Yugto {0}: binubuksan ang Super Ebolusyon ({1}).
+228|Tapos
+229|Nakabinbin
+230|Na-upgrade!
+231|Kulang ang ginto
+232|Kulang ang materyal
+233|Kagamitan lang ang ina-upgrade
+234|Kulang ang rubi
+235|Puno ang bag
+236|Hinubad
+237|Isinuot
+238|Aktibo ang gayuma
+239|May mas malakas na gayumang aktibo
+240|Hindi direktang ginagamit ang gamit na ito
+241|Itinapon
+242|Kaharian ng mga Tao
+243|Elficardia
+244|Nayon ng Valtena
+245|Mga Bukid ng Valtena
+246|Kasukalang Abo
+247|Lumang Tibagan
+248|Nakatagong Kuweba
+249|Hangganan ng Lunaris
+250|Nayon ng Lunaris
+251|Gubat ng Lunaris
+252|Mga Katakomba ng Valtena
+253|Abandonadong Minahan
+254|Kriptang Abo
+255|Mga Ugat ng Lunaris
+256|Belong Santuwaryo
+257|Pilak na Kailaliman
+258|Hari ng mga Buto
+259|Ghoul na Kapatas
+260|Multo ng Kripta
+261|Tagapag-alaga ng Tinik
+262|Belong Bantay
+263|Pilak na Anino
+264|Ranggo E
+265|Ranggo D
+266|Ranggo C
+267|Ranggo B
+268|Lobo
+269|Mga lobo
+270|Gagamba ng gubat
+271|Mga gagamba ng gubat
+272|Kalansay
+273|Mga kalansay
+274|Ghoul
+275|Mga ghoul
+276|Multo
+277|Mga multo
+278|Hayop na may tinik
+279|Mga hayop na may tinik
+280|Bantay na elf
+281|Mga bantay na elf
+282|Anino
+283|Mga anino
+284|Sinapian ng demonyo
+285|Panata ng Lunaris
+286|Pilak na Belo
+287|Puso ng Elficardia
+288|Natuklasang dungeon: {0} ({1})
+289|Ligtas na lugar: patay ang PvP
+290|Bukas ang PvP
+291|Iminumungkahing antas {0}–{1}
+292|Natuklasan ang lihim na lugar!
+293|Pumasok: {0} · {1} · kalaban antas {2}
+294|Lumabas sa dungeon
+295|{0} ({1})
+296|Mag-isa (offline). Online: pumasok kasama ang iyong grupo (hanggang {0} manlalaro).
+297|Nalinis ang lugar! Bumukas ang susunod na silid.
+298|Nalinis ang lahat ng lugar! Bumukas ang silid ng Boss.
+299|Bumalik ang Boss: babalik ang lahat sa simula ng dungeon.
+300|Babalik ang Boss sa loob ng {0}
+301|Lugar {0} sa {1} · {2} kalabang natitira
+302|Silid ng Boss
+303|+{0} rubi
+304|Mapa
+305|Mapa
+306|Narito ka: {0}
+307|Mga natuklasang dungeon
+308|Wala pa. Lumapit sa mga batong pasukan.
+309|Kahel: dungeon at ranggo. Pula: boss sa bukas na mundo. Ginto: lugar ng misyon. Puti: ikaw. Ang mga lihim na lugar ay lumalabas lang kapag natuklasan na.
+310|Mga misyon ng pag-usad sa Elficardia
+311|Malaya ang pagpasok sa Elficardia mula antas 1. Kailangan ng antas ang mga misyong ito; hindi pa naisusulat ang kuwento nila.
+312|Naabot ang antas {0} · nilalaman sa susunod na update
+313|Kailangan ng antas {0}
+314|Hindi binibilang ang pagpapalit ng lahi nang offline; palitan ito online.
+315|Balumbon ng Demonyong Istilo
+316|Gamitin para matutunan ang Demonyong Istilo: mabibigat, mabagal at malalakas na palo.
+317|Balumbon ng Anghel na Istilo
+318|Gamitin para matutunan ang Anghel na Istilo: mabilis na combo, mas mababang pinsala bawat palo.
+319|Boksing
+320|Maiikli at mabibilis na suntok. Ang panimulang istilo ng bawat mandirigma.
+321|Karate
+322|Malinis at tumpak na palo, bahagyang mas malakas kaysa boksing.
+323|Taekwondo
+324|Malalayong sipa: tumatama mula sa mas malayo.
+325|Muay Thai
+326|Siko at tuhod: mas malakas na palo, mas maraming stamina bawat palo.
+327|Kung Fu
+328|Napakabibilis na sunod-sunod na magagaang palo.
+329|Runikong Kamao
+330|Orihinal na sining-elf ng Nexoria: bawat suntok ay gumagamit ng kaunting mana at nag-iiwan ng runa.
+331|Demonyong Istilo
+332|Mabibigat at mabagal na atake na may malaking pinsala.
+333|Anghel na Istilo
+334|Mabilis na combo, mas mababang pinsala bawat palo at mataas na bilis.
+335|Ulan ng Jab
+336|Ulan ng suntok sa harap (maikling kono).
+337|Biyak na Kulog
+338|Tuwid na palo na nagpapahilo nang 1 s.
+339|Sipang Ipo-ipo
+340|Umiikot na sipa na tumatama sa lahat sa paligid.
+341|Imperyal na Tuhod
+342|Napakalakas na palo sa harap; nagpapahilo nang 0.6 s.
+343|Sayaw ng Sandaang Kuko
+344|Umiikot na sunod-sunod na tumatama sa paligid.
+345|Runikong Selyo
+346|Malaking bilog ng runa: pinsala sa lugar at hilo nang 1.5 s.
+347|Kamao ng Kailaliman
+348|Demonyong palo na may pinakamalaking pinsala sa lahat ng istilo.
+349|Sandaang Pakpak ng Liwanag
+350|Abaniko ng sabog ng liwanag, maikling hintay.
+351|Palong Gasuklay
+352|Malapad na abanikong palo sa harap.
+353|Talim ng Sakuna
+354|Palo sa lupa na tumatama sa paligid at nagpapahilo.
+355|Iaijutsu ng Kidlat
+356|Linyang palo na humihiwa ng 7 m.
+357|Ipo-ipo ng Palakol
+358|Pag-ikot gamit ang palakol, tinatamaan ang lahat sa paligid.
+359|Maso ng Lindol
+360|Yanig sa malawak na lugar na nagpapahilo nang 1.2 s.
+361|Libong Sugat
+362|Napakabibilis na sugat sa harap, maikling hintay.
+363|Ani ng Anino
+364|Ikot ng karit na balot ng anino.
+365|Tumatagos na Palaso
+366|Palasong tumatagos sa lahat sa isang linya (22 m).
+367|Mistikong Pagsabog
+368|Mahikong pagsabog 6 m sa harap (gumagamit ng kapangyarihang mahika).
+369|Ipinagbabawal na Pahina
+370|Mahikong kidlat sa linya na nagpapahilo (gumagamit ng kapangyarihang mahika).
+374|PC o emulator: WASD lakad, pindutin nang matagal ang R para tumakbo, click atake, Space iwas, Shift salag, kanang pindutan + hila para iikot ang kamera (o Q/E), F pumasok sa dungeon. Telepono: joystick sa kaliwa, hilahin sa kanan para iikot ang kamera, ang pindutang Takbo ay nagbubukas at nagsasara ng pagtakbo.
+376|Pagsubok
+377|Puntirya: awtomatiko (pindutin para manwal)
+378|Puntirya: manwal (pindutin para awtomatiko)
+386|Kahel: dungeon at ranggo. Pula: boss sa bukas na mundo. Gintong bilog: lugar ng misyon. Puting palaso: ikaw. Ang mga lihim na lugar ay lumalabas lang kapag natuklasan na.
+387|Mga shortcut para lang sa pagsubok. Sa proyektong Unity, nasa Editor at Development build lang ang mga ito.
+388|+1 antas
+389|+10 antas
+390|Pumunta sa antas 50
+391|+25 diwa ng iyong lahi
+392|+100 rubi
+393|+5,000 ginto at materyal
+394|Alamat na sandata
+395|Gamutin
+396|Pumunta sa hangganan ng Elficardia
+397|WASD lakad · R takbo · click atake · Space iwas · Shift salag · G kakayahan ng lahi · T kakayahan ng sandata/istilo · H anyo · Y lipad (dragon) · Q/E kamera · F makipag-usap · Tab menu · I C V J M
+398|Patay ang PvP (maaaring buksan ng lider ng grupo)
+399|Bukas ang PvP ng grupo sa dungeon na ito
+400|Hindi umaatake sa mga demonyo
+401|Tumatakas sa mga anghel
+402|Mag-login
+403|Gumawa ng account
+404|Pangalan: 3 hanggang 16 na titik, numero o _. Password: 8 hanggang 64 na karakter.
+405|Kumokonekta…
+406|Nagla-login gamit ang naka-save na session…
+407|{0} malapit · {1} ms
+408|Nag-login ang iyong account sa ibang device. Dinisconnect ang device na ito para walang madoble.
+409|Naputol ang koneksyon sa server (code {0}).
+410|Hindi makita ang server. Bukas ba ito at nasa parehong network?
+411|Di-wastong pangalan: gumamit ng 3 hanggang 16 na titik, numero o _.
+412|Dapat 8 hanggang 64 na karakter ang password.
+413|May ganitong pangalan na.
+414|Mali ang pangalan o password.
+415|Masyadong maraming pagsubok. Maghintay ng 5 minuto.
+416|Naka-block ang account na ito.
+417|Nag-expire ang session. Mag-login gamit ang iyong password.
+418|Abala ang server. Subukan muli.
+419|Lumang bersyon. I-reload ang pahina.
+420|Nagsara ang koneksyon. Subukan muli.
+421|Mag-login muna sa iyong account.
+422|May problema sa save ng account na ito. Sabihan ang admin.
+423|-{0} nasalag
+424|Nasira ang depensa: walang stamina para sumalag
+425|Kapitana Mirela · Misyon
+426|Bantay Lis · Misyon
+427|Tindahang pansubok
+428|Kausapin si {0}
+429|Para kumuha ng misyon, kausapin ang NPC ng misyon (dilaw na marka) sa nayon ng kaharian nito.
+430|Mga kalabang nakakalat sa: {0} ({1})
+432|Libre ang lahat sa ngayon para masubukan mo ang mga lahi, sandata at baluti. Nasa offline mode lang ito; sa online ay pandaraya ito, kaya patay.
+433|Palitan ang lahi (libre)
+434|Sandata
+435|Baluti
+436|Balabal
+437|Kunin
+438|Napunta sa bag ang {0}.
+439|Ikaw na ngayon ay {0}. Nagsimula sa zero ang ebolusyon ng lahi.
+440|Grupo
+441|Palengke
+442|Wala ka sa grupo.
+443|lider
+444|Paalisin
+445|Umalis sa grupo
+446|Mag-imbita ng manlalaro
+447|Mga grupong 1 hanggang 8. Hindi nag-aatakehan ang magkakampi sa PvP. Sabay na pumasok sa dungeon para magkasama sa iisang instance.
+448|Pangalan ng manlalaro (online)
+449|Ipadala ang imbitasyon
+450|Inimbitahan ka ni {0} sa isang grupo
+451|Tanggapin
+452|Tanggihan
+453|Samsam: hatian
+454|Samsam: paligsahan
+455|PvP sa dungeon: bukas
+456|PvP sa dungeon: patay
+457|Tapos na.
+458|Nasa grupo na ang manlalarong ito.
+460|Ang lider lang ang maaaring gumawa nito.
+461|May 8 manlalaro na ang grupo.
+462|Walang nakabinbing imbitasyon.
+463|Hindi mo maiimbitahan ang sarili mo.
+464|Hindi nakita ang manlalaro (dapat online).
+465|Tinalo mo si {0} at nakakuha ng {1} ginto.
+466|Tinalo ka ni {0}. May {1} minuto kang proteksyon (nawawala kapag umatake ka).
+467|Ang paglista ay nagkakahalaga ng 2% ng presyo sa ginto (minimum 1), kahit hindi mabenta. Hawak ang gamit hanggang mabenta o makansela. Hindi maibebenta ang mga gamit na nakatali sa account.
+468|Ibinebenta
+469|I-refresh
+470|Walang ibinebenta sa ngayon.
+471|Magbenta
+472|Walang maipagbibiling gamit sa bag.
+473|Dami
+474|Presyo
+475|Ilista
+476|Bilhin
+477|Kanselahin
+478|Nailista. Bayad na singil: {0} ginto.
+479|Nabenta: {0} sa {1} ginto.
+480|Nakatanggap ka ng {0} ginto mula sa bentang naganap habang wala ka.
+482|Hindi nakita ang gamit.
+483|Gamit na nakatali sa account: hindi maibebenta.
+484|Di-wastong presyo.
+485|Di-wastong dami.
+486|Kulang ang ginto para sa singil sa paglista.
+487|Hanggang 20 listahan lang.
+488|Wala na ang listahang ito.
+489|Hindi mo mabibili ang sarili mong listahan.
+490|Kulang ang ginto.
+491|Puno ang bag.
+492|Hindi sa iyo ang listahang ito.
+493|Kaganapan: nasa Mga Bukid ng Valtena ang Higanteng Orc!
+494|Kaganapan: lumitaw ang Higanteng Orc sa Mga Bukid ng Valtena!
+495|Nagalit ang Higanteng Orc ({0}/2)!
+496|Bumagsak ang Higanteng Orc! Nakatanggap ng gantimpala ang lahat ng nagbigay ng pinsala.
+497|Higanteng Orc
+499|Katawan: lalaki (palitan)
+500|Katawan: babae (palitan)
+501|I-download ang karakter para maglaro offline
+502|Na-download ang karakter. Lalabas ang "Maglaro offline" sa login screen; pagbalik online, ipapadala at susuriin ang pag-usad.
+503|Hindi pinayagan ng browser na ito na i-save ang karakter.
+504|Burahin ang save ng device na ito at magsimula muli
+505|Na-load ang save ng device na ito: tuloy mula sa huling punto.
+506|Offline mode: nananatili ang pag-usad sa device na ito hanggang sa online na pag-sync.
+507|Na-sync ang offline na pag-usad: +{0} XP, +{1} ginto, {2} uri ng gamit.
+508|Bahagi ng offline na pag-usad ay lumampas sa ligtas na limitasyon at hindi naidagdag: {0} XP, {1} ginto, {2} uri ng gamit.
+510|Tinanggihan ang sync: hindi tugma ang offline na data sa server.
+511|Na-sync na ang offline na pag-usad na ito.
+512|Tinanggihan ang sync: di-wastong oras.
+513|Tinanggihan ang sync: sira ang offline na save.
+514|Hindi tumatanggap ang server ng offline na sync.
+515|Gumawa
+516|Guild
+517|Ranggo
+518|Panel
+519|Mga resipe: gumamit ng materyal at ginto para gumawa ng sandata, baluti, gayuma at materyal. Hindi kailanman pumapalya.
+520|Ginto
+522|Nagawa! Napunta sa bag.
+523|Hindi kilalang resipe.
+524|Kulang ang antas para sa resipeng ito.
+526|Kulang ang materyal.
+528|Mga tagumpay
+529|Kalaban {0} · Boss {1} · PvP {2} · gamit na nagawa {3}
+530|Unang huli
+531|Mangangaso (500 kalaban)
+532|Tagapatay ng boss (10)
+533|Duwelista (10 panalo sa PvP)
+534|Artisano (10 gamit)
+535|Gising (ebolusyon 5)
+536|Super-ebolb (ebolusyon 10)
+537|Mayaman (100,000 ginto)
+538|Beterano (antas 50)
+539|Kakayahan (G): {0} — {1}
+540|Super Ebolusyon (H): {0}
+541|bukas na
+542|bubukas sa ebolusyon {0}
+543|Nagcha-charge pa: {0}s
+544|Bubukas ang kakayahan ng iyong lahi sa ebolusyon ng lahi 5.
+545|Bubukas ang Super Ebolusyon sa ebolusyon ng lahi 10.
+546|Nakakandado pa dahil sa ebolusyon ng lahi.
+547|Bumagsak ka.
+548|Aktibo na.
+549|Natapos ang Super Ebolusyon.
+550|Di-matinag na Loob
+551|Ulan ng Bituin
+552|Lindol ng Digmaan
+553|Mabangis na Bangis
+554|Pulang Buwan
+555|Hininga ng Dragon
+556|Paghuhukom ng Langit
+557|Apoy ng Impiyerno
+558|Ebolbadong Superhuman! +70% sa lahat sa loob ng 30 s.
+559|Anyong Astral! Sa loob ng 30 s.
+560|Galit ng mga Ninuno! Sa loob ng 30 s.
+561|Unang Hayop! Sa loob ng 30 s.
+562|Panginoon ng Gabi! Sa loob ng 30 s.
+563|Arkanghel! Sa loob ng 30 s.
+564|Dakilang Demonyo! Sa loob ng 30 s.
+565|Gising na Dragon! Lipad sa loob ng 30 s.
+566|Gumawa ng guild
+567|May pangalan, simbolo, kulay ng sagisag at hanggang 30 miyembro ang mga guild. Hindi sila sumasakop ng teritoryo.
+568|Pangalan (3 hanggang 20 titik)
+569|Simbolo
+570|Kulay ng sagisag
+571|Umalis sa guild
+572|Imbitasyon mula sa guild na {0}
+574|Kalasag
+576|Buwan
+577|Araw
+579|Korona
+580|Ningas
+582|Di-wastong pangalan (3 hanggang 20 titik, numero, espasyo o _).
+583|May ganitong pangalan ng guild na.
+584|Nasa isang guild ka na.
+585|Wala ka sa guild.
+587|Puno ang guild (30).
+588|Walang nakabinbing imbitasyon.
+590|Antas
+591|PvP
+592|Boss
+593|Yaman
+595|Wala pang tao.
+596|Wala kang pahintulot.
+597|Mga manlalaro
+598|Pangalan ng manlalaro
+599|Gamit (id)
+601|Magbigay ng gamit
+602|Magbigay ng ginto
+603|Pumunta kay
+605|I-block (2 click)
+606|I-unblock
+607|Mundo at kaganapan
+608|Mensahe para sa lahat
+609|Magpadala ng anunsyo
+610|Pagbalik ng Higanteng Orc (minuto)
+611|I-save ang pagbalik
+612|Simulan ngayon ang kaganapan
+613|Lahat ay pinapatakbo at sinusuri sa server at itinatala sa dados/admin.log.
+614|Lumabas ka sa dungeon.
+615|Natalo ang Boss! Babalik ito sa loob ng {0} min (saka babalik ang lahat sa simula).
+616|Grupo: {0} sa instance · {1} {2}
+617|· bukas ang PvP ng grupo
+618|Lumapit pa sa pasukan (o sa bilog ng labasan).
+619|Tuklasin ang dungeon na ito bago pumasok.
+620|Nasa isang dungeon ka na.
+621|Maraming dungeon ang bukas ngayon. Subukan maya-maya.
+622|Puno ang instance ng iyong grupo (8 manlalaro).
+623|Kunin ang misyon sa NPC ng nayon ng kaharian nito.
+624|Tapusin o iwan muna ang kasalukuyang misyon.
+625|Hindi kilalang misyon.
+626|Istilo
+627|Maestro Kaito · Istilo ng laban
+628|Maestro Aerin · Istilo ng laban
+629|Panimulang istilo (alam na ng bawat karakter).
+630|Gamit lang ang {0} (bihirang samsam mula sa boss, 2%).
+631|Maestro ng {0} · antas {1} · {2} ginto.
+632|Ginagamit
+633|Natutunan
+634|Pinsala bawat palo ×{0} · palo/s ×{1} · abot {2} m · stamina {3} · mana {4}
+635|({0} mana, hintay {1}s)
+637|Matuto ({0} ginto)
+638|Kapag may suot na sandata, ang palo at kakayahan (T) ay galing sa sandata. Hubarin ang sandata para lumaban gamit ang {0}.
+639|Walang sandata: lumalaban ka gamit ang {0}.
+640|Kakayahan ng sandata/istilo (T): {0} — {1}
+641|Para matuto, kausapin ang maestro ng istilo sa nayon (Valtena o Lunaris).
+642|Natutunan mo ang {0}!
+643|Lumalaban ka na ngayon gamit ang {0}.
+644|Hindi kilalang istilo.
+645|Alam mo na ang istilong ito.
+646|Kulang ang antas para sa {0}.
+647|Kulang ang ginto para matutunan ang {0}.
+648|Natututunan lang ang {0} gamit ang balumbon.
+649|Matutunan muna ang {0} bago gamitin.
+650|Kausapin ang maestro ng kaharian ng istilong ito sa loob ng nayon.
+651|Nagamit ang balumbon: may bago kang istilo! Palitan ito sa tab na Istilo.
+652|Bubukas ang kakayahan ng sandata/istilo sa ebolusyon ng lahi 5.
+653|Dragon lang ang lumilipad, at kapag aktibo lang ang Super Ebolusyon (H).
+654|Lumilipad ka! Gumagamit ng stamina. Y para lumapag.
+655|Lumapag ka.
+656|Sa ere, hindi umaabot sa lupa ang malapitang palo: gumamit ng kakayahan o pana/mahika.
+657|Kulang ang stamina.
+658|Web preview para makita at masubukan. Ang tunay na laro ay ang proyektong Unity.
+664|Kakayahan
+665|Anyo
+666|Sandata
+667|Lipad
+670|Chat
+671|Lumabas
+672|Offline mode · bumalik online
+673|Mensahe (Enter para ipadala, Esc para kanselahin)
+674|Mensahe sa chat
+677|Username
+678|Password
+679|Maglaro offline (na-download na karakter)
+680|Mag-login muli
+681|Wika
+682|Nilo-load ang data ng laro…
+683|Binubuo ang mga kaharian…
+684|Pinipili ang iyong lahi…
+685|Hindi mabuksan ang preview: {0}
+687|Makinang salin, sinusuri pa. Ang orihinal na teksto ay nasa Portuges.
+371|Graphics: Mababa
+372|Graphics: Katamtaman
+373|Graphics: Mataas

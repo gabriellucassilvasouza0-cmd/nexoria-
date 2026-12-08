@@ -1,0 +1,17 @@
+{
+    "name": "Nexoria.Gameplay",
+    "rootNamespace": "Nexoria.Gameplay",
+    "references": [
+        "Nexoria.Core",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

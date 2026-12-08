@@ -1,0 +1,19 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <!-- Se o seu editor Godot for outra versão 4.x, troque o número acima pela versão dele (ex.: 4.7.1). -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>Nexoria.GodotApp</RootNamespace>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);CS0219;CS0168;CS0109</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**" />
+    <!-- Regras do jogo: os MESMOS arquivos do Unity, do servidor e dos 408 testes (C# puro, sem motor). -->
+    <Compile Include="../Assets/_Nexoria/Scripts/Core/**/*.cs" LinkBase="Core" />
+    <!-- Textos dos 32 idiomas embutidos no executável (funciona igual no PC e no Android, sem filtro de exportação). -->
+    <EmbeddedResource Include="../Assets/_Nexoria/Resources/Localization/*.txt" LogicalName="loc.%(Filename).txt" />
+    <EmbeddedResource Include="../tools/preview/src/preview-pt-BR.txt" LogicalName="loc.extra-pt-BR.txt" />
+  </ItemGroup>
+</Project>

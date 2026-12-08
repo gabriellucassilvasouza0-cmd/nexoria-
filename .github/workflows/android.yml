@@ -1,0 +1,94 @@
+name: Nexoria Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['Godot/**', 'Assets/**', 'tools/preview/src/preview-pt-BR.txt', '.github/workflows/android.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: Godot
+    env:
+      GODOT_VERSION: 4.7.2-stable
+      DOTNET_CLI_TELEMETRY_OPTOUT: 1
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Godot .NET e templates de exportação
+        working-directory: .
+        run: |
+          set -e
+          B=https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}
+          curl -sSL -o godot.zip $B/Godot_v${GODOT_VERSION}_mono_linux_x86_64.zip
+          curl -sSL -o tpl.tpz   $B/Godot_v${GODOT_VERSION}_mono_export_templates.tpz
+          unzip -q godot.zip -d $HOME/godot
+          mkdir -p $HOME/.local/share/godot/export_templates/4.7.2.stable.mono
+          unzip -q tpl.tpz -d $HOME/tpl
+          cp $HOME/tpl/templates/* $HOME/.local/share/godot/export_templates/4.7.2.stable.mono/
+          echo "GODOT=$(find $HOME/godot -name 'Godot_v*_linux.x86_64' | head -1)" >> $GITHUB_ENV
+
+      # A chave debug nunca fica no código. Ela é gerada uma vez e reaproveitada pelo cache
+      # do repositório, para que cada APK novo instale por cima do anterior no celular.
+      - name: Reaproveitar a chave debug entre builds
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: nexoria-debug-keystore-v1
+
+      - name: Chave debug (gerada só se ainda não existir)
+        working-directory: .
+        run: |
+          mkdir -p $HOME/.android $HOME/.config/godot
+          [ -f $HOME/.android/debug.keystore ] || keytool -genkeypair -keystore $HOME/.android/debug.keystore -storepass android \
+            -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+          {
+            echo '[gd_resource type="EditorSettings" format=3]'
+            echo '[resource]'
+            echo "export/android/java_sdk_path = \"$JAVA_HOME\""
+            echo "export/android/android_sdk_path = \"$ANDROID_HOME\""
+            echo "export/android/debug_keystore = \"$HOME/.android/debug.keystore\""
+            echo 'export/android/debug_keystore_user = "androiddebugkey"'
+            echo 'export/android/debug_keystore_pass = "android"'
+          } > $HOME/.config/godot/editor_settings-4.7.tres
+
+      - name: Compilar e exportar APK
+        run: |
+          mkdir -p ../out/android
+          dotnet build Nexoria.csproj
+          "$GODOT" --headless --import || true
+          "$GODOT" --headless --export-debug "Android" ../out/android/Nexoria.apk
+          ls -la ../out/android
+          unzip -l ../out/android/Nexoria.apk | grep -iE "Nexoria.dll|\.pck|assemblies" | head
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nexoria-Android-APK
+          path: out/android/Nexoria.apk
+
+      - name: Publicar como Release (link de download do APK)
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG=nexoria-apk-${{ github.run_number }}
+          gh release create "$TAG" out/android/Nexoria.apk \
+            --title "Nexoria APK #${{ github.run_number }}" \
+            --notes "APK de debug gerado pelo GitHub Actions (arm64)." --prerelease

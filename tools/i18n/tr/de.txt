@@ -1,0 +1,644 @@
+0|Mensch
+1|Menschen mit gemischtem Blut und feinen Zügen uralter Kreaturen. In allem ausgewogen, passen sie sich jeder Waffe und jedem Stil an.
+2|Elf
+3|Hybride aus Mensch und Waldgeist. Schnell und magiebegabt, glänzen sie mit Bögen und Zaubern.
+4|Ork
+5|Hybride aus Mensch und Bergork. Zäher Körper und rohe Kraft für schwere Waffen.
+6|Tiermensch
+7|Hybride aus Mensch und wildem Tier. Scharfe Sinne, Tempo und gnadenlose Schläge.
+8|Vampir
+9|Hybride aus Mensch und Kreatur der Nacht. Schnelle, präzise Schläge mit dunkler Magie im Blut.
+10|Engel
+11|Hybride aus Mensch und Himmelswesen. Tempo, Licht und reichlich Mana.
+12|Dämon
+13|Hybride aus Mensch und Dämon. Schwere, verheerende Angriffe und ein schwer zu fällender Körper.
+14|Drache
+15|Hybride aus Mensch und Drache. Harte Schuppen, enorme Lebenspunkte und uralte Kraft.
+16|Gewöhnlich
+17|Selten
+18|Episch
+19|Legendär
+21|Ungewöhnlich
+25|Mythisch
+26|Stärke
+27|Physischer Schaden
+28|Vitalität
+29|Maximale Lebenspunkte
+30|Ausdauer
+31|Verteidigung und Schadensminderung
+32|Beweglichkeit
+33|Tempo und Ausdauer zum Ausweichen
+34|Intelligenz
+35|Magiekraft
+36|Geist
+37|Mana und Magieresistenz
+38|Präzision
+39|Trefferquote von Fernangriffen
+40|Leben
+41|Angriff
+42|Verteidigung
+44|Mana
+45|Ausdauer
+46|Tempo
+47|Fernkampf-Treffer
+48|Schwert
+49|Zweihänder
+50|Katana
+51|Axt
+52|Hammer
+53|Dolch
+54|Bogen
+55|Stab
+56|Grimoire
+57|Sense
+58|Waffe
+59|Rüstung
+60|Umhang
+61|Trank
+62|Rassenjuwel
+63|Material
+66|Widerstand
+67|Eisenschwert
+68|Eisen-Zweihänder
+69|Eisen-Katana
+70|Eisenaxt
+71|Eisenhammer
+72|Eisendolch
+73|Jagdbogen
+74|Eichenstab
+75|Grimoire des Lehrlings
+76|Stahlschwert
+77|Mond-Katana
+78|Runenstab
+79|Super Fire Sword
+80|Shadow Scythe
+81|Celestial Bow
+82|Giant Axe
+83|Lederrüstung
+84|Kettenhemd
+85|Ritterrüstung
+86|Reiseumhang
+87|Magierumhang
+88|Mystischer Umhang
+89|Eisenerz
+90|Tierhaut
+91|Magiekristall
+92|Kleiner Stärketrank
+93|Mittlerer Stärketrank
+94|Großer Stärketrank
+95|Riesiger Stärketrank
+96|Kleiner Tempotrank
+97|Mittlerer Tempotrank
+98|Großer Tempotrank
+99|Riesiger Tempotrank
+100|Kleiner Widerstandstrank
+101|Mittlerer Widerstandstrank
+102|Großer Widerstandstrank
+103|Riesiger Widerstandstrank
+104|Menschenjuwel
+105|Elfenjuwel
+106|Orkjuwel
+107|Tierjuwel
+108|Vampirjuwel
+109|Engelsjuwel
+110|Dämonenjuwel
+111|Drachenjuwel
+112|Kontogebunden
+113|Verbraucht {0} Mana pro Angriff
+114|Verbraucht {0} Ausdauer pro Angriff
+115|Reichweite {0} m
+116|Rassenbonus: +{0} auf die Waffenwerte
+117|{0} +{1} für {2} Min.
+118|Entwickelt die Rasse {0}
+119|Maximale Verbesserung (+10)
+120|Nächstes +{0}: {1} Gold und {2} {3} (du hast {4})
+121|Verkauf an NPC: {0} Gold
+122|Bandit
+123|Banditen
+124|Plünderer
+125|Plünderer
+126|Rohling
+127|Rohlinge
+128|Steinwächter
+129|Plünderer auf der Straße
+130|Plünderer überfallen Reisende. Vertreibe sie von der Straße.
+131|Rohlinge im Steinbruch
+132|Das Rudel der Felder
+133|Wölfe greifen die Herden der Felder von Valtena an.
+134|Hinterhalt auf den Feldern
+135|Banditen verstecken sich auf den Feldern. Finde und besiege sie alle.
+136|Netze im Hain
+137|Riesenspinnen haben den Aschenhain besetzt. Räume den Pfad frei.
+138|Gestalten zwischen den Bäumen
+139|Gespenster streifen Tag und Nacht durch den Aschenhain.
+140|Knochen im Steinbruch
+141|Skelette sind aus den alten Stollen des Steinbruchs gekommen.
+142|Dornen an der Grenze
+143|Dornenbestien versperren den Weg nach Lunaris.
+144|Schatten der Dämmerung
+145|Schatten aus dem Abgrund schleichen an der Elfengrenze umher.
+146|Verderbte Wächter
+147|Uralte Elfenwächter haben im Wald von Lunaris den Verstand verloren.
+148|Ghule des Waldes
+149|Ghule haben sich in den Wurzeln des Waldes von Lunaris ausgebreitet.
+150|Rohlinge haben den Alten Steinbruch besetzt. Besiege sie, damit die Bergleute wieder arbeiten können.
+151|Einzelne, wiederholbare Missionen. Nimm sie beim Missions-NPC im Dorf an; die Gegner erscheinen verteilt in der angegebenen Region und sind mit einem gelben Punkt markiert.
+152|{0}/{1}
+153|Besiege {0} {1}  ·  {2} gleichzeitig  ·  Stufe {3}
+154|Belohnung: {0} Gold und {1} EP
+155|{0}x abgeschlossen
+156|Annehmen
+157|Abbrechen
+158|{0} ({1})  ·  Stufe {2}  ·  Entwicklung {3}
+159|Gold {0}  ·  Rubine {1}
+160|{0} freie Attributpunkte (Taste C)
+161|{0} +{1}%  ·  {2}s
+162|Mission: {0} ({1}/{2})
+163|[RASEREI]
+164|WASD bewegen · R rennen · Maus umsehen · Klick angreifen · Leertaste ausweichen · Umschalt blocken (Parade am Anfang) · F interagieren · Tab Menü · I Inventar · C Charakter · V Entwicklung · J Missionen · M Karte
+165|Du bist gefallen
+166|ANGRIFF
+167|AUSWEICHEN
+168|BLOCK
+169|RENNEN
+170|MENÜ
+171|Nicht genug Mana
+172|Verfehlt
+173|PARADE!
+174|Du bist gefallen... du erscheinst neu
+175|Stufe {0}! {1} Punkte zu verteilen (C)
+176|Mission abgeschlossen: {0} (+{1} Gold, +{2} EP)
+177|+{1} {0}
+178|Inventar voll: einige Gegenstände gingen verloren
+179|{0} besiegt! Truhe erhalten
+180|{0} ist in RASEREI verfallen!
+181|Zum Bestätigen erneut tippen
+182|St. {0}
+183|Charakter
+184|Inventar
+185|Entwicklung
+186|Missionen
+187|Schließen
+189|Du wurdest geboren als
+190|Rasse {0}  ·  Chance {1}
+191|Die Rasse wird bei der Geburt ausgelost, ohne manuelle Wahl. Das Hybrid-Aussehen kommt vom gewählten Skin.
+192|Los geht's
+193|Stufe {0}/{1}
+194|EP {0}/{1}
+195|EP am Maximum (Stufe 500)
+196|Rassenentwicklung {0}/{1}
+197|Freie Punkte: {0}
+198|Attribute zurücksetzen ({0} Rubine)
+199|Attribute zurückgesetzt. Verteile die Punkte neu.
+200|Keine Punkte verteilt
+201|Rasse wechseln ({0} Rubine, Stufe {1}+)
+202|Rassenwechsel ab Stufe {0}
+203|Die Auslosung behielt {0}. Die Rassenentwicklung blieb erhalten.
+204|Neue Rasse: {0} ({1}). Die Rassenentwicklung beginnt neu.
+205|Inventar {0}/{1}
+206|Sortieren
+207|Ausgerüstet
+208|leer
+209|Wähle einen Gegenstand
+210|Benutzen
+211|Ausrüsten
+212|Ablegen
+213|Verbessern
+214|1 wegwerfen
+215|Alles wegwerfen
+216|Rassenentwicklung: {0}
+217|Stufe {0} von {1}
+218|{0}: {1}  ·  die nächste Stufe kostet {2}
+219|{0}: {1}  ·  alle Stufen abgeschlossen
+220|Entwickeln
+221|Stufe {0} erreicht!
+222|Maximale Entwicklung erreicht
+223|Nicht genug Juwelen
+224|Aktuelle Passive
+225|In der nächsten Stufe
+226|Stufe {0}: schaltet die Suprems der Rasse frei ({1}).
+227|Stufe {0}: schaltet die Superentwicklung frei ({1}).
+228|erledigt
+229|ausstehend
+230|Verbessert!
+231|Nicht genug Gold
+232|Nicht genug Materialien
+233|Nur Ausrüstung kann verbessert werden
+234|Nicht genug Rubine
+235|Inventar voll
+236|Abgelegt
+237|Ausgerüstet
+238|Trank aktiv
+239|Ein stärkerer Trank ist bereits aktiv
+240|Dieser Gegenstand wird nicht direkt benutzt
+241|Weggeworfen
+242|Menschenreich
+243|Elficardia
+244|Dorf Valtena
+245|Felder von Valtena
+246|Aschenhain
+247|Alter Steinbruch
+248|Versteckte Grotte
+249|Grenze von Lunaris
+250|Dorf Lunaris
+251|Wald von Lunaris
+252|Katakomben von Valtena
+253|Verlassene Mine
+254|Aschengruft
+255|Wurzeln von Lunaris
+256|Verschleiertes Heiligtum
+257|Silberabgrund
+258|Knochenkönig
+259|Ghul-Vorarbeiter
+260|Gruftgespenst
+261|Dornenwächter
+262|Verschleierter Wächter
+263|Silberschatten
+264|Rang E
+265|Rang D
+266|Rang C
+267|Rang B
+268|Wolf
+269|Wölfe
+270|Waldspinne
+271|Waldspinnen
+272|Skelett
+273|Skelette
+274|Ghul
+275|Ghule
+276|Gespenst
+277|Gespenster
+278|Dornenbestie
+279|Dornenbestien
+280|Elfenwächter
+281|Elfenwächter
+282|Schatten
+283|Schatten
+284|Dämonisch
+285|Schwur von Lunaris
+286|Der Silberschleier
+287|Herz von Elficardia
+288|Dungeon entdeckt: {0} ({1})
+289|Sichere Zone: PvP aus
+290|PvP aktiv
+291|Empfohlene Stufe {0}–{1}
+292|Geheimer Bereich entdeckt!
+293|Betreten: {0} · {1} · Gegner Stufe {2}
+294|Dungeon verlassen
+295|{0} ({1})
+296|Allein (offline). Online: mit deiner Gruppe betreten (bis zu {0} Spieler).
+297|Bereich gesäubert! Der nächste Raum ist offen.
+298|Alle Bereiche gesäubert! Der Bossraum ist offen.
+299|Der Boss ist zurück: alle kehren an den Dungeonanfang zurück.
+300|Boss kehrt zurück in {0}
+301|Bereich {0} von {1} · noch {2} Gegner
+302|Bossraum
+303|+{0} Rubin(e)
+304|Karte
+305|KARTE
+306|Du bist in: {0}
+307|Entdeckte Dungeons
+308|Noch keine. Geh nah an die Steineingänge.
+309|Orange: Dungeon und Rang. Rot: Feldboss. Gold: Missionsgebiet. Weiß: du. Geheime Bereiche erscheinen erst nach der Entdeckung.
+310|Fortschrittsquests von Elficardia
+311|Der Zugang zu Elficardia ist ab Stufe 1 frei. Diese Quests erfordern eine Stufe; ihre Geschichte ist noch nicht geschrieben.
+312|Stufe {0} erreicht · Inhalt im nächsten Update
+313|Erfordert Stufe {0}
+314|Ein offline gemachter Rassenwechsel zählt nicht; wechsle online.
+315|Schriftrolle des Dämonischen Stils
+316|Benutze sie, um den Dämonischen Stil zu lernen: schwere, langsame Schläge mit hohem Schaden.
+317|Schriftrolle des Engelsstils
+318|Benutze sie, um den Engelsstil zu lernen: schnelle Kombos, weniger Schaden pro Schlag.
+319|Boxen
+320|Kurze, schnelle Schläge. Startstil jedes Kämpfers.
+321|Karate
+322|Trockene, präzise Schläge, etwas stärker als Boxen.
+323|Taekwondo
+324|Tritte mit großer Reichweite: trifft aus größerer Entfernung.
+325|Muay Thai
+326|Ellbogen und Knie: stärkere Schläge, mehr Ausdauer pro Schlag.
+327|Kung-Fu
+328|Sehr schnelle Folgen leichter Schläge.
+329|Runenfaust
+330|Ursprüngliche Elfenkunst von Nexoria: jeder Schlag kostet etwas Mana und hinterlässt Runen.
+331|Dämonischer Stil
+332|Schwere, langsame Angriffe mit hohem Schaden.
+333|Engelsstil
+334|Schnelle Kombos, weniger Schaden pro Schlag und hohes Tempo.
+335|Jab-Hagel
+336|Ein Hagel aus Schlägen nach vorn (kurzer Kegel).
+337|Gespaltener Donner
+338|Gerader Schlag, der 1 s betäubt.
+339|Zyklontritt
+340|Drehtritt, der alles ringsum trifft.
+341|Kaiserliches Knie
+342|Sehr starker Schlag nach vorn; betäubt 0,6 s.
+343|Tanz der hundert Klauen
+344|Drehende Folge, die ringsum trifft.
+345|Runensiegel
+346|Großer Runenkreis: Flächenschaden und 1,5 s Betäubung.
+347|Faust des Abgrunds
+348|Dämonischer Einschlag mit dem höchsten Schaden aller Stile.
+349|Hundert Flügel des Lichts
+350|Fächerförmiger Lichtstoß mit kurzer Abklingzeit.
+351|Sichelhieb
+352|Weiter, fächerförmiger Hieb nach vorn.
+353|Kataklysmusklinge
+354|Bodenschlag, der ringsum trifft und betäubt.
+355|Blitz-Iaijutsu
+356|Linienhieb, der 7 m durchschneidet.
+357|Axtwirbel
+358|Drehung mit der Axt, die alles ringsum trifft.
+359|Seismischer Hammer
+360|Großflächiges Beben, das 1,2 s betäubt.
+361|Tausend Schnitte
+362|Blitzschnelle Schnitte nach vorn, kurze Abklingzeit.
+363|Schattenernte
+364|Sensendrehung, gehüllt in Schatten.
+365|Durchbohrender Pfeil
+366|Pfeil, der alle in einer Linie durchbohrt (22 m).
+367|Arkane Explosion
+368|Magische Explosion 6 m voraus (nutzt Magiekraft).
+369|Verbotene Seite
+370|Magischer Blitz in einer Linie, der betäubt (nutzt Magiekraft).
+374|PC oder Emulator: WASD gehen, R halten zum Rennen, Klick greift an, Leertaste weicht aus, Umschalt blockt, rechte Maustaste + ziehen dreht die Kamera (oder Q/E), F betritt Dungeons. Handy: Joystick links, rechts ziehen dreht die Kamera, RENNEN schaltet das Rennen um.
+376|Test
+377|Zielen: automatisch (tippen für manuell)
+378|Zielen: manuell (tippen für automatisch)
+386|Orange: Dungeon und Rang. Rot: Feldboss. Goldener Kreis: Missionsgebiet. Weißer Pfeil: du. Geheime Bereiche erscheinen erst nach der Entdeckung.
+387|Abkürzungen nur zum Testen. Im Unity-Projekt gibt es sie nur im Editor und im Development Build.
+388|+1 Stufe
+389|+10 Stufen
+390|Zu Stufe 50
+391|+25 Juwelen deiner Rasse
+392|+100 Rubine
+393|+5.000 Gold und Materialien
+394|Legendäre Waffe
+395|Heilen
+396|Zur Grenze von Elficardia
+397|WASD gehen · R rennen · Klick angreifen · Leertaste ausweichen · Umschalt blocken · G Rassen-Suprem · T Waffen-/Stil-Suprem · H Form · Y fliegen (Drache) · Q/E Kamera · F interagieren · Tab Menü · I C V J M
+398|PvP aus (der Gruppenleiter kann es einschalten)
+399|Gruppen-PvP in diesem Dungeon an
+400|greift Dämonen nicht an
+401|flieht vor Engeln
+402|Anmelden
+403|Konto erstellen
+404|Name: 3 bis 16 Buchstaben, Zahlen oder _. Passwort: 8 bis 64 Zeichen.
+405|Verbinde…
+406|Anmeldung mit gespeicherter Sitzung…
+407|{0} in der Nähe · {1} ms
+408|Dein Konto hat sich auf einem anderen Gerät angemeldet. Dieses wurde getrennt, damit nichts doppelt entsteht.
+409|Die Verbindung zum Server ist abgebrochen (Code {0}).
+410|Server nicht gefunden. Ist er an und im selben Netzwerk?
+411|Ungültiger Name: 3 bis 16 Buchstaben, Zahlen oder _.
+412|Das Passwort muss 8 bis 64 Zeichen lang sein.
+413|Dieser Name existiert bereits.
+414|Name oder Passwort falsch.
+415|Zu viele Versuche. Warte 5 Minuten.
+416|Dieses Konto ist gesperrt.
+417|Sitzung abgelaufen. Melde dich mit deinem Passwort an.
+418|Server ausgelastet. Versuche es erneut.
+419|Veraltete Version. Lade die Seite neu.
+420|Die Verbindung wurde geschlossen. Versuche es erneut.
+421|Melde dich zuerst an.
+422|Der Spielstand dieses Kontos hat ein Problem. Sag dem Administrator Bescheid.
+423|-{0} geblockt
+424|Deckung gebrochen: keine Ausdauer zum Blocken
+425|Hauptfrau Mirela · Missionen
+426|Wächterin Lys · Missionen
+427|Testladen
+428|Mit {0} sprechen
+429|Um eine Mission anzunehmen, sprich mit dem Missions-NPC (gelbe Markierung) im Dorf ihres Reiches.
+430|Gegner verteilt über: {0} ({1})
+432|Vorerst alles gratis, damit du Rassen, Waffen und Rüstungen testen kannst. Nur im Offline-Modus; online wäre es Schummeln und ist aus.
+433|Rasse wechseln (gratis)
+434|Waffen
+435|Rüstungen
+436|Umhänge
+437|Nehmen
+438|{0} ist ins Inventar gegangen.
+439|Du bist jetzt {0}. Die Rassenentwicklung beginnt bei null.
+440|Gruppe
+441|Markt
+442|Du bist in keiner Gruppe.
+443|Leiter
+444|Rauswerfen
+445|Gruppe verlassen
+446|Spieler einladen
+447|Gruppen von 1 bis 8. Verbündete greifen sich im PvP nicht an. Betretet den Dungeon gemeinsam, um dieselbe Instanz zu teilen.
+448|Spielername (online)
+449|Einladung senden
+450|{0} hat dich in eine Gruppe eingeladen
+451|Annehmen
+452|Ablehnen
+453|Beute: teilen
+454|Beute: konkurrieren
+455|PvP im Dungeon: an
+456|PvP im Dungeon: aus
+457|Erledigt.
+458|Dieser Spieler ist schon in einer Gruppe.
+460|Nur der Leiter kann das.
+461|Die Gruppe hat schon 8 Spieler.
+462|Keine offene Einladung.
+463|Du kannst dich nicht selbst einladen.
+464|Spieler nicht gefunden (muss online sein).
+465|Du hast {0} besiegt und {1} Gold verdient.
+466|{0} hat dich besiegt. Du hast {1} Min. Schutz (jemanden angreifen hebt ihn auf).
+467|Einstellen kostet 2 % des Preises in Gold (mindestens 1), auch ohne Verkauf. Der Gegenstand bleibt verwahrt, bis er verkauft oder storniert wird. Kontogebundene Gegenstände können nicht verkauft werden.
+468|Zu verkaufen
+469|Aktualisieren
+470|Gerade nichts zu verkaufen.
+471|Verkaufen
+472|Keine handelbaren Gegenstände im Inventar.
+473|Menge
+474|Preis
+475|Einstellen
+476|Kaufen
+477|Abbrechen
+478|Eingestellt. Gebühr bezahlt: {0} Gold.
+479|Verkauft: {0} für {1} Gold.
+480|Du hast {0} Gold aus Verkäufen während deiner Abwesenheit erhalten.
+482|Gegenstand nicht gefunden.
+483|Kontogebundener Gegenstand: kann nicht verkauft werden.
+484|Ungültiger Preis.
+485|Ungültige Menge.
+486|Nicht genug Gold für die Einstellgebühr.
+487|Limit von 20 Angeboten.
+488|Dieses Angebot existiert nicht mehr.
+489|Du kannst dein eigenes Angebot nicht kaufen.
+490|Nicht genug Gold.
+491|Inventar voll.
+492|Dieses Angebot gehört dir nicht.
+493|Event: Der Riesenork ist auf den Feldern von Valtena!
+494|Event: Der Riesenork ist auf den Feldern von Valtena aufgetaucht!
+495|Der Riesenork ist in Raserei verfallen ({0}/2)!
+496|Der Riesenork ist gefallen! Alle, die Schaden verursacht haben, erhielten die Belohnung.
+497|Riesenork
+499|Körper: männlich (wechseln)
+500|Körper: weiblich (wechseln)
+501|Charakter zum Offline-Spielen herunterladen
+502|Charakter heruntergeladen. Auf dem Anmeldebildschirm erscheint „Offline spielen“; wenn du wieder online gehst, wird der Fortschritt gesendet und geprüft.
+503|Dieser Browser hat das Speichern des Charakters nicht erlaubt.
+504|Spielstand dieses Geräts löschen und neu beginnen
+505|Spielstand dieses Geräts geladen: es geht weiter, wo du aufgehört hast.
+506|Offline-Modus: der Fortschritt wird auf diesem Gerät gespeichert, bis du online synchronisierst.
+507|Offline-Fortschritt synchronisiert: +{0} EP, +{1} Gold, {2} Gegenstandsarten.
+508|Ein Teil des Offline-Fortschritts lag über dem sicheren Limit und wurde nicht übernommen: {0} EP, {1} Gold, {2} Gegenstandsarten.
+510|Synchronisierung abgelehnt: die Offline-Daten passen nicht zu denen des Servers.
+511|Dieser Offline-Fortschritt wurde bereits synchronisiert.
+512|Synchronisierung abgelehnt: ungültige Zeit.
+513|Synchronisierung abgelehnt: Offline-Spielstand beschädigt.
+514|Der Server akzeptiert keine Offline-Synchronisierung.
+515|Herstellen
+516|Gilde
+517|Ranglisten
+518|Panel
+519|Rezepte: gib Materialien und Gold aus, um Waffen, Rüstungen, Tränke und Materialien herzustellen. Es schlägt nie fehl.
+520|Gold
+522|Hergestellt! Ab ins Inventar.
+523|Unbekanntes Rezept.
+524|Stufe zu niedrig für dieses Rezept.
+526|Es fehlen Materialien.
+528|Erfolge
+529|Gegner {0} · Bosse {1} · PvP {2} · hergestellte Gegenstände {3}
+530|Erste Jagd
+531|Jäger (500 Gegner)
+532|Bossbezwinger (10)
+533|Duellant (10 PvP-Siege)
+534|Handwerker (10 Gegenstände)
+535|Erwacht (Entwicklung 5)
+536|Superentwickelt (Entwicklung 10)
+537|Reich (100.000 Gold)
+538|Veteran (Stufe 50)
+539|Suprem (G): {0} — {1}
+540|Superentwicklung (H): {0}
+541|freigeschaltet
+542|wird bei Entwicklung {0} freigeschaltet
+543|Lädt noch: {0} s
+544|Das Suprem deiner Rasse wird bei Rassenentwicklung 5 freigeschaltet.
+545|Die Superentwicklung wird bei Rassenentwicklung 10 freigeschaltet.
+546|Noch durch die Rassenentwicklung gesperrt.
+547|Du bist gefallen.
+548|Ist schon aktiv.
+549|Die Superentwicklung ist vorbei.
+550|Unerschütterlicher Wille
+551|Sternenregen
+552|Kriegsbeben
+553|Wilde Raserei
+554|Karmesinmond
+555|Drachenatem
+556|Himmlisches Urteil
+557|Höllenfeuer
+558|Entwickelter Supermensch! +70 % auf alles für 30 s.
+559|Astralform! Für 30 s.
+560|Uralte Wut! Für 30 s.
+561|Urbestie! Für 30 s.
+562|Herr der Nacht! Für 30 s.
+563|Erzengel! Für 30 s.
+564|Erzdämon! Für 30 s.
+565|Erwachter Drache! Flug für 30 s.
+566|Gilde gründen
+567|Gilden haben Namen, Symbol, Wappenfarbe und bis zu 30 Mitglieder. Sie kontrollieren kein Gebiet.
+568|Name (3 bis 20 Buchstaben)
+569|Symbol
+570|Wappenfarbe
+571|Gilde verlassen
+572|Einladung der Gilde {0}
+574|Schild
+576|Mond
+577|Sonne
+579|Krone
+580|Flamme
+582|Ungültiger Name (3 bis 20 Buchstaben, Zahlen, Leerzeichen oder _).
+583|Dieser Gildenname existiert bereits.
+584|Bereits in einer Gilde.
+585|Du bist in keiner Gilde.
+587|Die Gilde ist voll (30).
+588|Keine offene Einladung.
+590|Stufe
+591|PvP
+592|Bosse
+593|Reichtum
+595|Noch niemand.
+596|Keine Berechtigung.
+597|Spieler
+598|Spielername
+599|Gegenstand (ID)
+601|Gegenstand geben
+602|Gold geben
+603|Hingehen
+605|Bannen (2 Klicks)
+606|Entbannen
+607|Welt und Events
+608|Nachricht an alle
+609|Hinweis senden
+610|Respawn des Riesenorks (Min.)
+611|Respawn speichern
+612|Event jetzt starten
+613|Alles wird auf dem Server ausgeführt und geprüft und in dados/admin.log protokolliert.
+614|Du hast den Dungeon verlassen.
+615|Boss besiegt! Er kehrt in {0} Min. zurück (dann geht es für alle zurück zum Anfang).
+616|Gruppe: {0} in der Instanz · {1} {2}
+617|· Gruppen-PvP an
+618|Geh näher an den Eingang (oder den Ausgangskreis).
+619|Entdecke diesen Dungeon, bevor du eintrittst.
+620|Du bist schon in einem Dungeon.
+621|Gerade sind zu viele Dungeons offen. Versuche es gleich noch einmal.
+622|Die Instanz deiner Gruppe ist voll (8 Spieler).
+623|Nimm die Mission beim NPC im Dorf ihres Reiches an.
+624|Beende oder brich zuerst die aktuelle Mission ab.
+625|Unbekannte Mission.
+626|Stile
+627|Meister Kaito · Kampfstile
+628|Meisterin Aerin · Kampfstile
+629|Startstil (jeder Charakter kann ihn schon).
+630|Nur mit dem Gegenstand {0} (seltene Boss-Beute, 2 %).
+631|Meister von {0} · Stufe {1} · {2} Gold.
+632|in Benutzung
+633|gelernt
+634|Schaden pro Schlag ×{0} · Schläge/s ×{1} · Reichweite {2} m · Ausdauer {3} · Mana {4}
+635|({0} Mana, {1} s Abklingzeit)
+637|Lernen ({0} Gold)
+638|Mit ausgerüsteter Waffe kommen Schlag und Suprem (T) von der Waffe. Lege sie ab, um mit {0} zu kämpfen.
+639|Ohne Waffe: du kämpfst mit {0}.
+640|Waffen-/Stil-Suprem (T): {0} — {1}
+641|Zum Lernen sprich mit dem Stilmeister im Dorf (Valtena oder Lunaris).
+642|Du hast {0} gelernt!
+643|Du kämpfst jetzt mit {0}.
+644|Unbekannter Stil.
+645|Du kennst diesen Stil schon.
+646|Stufe zu niedrig für {0}.
+647|Nicht genug Gold, um {0} zu lernen.
+648|{0} lernt man nur mit der Schriftrolle.
+649|Lerne {0}, bevor du ihn benutzt.
+650|Sprich mit dem Meister aus dem Reich dieses Stils, im Dorf.
+651|Schriftrolle benutzt: neuer Stil gelernt! Wechsle im Tab Stile.
+652|Das Waffen-/Stil-Suprem wird bei Rassenentwicklung 5 freigeschaltet.
+653|Nur der Drache fliegt, und nur mit aktiver Superentwicklung (H).
+654|Du fliegst! Kostet Ausdauer. Y zum Landen.
+655|Du bist gelandet.
+656|In der Luft erreichen Nahkampfschläge den Boden nicht: nutze Suprems oder Bogen/Magie.
+657|Nicht genug Ausdauer.
+658|Web-Vorschau zum Ansehen und Testen. Das echte Spiel ist das Unity-Projekt.
+664|SUPREM
+665|FORM
+666|WAFFE
+667|FLIEGEN
+670|Chat
+671|Abmelden
+672|Offline-Modus · zurück zu online
+673|Nachricht (Enter sendet, Esc bricht ab)
+674|Chatnachricht
+677|Benutzername
+678|Passwort
+679|Offline spielen (heruntergeladener Charakter)
+680|Erneut anmelden
+681|Sprache
+682|Spieldaten werden geladen…
+683|Die Reiche werden gebaut…
+684|Deine Rasse wird gewählt…
+685|Vorschau konnte nicht geöffnet werden: {0}
+687|Maschinelle Übersetzungen, noch in Prüfung. Der Originaltext ist Portugiesisch.
+371|Grafik: Niedrig
+372|Grafik: Mittel
+373|Grafik: Hoch

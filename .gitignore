@@ -1,0 +1,37 @@
+# Build e saídas geradas
+/out/
+/build/
+bin/
+obj/
+.godot/
+/Godot/android/
+*.apk
+*.aab
+*.exe
+*.zip
+*.dll
+*.pdb
+*.cache
+
+# Segredos e dados locais: NUNCA versionar
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+secrets*
+export_credentials.cfg
+editor_settings*.tres
+google-services.json
+Server/data/
+*.user
+
+# Python / Node / sistema
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
